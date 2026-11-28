@@ -3408,3 +3408,19 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Soft estimate is the qorma plate.
 
 ---
+
+## 2026-11-28 — Lunch
+
+**Dish:** Beef qorma + **2** frozen paratha + **1** ghar roti (**2 spray**) + **1** Bimbo with **1 tsp** PB + **1 tsp** jam + **1** chai.
+
+**Portions:** qorma plate unweighed · Crown frozen paratha **2** (~**80 g** each) · house roti **1** cooked with **2 sprays** · Bimbo **1** · PB **1 tsp** · jam **1 tsp** · chai **1** (Canderel).
+
+**Macros:** **1097 kcal · P 59 · C 127 · F 44**  
+(2 paratha **512/12/68/20** · roti+spray **132/4/23/5** · qorma mid–high ~**230/28/12/11** · chai **94/7/10/3** · PB **31/1/1/3** · jam **17/0/4/0** · Bimbo **81/7/9/2**.)
+
+**Shortcut line:** `Food Log | Beef qorma 2 paratha 1 roti Bimbo PB jam chai | 1097 | 59 | 127 | 44`  
+**Confidence:** 70–78% sure · labels for paratha/Bimbo/PB/chai; qorma volume unweighed; paratha ~80 g each — weigh if different.
+
+**Notes:** Heavy starch stack (2 paratha + roti + bread). Soft estimate is the qorma.
+
+---
