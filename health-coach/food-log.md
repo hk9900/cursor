@@ -3424,3 +3424,19 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Heavy starch stack (2 paratha + roti + bread). Soft estimate is the qorma.
 
 ---
+
+## 2026-11-28 — Dinner
+
+**Dish:** Sandwich (**2** Bimbo + **100 g** leftover beef qeema, no cheese) + white rice **100 g** + kali daal **150 g** + Continente Leite Cacau **250 ml** + dark chocolate **10 g**.
+
+**Portions:** Bimbo **2** · leftover spray beef qeema **100 g** (no cheese) · rice **100 g** · kali masoor **150 g** · Cacau **1 × 250 ml** · chocolate **10 g**.
+
+**Macros:** **832 kcal · P 70 · C 92 · F 20**  
+(2 Bimbo **162/14/17/4** · qeema **175/19/4/9** · rice **130/3/28/0** · kali daal **170/13/27/2** · Cacau **140/20/12/1** · choc **55/1/4/4**.)
+
+**Shortcut line:** `Food Log | Qeema sandwich rice kali daal Cacau choc | 832 | 70 | 92 | 20`  
+**Confidence:** 80–86% sure · weighed; qeema from yesterday’s spray pot density; daal no-oil assumed.
+
+**Notes:** Solid protein close. Day already heavy from lunch starch.
+
+---
