@@ -3490,3 +3490,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Not shelved — photo used for this log only.
 
 ---
+
+
+## 2026-11-29 — Dinner
+
+**Dish:** Air-fried chicken breast botiyan **120 g** + beef biryani rice (**no boti**) **150 g** + beef biryani boti **60 g** (**spray** throughout).
+
+**Portions:** AF breast **120 g** · biryani rice **150 g** · beef boti **60 g** · cook fat **spray** (stated).
+
+**Macros:** **543 kcal · P 56 · C 44 · F 15**  
+(Breast **210/37/1/6** @ ~175/31/1/5 per 100 g · spray biryani rice **203/5/41/2** · beef boti ~**130/14/2/7**.)
+
+**Shortcut line:** `Food Log | AF breast 120g beef biryani rice 150g beef boti 60g | 543 | 56 | 44 | 15`  
+**Confidence:** 82–88% sure · all weighed; spray stated; beef boti density from spray biryani/tikka mid.
+
+**Notes:** Clean plate — rice under starch cap; AF chicken separate from biryani beef.
+
+---
