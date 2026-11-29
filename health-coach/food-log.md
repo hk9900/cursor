@@ -3507,3 +3507,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Clean plate — rice under starch cap; AF chicken separate from biryani beef.
 
 ---
+
+
+## 2026-11-29 — Late snack
+
+**Dish:** Dark chocolate **20 g** (household bar density).
+
+**Portions:** dark chocolate **20 g**.
+
+**Macros:** **110 kcal · P 2 · C 8 · F 8**  
+(~**550 kcal/100 g** → **110/2/8/8**.)
+
+**Shortcut line:** `Food Log | Dark chocolate 20g | 110 | 2 | 8 | 8`  
+**Confidence:** 90–94% sure · weighed; same bar as recent.
+
+**Notes:** Sweet close.
+
+---
