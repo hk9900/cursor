@@ -3473,3 +3473,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** No cheese included.
 
 ---
+
+
+## 2026-11-29 — Afternoon snack
+
+**Dish:** Red Bull Energy Drink **250 ml** (label photo — regular, not Zero).
+
+**Portions:** can **1 × 250 ml**.
+
+**Macros:** **115 kcal · P 0 · C 28 · F 0**  
+(Label **46 kcal · C 11 / 100 ml** → **115/0/28/0**.)
+
+**Shortcut line:** `Food Log | Red Bull 250ml | 115 | 0 | 28 | 0`  
+**Confidence:** 92–96% sure · carton label math; slim can assumed 250 ml.
+
+**Notes:** Not shelved — photo used for this log only.
+
+---
