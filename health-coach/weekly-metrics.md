@@ -20,6 +20,18 @@ Height: **180.3 cm** · Week 0 weight **115.9 kg** (27 Sep 2026)
 | 5 | 08/Nov/2026 | 109.9 | 45 | 46 | 14.5 | 22.5 | 21520 | 12014 / 7d → **avg 1716** | 20935 / 7d → **avg 2991** | 8921 / 7d → **avg 1274** | 8 (very good, no walk miss, no cheat, good protein) |
 | 6 | 15/Nov/2026 | 109.5 | 45 | 46.5 | 14.5 | 22 | 13457 | 10804 / 7d → **avg 1543** | 19014 / 7d → **avg 2716** | 8210 / 7d → **avg 1173** | 6 (skipped walk weather; chores + grocery NEAT) |
 | 7 | 22/Nov/2026 | 108.7 | 45 | 46.5 | 14.5 | 22 | 29750 | 10654 (−1 meal) / 7d → **avg 1522** | 21507 / 7d → **avg 3072** | 10883 / 7d → **avg 1555** | 7 (felt good overall) |
+| 8 | 29/Nov/2026 | 107.7 | 43.5 | 46 | 14.5 | 22 | 28342 | 11266 / 7d → **avg 1609** | 21139 / 7d → **avg 3020** | 9873 / 7d → **avg 1410** | 7 (good start overall but less motivated during the end of the week) |
+
+### Week 8 derived (29 Nov)
+- Weight vs W7: **−1.0 kg** · vs W0: **−8.2 kg** · vs start 120: **−12.3 kg**
+- Waist: **45 → 43.5″ (−1.5″)** · total from W1: **48 → 43.5″ (−4.5″)**
+- Chest **46.5 → 46″** · Bicep **flat 14.5″** · Thigh **flat 22″**
+- WHtR: 43.5 ÷ 70.9 ≈ **0.61**
+- Intake avg **~1,609** — right around preferred ~1,650
+- Burn avg **~3,020** · deficit avg **~1,410** — still strong cut week
+- Steps TILSD **28,342** → ~**4,049**/day — another strong walk week
+- Calibration: Notes deficit **9,873** → pred **~1.28 kg** · scale **−1.0 kg** · ratio **~1.28** · W7+W8 rolling ≈ **1.50** → **tighten** one step on ambiguous qorma/qeema/salan portions (hold spray default)
+- Note: motiv **7** (good start, less motivated late week) — process still strong; keep consistency into W9
 
 ### Week 7 derived (22 Nov)
 - Weight vs W6: **−0.8 kg** · vs W0: **−7.2 kg** · vs start 120: **−11.3 kg**
