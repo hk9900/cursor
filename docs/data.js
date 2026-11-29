@@ -6429,14 +6429,14 @@ window.HC = {
       "date": "2026-11-29",
       "slot": "Lunch",
       "dish": "Custom GY bowl + egg sandwich (no cheese)",
-      "kcal": 626,
-      "p": 68,
-      "c": 45,
-      "f": 18,
+      "kcal": 545,
+      "p": 61,
+      "c": 36,
+      "f": 16,
       "notes": "All weighed; label math from locked products; no cheese.",
-      "portions": "GY 131 g \u00b7 cottage 32 g \u00b7 whey 1 scoop \u00b7 sucralose 5 g \u00b7 cocoa 5 g \u00b7 granola 24 g \u00b7 choco balls 7 g \u00b7 egg 1 \u00b7 whites 50 g \u00b7 Bimbo 2.",
+      "portions": "GY 131 g \u00b7 cottage 32 g \u00b7 whey 1 scoop \u00b7 sucralose 5 g \u00b7 cocoa 5 g \u00b7 granola 24 g \u00b7 choco balls 7 g \u00b7 egg 1 \u00b7 whites 50 g \u00b7 Bimbo 1.",
       "confidence": "90\u201394% sure",
-      "line": "Food Log | GY bowl egg sandwich no cheese | 626 | 68 | 45 | 18"
+      "line": "Food Log | GY bowl egg sandwich no cheese | 545 | 61 | 36 | 16"
     }
   ],
   "daily": [
@@ -6938,10 +6938,10 @@ window.HC = {
     },
     {
       "date": "2026-11-29",
-      "kcal": 626,
-      "p": 68,
-      "c": 45,
-      "f": 18,
+      "kcal": 545,
+      "p": 61,
+      "c": 36,
+      "f": 16,
       "n": 1
     }
   ],
