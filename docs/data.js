@@ -2920,20 +2920,20 @@ window.HC = {
     ]
   ],
   "staples": [
-    "Ashirwad chakki atta roti — ≤2 / meal",
-    "Qilla white rice — ≤200 g cooked / meal",
-    "Roti or rice — not both",
-    "Daal / lobia — keep",
+    "Ashirwad chakki atta roti \u2014 \u22642 / meal",
+    "Qilla white rice \u2014 \u2264200 g cooked / meal",
+    "Roti or rice \u2014 not both",
+    "Daal / lobia \u2014 keep",
     "Tostas rare OK",
-    "Haleem 1–2× / month",
-    "Oil 1–1.5 tbsp/pot or 1 spray",
+    "Haleem 1\u20132\u00d7 / month",
+    "Oil 1\u20131.5 tbsp/pot or 1 spray",
     "Chai sugar / Canderel kept"
   ],
   "stack": [
     [
       "1",
       "Critical Whey",
-      "1 serving ~24 g P · 122–130 kcal",
+      "1 serving ~24 g P \u00b7 122\u2013130 kcal",
       "Log every scoop"
     ],
     [
@@ -3154,10 +3154,10 @@ window.HC = {
     2
   ],
   "weekLabels": [
-    "→11 Oct (W1)",
-    "→18 Oct (W2)",
-    "→25 Oct (W3)",
-    "26–28 Oct (W4)"
+    "\u219211 Oct (W1)",
+    "\u219218 Oct (W2)",
+    "\u219225 Oct (W3)",
+    "26\u201328 Oct (W4)"
   ],
   "weekKcal": [
     2074,
@@ -3184,10 +3184,10 @@ window.HC = {
     1714
   ],
   "notesLabels": [
-    "W1 →11 Oct",
-    "W2 →18 Oct",
-    "W3 →25 Oct",
-    "W4 →1 Nov"
+    "W1 \u219211 Oct",
+    "W2 \u219218 Oct",
+    "W3 \u219225 Oct",
+    "W4 \u21921 Nov"
   ],
   "pie": [
     {
@@ -4207,7 +4207,7 @@ window.HC = {
       "p": 30,
       "c": 45,
       "f": 9,
-      "notes": "Chat prompt: 300gm yesterday’s haleem",
+      "notes": "Chat prompt: 300gm yesterday\u2019s haleem",
       "portions": "",
       "confidence": "",
       "backfill": true
@@ -4267,7 +4267,7 @@ window.HC = {
     {
       "date": "2026-10-19",
       "slot": "Snack",
-      "dish": "Galão café au lait pod",
+      "dish": "Gal\u00e3o caf\u00e9 au lait pod",
       "kcal": 45,
       "p": 2,
       "c": 4,
@@ -4299,7 +4299,7 @@ window.HC = {
       "c": 44,
       "f": 21,
       "notes": "Solid protein lunch; rice volume is the main carb lever for the rest of the day. Prefer weighing salmon next time so the Health entry matches the plate exactly.",
-      "portions": "salmon **150 g** cooked · biryani rice **150 g** (corrected from an earlier 75 g guess).",
+      "portions": "salmon **150 g** cooked \u00b7 biryani rice **150 g** (corrected from an earlier 75 g guess).",
       "confidence": "",
       "backfill": false
     },
@@ -4312,20 +4312,20 @@ window.HC = {
       "c": 12,
       "f": 0,
       "notes": "Easy cut-friendly fruit; keeps sweet tooth covered without sugar creep.",
-      "portions": "1 fruit, edible flesh ~70–80 g (unweighed).",
+      "portions": "1 fruit, edible flesh ~70\u201380 g (unweighed).",
       "confidence": "",
       "backfill": false
     },
     {
       "date": "2026-10-20",
       "slot": "Dinner",
-      "dish": "Pão de queijo + salmon + matar chawal",
+      "dish": "P\u00e3o de queijo + salmon + matar chawal",
       "kcal": 666,
       "p": 37,
       "c": 74,
       "f": 26,
       "notes": "Protein OK from salmon; starch is the big share (matar chawal + cheese bread). Fine if day intake still in band.",
-      "portions": "pão de queijo **51 g** · salmon **100 g** · matar chawal **200 g**.",
+      "portions": "p\u00e3o de queijo **51 g** \u00b7 salmon **100 g** \u00b7 matar chawal **200 g**.",
       "confidence": "",
       "backfill": true
     },
@@ -4377,7 +4377,7 @@ window.HC = {
       "c": 35,
       "f": 13,
       "notes": "",
-      "portions": "salmon **73 g** · matar chawal **124 g**.",
+      "portions": "salmon **73 g** \u00b7 matar chawal **124 g**.",
       "confidence": "",
       "backfill": false
     },
@@ -4402,8 +4402,8 @@ window.HC = {
       "p": 16,
       "c": 103,
       "f": 5,
-      "notes": "Protein low for the plate — whey after helps close the gap.",
-      "portions": "white rice **312 g** · Bahu Rani **249 g**.",
+      "notes": "Protein low for the plate \u2014 whey after helps close the gap.",
+      "portions": "white rice **312 g** \u00b7 Bahu Rani **249 g**.",
       "confidence": "",
       "backfill": false
     },
@@ -4442,7 +4442,7 @@ window.HC = {
       "c": 76,
       "f": 2,
       "notes": "",
-      "portions": "rice **150 g** · Bahu Rani **150 g** · 2 medium keenu.",
+      "portions": "rice **150 g** \u00b7 Bahu Rani **150 g** \u00b7 2 medium keenu.",
       "confidence": "",
       "backfill": false
     },
@@ -4455,7 +4455,7 @@ window.HC = {
       "c": 59,
       "f": 13,
       "notes": "",
-      "portions": "popcorn **150 g** · bhindi **150 g** · **2** medium house roti.",
+      "portions": "popcorn **150 g** \u00b7 bhindi **150 g** \u00b7 **2** medium house roti.",
       "confidence": "",
       "backfill": true
     },
@@ -4494,7 +4494,7 @@ window.HC = {
       "c": 24,
       "f": 9,
       "notes": "",
-      "portions": "popcorn **154 g** · corn+fries **62 g**.",
+      "portions": "popcorn **154 g** \u00b7 corn+fries **62 g**.",
       "confidence": "",
       "backfill": true
     },
@@ -4507,14 +4507,14 @@ window.HC = {
       "c": 73,
       "f": 16,
       "notes": "",
-      "portions": "haleem **100 g** · tandoori roti **~100 g** (unweighed — pack label density).",
+      "portions": "haleem **100 g** \u00b7 tandoori roti **~100 g** (unweighed \u2014 pack label density).",
       "confidence": "",
       "backfill": false
     },
     {
       "date": "2026-10-23",
       "slot": "Haleem add-on",
-      "dish": "1 big niwala haleem + tandoori roti · + 1 more niwala haleem",
+      "dish": "1 big niwala haleem + tandoori roti \u00b7 + 1 more niwala haleem",
       "kcal": 244,
       "p": 14,
       "c": 32,
@@ -4533,7 +4533,7 @@ window.HC = {
       "c": 124,
       "f": 2,
       "notes": "",
-      "portions": "rice **241 g** (148+93) · lobia **250 g** (150+100).",
+      "portions": "rice **241 g** (148+93) \u00b7 lobia **250 g** (150+100).",
       "confidence": "",
       "backfill": false
     },
@@ -4579,7 +4579,7 @@ window.HC = {
     {
       "date": "2026-10-24",
       "slot": "Lunch",
-      "dish": "4-slice Continente toast sandwich — 100 g salami, 1 fried egg, slight mayo, little grated cheese",
+      "dish": "4-slice Continente toast sandwich \u2014 100 g salami, 1 fried egg, slight mayo, little grated cheese",
       "kcal": 702,
       "p": 32,
       "c": 63,
@@ -4592,7 +4592,7 @@ window.HC = {
     {
       "date": "2026-10-24",
       "slot": "Lunch add-on",
-      "dish": "Continente Light Café (protein coffee) + 2 veggie dumplings",
+      "dish": "Continente Light Caf\u00e9 (protein coffee) + 2 veggie dumplings",
       "kcal": 193,
       "p": 21,
       "c": 24,
@@ -4605,20 +4605,20 @@ window.HC = {
     {
       "date": "2026-10-25",
       "slot": "Dinner",
-      "dish": "Memoni Khaosa — noodles, beef curry (no oil), egg, yellow curry",
+      "dish": "Memoni Khaosa \u2014 noodles, beef curry (no oil), egg, yellow curry",
       "kcal": 719,
       "p": 54,
       "c": 68,
       "f": 28,
       "notes": "",
-      "portions": "noodles **200 g** · beef curry **200 g** · 1 egg · yellow curry **70 g** · plate total **546 g** (~26 g likely fried potato/garnish not separately logged).",
+      "portions": "noodles **200 g** \u00b7 beef curry **200 g** \u00b7 1 egg \u00b7 yellow curry **70 g** \u00b7 plate total **546 g** (~26 g likely fried potato/garnish not separately logged).",
       "confidence": "",
       "backfill": true
     },
     {
       "date": "2026-10-25",
       "slot": "Snack",
-      "dish": "1×1 inch dark chocolate (~10 g)",
+      "dish": "1\u00d71 inch dark chocolate (~10 g)",
       "kcal": 55,
       "p": 1,
       "c": 5,
@@ -4670,7 +4670,7 @@ window.HC = {
     {
       "date": "2026-10-26",
       "slot": "Breakfast",
-      "dish": "200 g Mythos GY + 1 tbsp granola + 2 strawberries + 1 scoop Chocolate whey · Buondi + 1 tsp Canderel",
+      "dish": "200 g Mythos GY + 1 tbsp granola + 2 strawberries + 1 scoop Chocolate whey \u00b7 Buondi + 1 tsp Canderel",
       "kcal": 233,
       "p": 25,
       "c": 19,
@@ -4689,14 +4689,14 @@ window.HC = {
       "c": 68,
       "f": 24,
       "notes": "",
-      "portions": "nuggets **147 g** · haleem **347 g**.",
+      "portions": "nuggets **147 g** \u00b7 haleem **347 g**.",
       "confidence": "",
       "backfill": false
     },
     {
       "date": "2026-10-26",
       "slot": "Drink",
-      "dish": "Continente Light Café (protein coffee 250 ml)",
+      "dish": "Continente Light Caf\u00e9 (protein coffee 250 ml)",
       "kcal": 135,
       "p": 20,
       "c": 13,
@@ -4722,7 +4722,7 @@ window.HC = {
     {
       "date": "2026-10-27",
       "slot": "Breakfast",
-      "dish": "200 g Mythos GY + 1–2 tbsp granola + 3 strawberries + 1 scoop Chocolate whey",
+      "dish": "200 g Mythos GY + 1\u20132 tbsp granola + 3 strawberries + 1 scoop Chocolate whey",
       "kcal": 257,
       "p": 25,
       "c": 24,
@@ -4754,7 +4754,7 @@ window.HC = {
       "c": 78,
       "f": 11,
       "notes": "",
-      "portions": "chicken **100 g** · rice **100 g** · dal **164 g** · meethi dahi boondi **100 g**.",
+      "portions": "chicken **100 g** \u00b7 rice **100 g** \u00b7 dal **164 g** \u00b7 meethi dahi boondi **100 g**.",
       "confidence": "",
       "backfill": true
     },
@@ -4792,8 +4792,8 @@ window.HC = {
       "p": 49,
       "c": 65,
       "f": 7,
-      "notes": "Solid cut plate — rice within 200 g cap; protein strong from chicken + dal.",
-      "portions": "chicken 65 **124 g** · white rice **150 g** · kali masoor **100 g**.",
+      "notes": "Solid cut plate \u2014 rice within 200 g cap; protein strong from chicken + dal.",
+      "portions": "chicken 65 **124 g** \u00b7 white rice **150 g** \u00b7 kali masoor **100 g**.",
       "confidence": "",
       "backfill": false
     },
@@ -4805,9 +4805,9 @@ window.HC = {
       "p": 64,
       "c": 55,
       "f": 16,
-      "notes": "Spray correction (−80). Roti on cap (2).",
-      "portions": "kebab **120 g** (chicken breast) · **2** medium house roti · bhindi gosht unweighed plate portion · spray assumed.",
-      "confidence": "78–85% sure · kebab weighed; gosht spray-era correction 2 Nov.",
+      "notes": "Spray correction (\u221280). Roti on cap (2).",
+      "portions": "kebab **120 g** (chicken breast) \u00b7 **2** medium house roti \u00b7 bhindi gosht unweighed plate portion \u00b7 spray assumed.",
+      "confidence": "78\u201385% sure \u00b7 kebab weighed; gosht spray-era correction 2 Nov.",
       "backfill": true
     },
     {
@@ -4818,8 +4818,8 @@ window.HC = {
       "p": 6,
       "c": 48,
       "f": 13,
-      "notes": "High sugar dessert · little protein. Rare treat — don’t stack with a second cup.",
-      "portions": "**1** cup (EU/Spain nutrition — closest to Lisbon).",
+      "notes": "High sugar dessert \u00b7 little protein. Rare treat \u2014 don\u2019t stack with a second cup.",
+      "portions": "**1** cup (EU/Spain nutrition \u2014 closest to Lisbon).",
       "confidence": "",
       "backfill": false
     },
@@ -4844,9 +4844,9 @@ window.HC = {
       "p": 55,
       "c": 34,
       "f": 12,
-      "notes": "Spray correction (−80). Half the roti vs prior night — good starch control.",
-      "portions": "kebab **100 g** · **1** medium house roti · bhindi gosht unweighed · spray assumed.",
-      "confidence": "78–85% sure · kebab weighed; gosht spray-era correction 2 Nov.",
+      "notes": "Spray correction (\u221280). Half the roti vs prior night \u2014 good starch control.",
+      "portions": "kebab **100 g** \u00b7 **1** medium house roti \u00b7 bhindi gosht unweighed \u00b7 spray assumed.",
+      "confidence": "78\u201385% sure \u00b7 kebab weighed; gosht spray-era correction 2 Nov.",
       "backfill": true
     },
     {
@@ -4858,8 +4858,8 @@ window.HC = {
       "c": 7,
       "f": 6,
       "notes": "Separate from earlier kebab + bhindi meal. Strong evening protein top-up.",
-      "portions": "**130 g** cooked (~9 sticks) · Tabasco on side (0 kcal).",
-      "confidence": "78–85% sure · weighed cooked; coat + spray assumed — say if shallow-fried.",
+      "portions": "**130 g** cooked (~9 sticks) \u00b7 Tabasco on side (0 kcal).",
+      "confidence": "78\u201385% sure \u00b7 weighed cooked; coat + spray assumed \u2014 say if shallow-fried.",
       "backfill": false
     },
     {
@@ -4870,22 +4870,22 @@ window.HC = {
       "p": 6,
       "c": 45,
       "f": 5,
-      "notes": "Spray correction (−65 vs ladle). Same sitting as chicken sticks.",
-      "portions": "qatliyan **112 g** cooked · **1** medium house roti · **1 spray**.",
-      "confidence": "78–85% sure · weighed; spray-era correction 2 Nov.",
+      "notes": "Spray correction (\u221265 vs ladle). Same sitting as chicken sticks.",
+      "portions": "qatliyan **112 g** cooked \u00b7 **1** medium house roti \u00b7 **1 spray**.",
+      "confidence": "78\u201385% sure \u00b7 weighed; spray-era correction 2 Nov.",
       "backfill": false
     },
     {
       "date": "2026-10-29",
       "slot": "Dessert",
-      "dish": "Dark chocolate — 2 small squares (bought bar, same household as prior)",
+      "dish": "Dark chocolate \u2014 2 small squares (bought bar, same household as prior)",
       "kcal": 65,
       "p": 1,
       "c": 6,
       "f": 5,
       "notes": "Small treat after evening plate.",
-      "portions": "**2** small squares ≈ **~12 g** (each smaller than the prior ~10 g / 1×1″ piece).",
-      "confidence": "72–80% sure · square size estimated — say grams or milk chocolate if different.",
+      "portions": "**2** small squares \u2248 **~12 g** (each smaller than the prior ~10 g / 1\u00d71\u2033 piece).",
+      "confidence": "72\u201380% sure \u00b7 square size estimated \u2014 say grams or milk chocolate if different.",
       "backfill": false
     },
     {
@@ -4898,20 +4898,20 @@ window.HC = {
       "f": 2,
       "notes": "Locked shelf quick-log.",
       "portions": "",
-      "confidence": "92–95% sure · label (33 g serving).",
+      "confidence": "92\u201395% sure \u00b7 label (33 g serving).",
       "backfill": false
     },
     {
       "date": "2026-10-30",
       "slot": "Breakfast",
-      "dish": "Egg-white omelette (225 g uncooked whites, 1 spray) + 2 Bimbo protein bread + 3 tostas light butter + Galão capsule (1 tsp sucralose)",
+      "dish": "Egg-white omelette (225 g uncooked whites, 1 spray) + 2 Bimbo protein bread + 3 tostas light butter + Gal\u00e3o capsule (1 tsp sucralose)",
       "kcal": 444,
       "p": 44,
       "c": 38,
       "f": 13,
-      "notes": "Strong lean breakfast · butter smear estimated — say if Mimosa light instead.",
-      "portions": "whites **225 g** · spray **1** · Bimbo **2** · tostas **3** · butter ~**1 tsp** · Galão **1** · sucralose skip.",
-      "confidence": "85–90% sure · labels for whites/Bimbo/tostas/Galão; butter smear + spray estimated.",
+      "notes": "Strong lean breakfast \u00b7 butter smear estimated \u2014 say if Mimosa light instead.",
+      "portions": "whites **225 g** \u00b7 spray **1** \u00b7 Bimbo **2** \u00b7 tostas **3** \u00b7 butter ~**1 tsp** \u00b7 Gal\u00e3o **1** \u00b7 sucralose skip.",
+      "confidence": "85\u201390% sure \u00b7 labels for whites/Bimbo/tostas/Gal\u00e3o; butter smear + spray estimated.",
       "backfill": false
     },
     {
@@ -4922,9 +4922,9 @@ window.HC = {
       "p": 78,
       "c": 48,
       "f": 12,
-      "notes": "Leftover sticks batch · rice+dal within starch cap · very high protein plate.",
-      "portions": "chicken sticks **240 g** · daal chawal **150 g** combined.",
-      "confidence": "78–85% sure · sticks weighed + known density; daal/rice mix ratio estimated — say if oily tarka.",
+      "notes": "Leftover sticks batch \u00b7 rice+dal within starch cap \u00b7 very high protein plate.",
+      "portions": "chicken sticks **240 g** \u00b7 daal chawal **150 g** combined.",
+      "confidence": "78\u201385% sure \u00b7 sticks weighed + known density; daal/rice mix ratio estimated \u2014 say if oily tarka.",
       "backfill": false
     },
     {
@@ -4935,9 +4935,9 @@ window.HC = {
       "p": 35,
       "c": 75,
       "f": 34,
-      "notes": "Karachi-style fusion. Mayo is the fat spike — next time thin drizzle keeps this nearer ~600.",
-      "portions": "**370 g** weighed plate · **heavy** mayo/ketchup sauce.",
-      "confidence": "68–76% sure · weighed plate; heavy sauce volume still estimated — say tbsp mayo if you measured.",
+      "notes": "Karachi-style fusion. Mayo is the fat spike \u2014 next time thin drizzle keeps this nearer ~600.",
+      "portions": "**370 g** weighed plate \u00b7 **heavy** mayo/ketchup sauce.",
+      "confidence": "68\u201376% sure \u00b7 weighed plate; heavy sauce volume still estimated \u2014 say tbsp mayo if you measured.",
       "backfill": false
     },
     {
@@ -4948,9 +4948,9 @@ window.HC = {
       "p": 45,
       "c": 53,
       "f": 17,
-      "notes": "Tostas ×5 is a heavier starch hit — butter smear estimated.",
-      "portions": "whites **170 g** · spray **1** · Bimbo **2** · tostas **5** · butter ~**½ tbsp** · chai **1** (200 ml milk + Canderel).",
-      "confidence": "85–90% sure · labels for whites/Bimbo/tostas/chai; butter smear + spray estimated — say if Mimosa or sugar in chai.",
+      "notes": "Tostas \u00d75 is a heavier starch hit \u2014 butter smear estimated.",
+      "portions": "whites **170 g** \u00b7 spray **1** \u00b7 Bimbo **2** \u00b7 tostas **5** \u00b7 butter ~**\u00bd tbsp** \u00b7 chai **1** (200 ml milk + Canderel).",
+      "confidence": "85\u201390% sure \u00b7 labels for whites/Bimbo/tostas/chai; butter smear + spray estimated \u2014 say if Mimosa or sugar in chai.",
       "backfill": false
     },
     {
@@ -4961,9 +4961,9 @@ window.HC = {
       "p": 41,
       "c": 54,
       "f": 12,
-      "notes": "Spray correction (−25 kcal vs ladle assumption). Within ≤2 roti.",
-      "portions": "chicken **100 g** AF · looki bhujia **170 g** · **2** medium house roti · **1 spray** on bhujia.",
-      "confidence": "78–85% sure · weighed; spray-era correction 2 Nov — say if roti big.",
+      "notes": "Spray correction (\u221225 kcal vs ladle assumption). Within \u22642 roti.",
+      "portions": "chicken **100 g** AF \u00b7 looki bhujia **170 g** \u00b7 **2** medium house roti \u00b7 **1 spray** on bhujia.",
+      "confidence": "78\u201385% sure \u00b7 weighed; spray-era correction 2 Nov \u2014 say if roti big.",
       "backfill": false
     },
     {
@@ -4974,22 +4974,22 @@ window.HC = {
       "p": 35,
       "c": 61,
       "f": 16,
-      "notes": "Batido vs Mythos costs ~+34 kcal / −2 P / +3 F on the yogurt alone. Prefer Mythos next tub.",
-      "portions": "Mimosa Batido **200 g** · mix add-ins as usual · tostas **5** · chai **1**.",
-      "confidence": "85–90% sure · Batido + tostas + chai labels; mix add-ins as usual — say if Mimosa Estilo Grego (heavier) instead of Batido.",
+      "notes": "Batido vs Mythos costs ~+34 kcal / \u22122 P / +3 F on the yogurt alone. Prefer Mythos next tub.",
+      "portions": "Mimosa Batido **200 g** \u00b7 mix add-ins as usual \u00b7 tostas **5** \u00b7 chai **1**.",
+      "confidence": "85\u201390% sure \u00b7 Batido + tostas + chai labels; mix add-ins as usual \u2014 say if Mimosa Estilo Grego (heavier) instead of Batido.",
       "backfill": false
     },
     {
       "date": "2026-11-01",
       "slot": "Dinner",
-      "dish": "Chicken breast botiyan 100 g + beef–onion stew 225 g (50/50) + 2 roti + 1 tosta with 1 tsp PB + 1 medium orange + 2 small keeno",
+      "dish": "Chicken breast botiyan 100 g + beef\u2013onion stew 225 g (50/50) + 2 roti + 1 tosta with 1 tsp PB + 1 medium orange + 2 small keeno",
       "kcal": 890,
       "p": 71,
       "c": 99,
       "f": 26,
-      "notes": "Spray-era stew correction (−75). Fruit OK. PB tsp rare add-on.",
-      "portions": "chicken **100 g** · stew **225 g** (≈112 g beef + 112 g onion) · **2** medium roti · tosta **1** · PB **1 tsp** · orange **1** medium · keeno **2** small.",
-      "confidence": "75–82% sure · weighed; stew fat revised for spray-era cook 2 Nov — say if ladled oil.",
+      "notes": "Spray-era stew correction (\u221275). Fruit OK. PB tsp rare add-on.",
+      "portions": "chicken **100 g** \u00b7 stew **225 g** (\u2248112 g beef + 112 g onion) \u00b7 **2** medium roti \u00b7 tosta **1** \u00b7 PB **1 tsp** \u00b7 orange **1** medium \u00b7 keeno **2** small.",
+      "confidence": "75\u201382% sure \u00b7 weighed; stew fat revised for spray-era cook 2 Nov \u2014 say if ladled oil.",
       "backfill": false
     },
     {
@@ -5001,8 +5001,8 @@ window.HC = {
       "c": 39,
       "f": 10,
       "notes": "Apple swaps in for berries (~+45 kcal vs ~40 g strawberries). Still prefer Mythos next tub.",
-      "portions": "Mimosa Batido **220 g** · granola **1 tbsp** · whey **1 scoop** · apple **1** small · Buondi **1** · sugar **1 tsp**.",
-      "confidence": "85–90% sure · Batido + apple + usual mix add-ins; tsp assumed **sugar** — say if Canderel.",
+      "portions": "Mimosa Batido **220 g** \u00b7 granola **1 tbsp** \u00b7 whey **1 scoop** \u00b7 apple **1** small \u00b7 Buondi **1** \u00b7 sugar **1 tsp**.",
+      "confidence": "85\u201390% sure \u00b7 Batido + apple + usual mix add-ins; tsp assumed **sugar** \u2014 say if Canderel.",
       "backfill": false
     },
     {
@@ -5013,22 +5013,22 @@ window.HC = {
       "p": 54,
       "c": 39,
       "f": 9,
-      "notes": "Corrected 2 Nov from ladle-oil assumption after spray confirmation. Rice within 200 g · no roti.",
-      "portions": "chicken **92 g** · rice **100 g** · bhindi gosht **150 g** · **1 spray** cook (household default since ~mid-Oct).",
-      "confidence": "78–85% sure · all weighed; spray confirmed for gosht — say if pot oil/tarka was used.",
+      "notes": "Corrected 2 Nov from ladle-oil assumption after spray confirmation. Rice within 200 g \u00b7 no roti.",
+      "portions": "chicken **92 g** \u00b7 rice **100 g** \u00b7 bhindi gosht **150 g** \u00b7 **1 spray** cook (household default since ~mid-Oct).",
+      "confidence": "78\u201385% sure \u00b7 all weighed; spray confirmed for gosht \u2014 say if pot oil/tarka was used.",
       "backfill": false
     },
     {
       "date": "2026-11-02",
       "slot": "Evening",
-      "dish": "Chicken breast botiyan 92 g + tehari 200 g + tomato–onion salad 20 g + 2 medium oranges",
+      "dish": "Chicken breast botiyan 92 g + tehari 200 g + tomato\u2013onion salad 20 g + 2 medium oranges",
       "kcal": 560,
       "p": 38,
       "c": 91,
       "f": 8,
-      "notes": "Tehari = starch for this plate (≤200 g). Second chicken plate today.",
-      "portions": "chicken **92 g** · tehari **200 g** · salad **20 g** · oranges **2** medium.",
-      "confidence": "78–85% sure · weighed; tehari from your prior low-oil log — say if this pot was oilier.",
+      "notes": "Tehari = starch for this plate (\u2264200 g). Second chicken plate today.",
+      "portions": "chicken **92 g** \u00b7 tehari **200 g** \u00b7 salad **20 g** \u00b7 oranges **2** medium.",
+      "confidence": "78\u201385% sure \u00b7 weighed; tehari from your prior low-oil log \u2014 say if this pot was oilier.",
       "backfill": false
     },
     {
@@ -5039,22 +5039,22 @@ window.HC = {
       "p": 24,
       "c": 4,
       "f": 2,
-      "notes": "Locked shelf quick-log. ~100 mg caffeine — late for coffee whey.",
+      "notes": "Locked shelf quick-log. ~100 mg caffeine \u2014 late for coffee whey.",
       "portions": "",
-      "confidence": "92–95% sure · label (33 g serving).",
+      "confidence": "92\u201395% sure \u00b7 label (33 g serving).",
       "backfill": false
     },
     {
       "date": "2026-11-03",
       "slot": "Breakfast",
-      "dish": "4 whole eggs fried (1 spray) + Continente Light Café (250 ml / ~20 g protein) + 2 Continente classic bread slices",
+      "dish": "4 whole eggs fried (1 spray) + Continente Light Caf\u00e9 (250 ml / ~20 g protein) + 2 Continente classic bread slices",
       "kcal": 588,
       "p": 51,
       "c": 43,
       "f": 23,
-      "notes": "Strong protein start. Classic bread not Bimbo — more carbs, less protein per slice.",
-      "portions": "eggs **4** · spray **1** · Light Café **1** carton · Continente bread **2** slices.",
-      "confidence": "88–92% sure · bread + café labels; large-egg assumption + spray.",
+      "notes": "Strong protein start. Classic bread not Bimbo \u2014 more carbs, less protein per slice.",
+      "portions": "eggs **4** \u00b7 spray **1** \u00b7 Light Caf\u00e9 **1** carton \u00b7 Continente bread **2** slices.",
+      "confidence": "88\u201392% sure \u00b7 bread + caf\u00e9 labels; large-egg assumption + spray.",
       "backfill": false
     },
     {
@@ -5066,34 +5066,34 @@ window.HC = {
       "c": 5,
       "f": 18,
       "notes": "Protein-dense plate. No starch logged with this.",
-      "portions": "**141 g** cooked (~9 pieces) · AF / spray assumed · beef mince assumed (household seekh).",
-      "confidence": "70–78% sure · weighed; mince fat % + beef vs chicken unknown — say if chicken mince or very fatty.",
+      "portions": "**141 g** cooked (~9 pieces) \u00b7 AF / spray assumed \u00b7 beef mince assumed (household seekh).",
+      "confidence": "70\u201378% sure \u00b7 weighed; mince fat % + beef vs chicken unknown \u2014 say if chicken mince or very fatty.",
       "backfill": false
     },
     {
       "date": "2026-11-03",
       "slot": "Dinner",
-      "dish": "AF beef seekh kebab 80 g + white rice 100 g + Bahu Rani 219 g (brinjal + regular yogurt, 2–3 spray) + 2 large oranges",
+      "dish": "AF beef seekh kebab 80 g + white rice 100 g + Bahu Rani 219 g (brinjal + regular yogurt, 2\u20133 spray) + 2 large oranges",
       "kcal": 605,
       "p": 31,
       "c": 89,
       "f": 15,
-      "notes": "“Began” = brinjal. Spray-only Bahu Rani — macros held near prior yogurt+baingan density.",
-      "portions": "seekh **80 g** · rice **100 g** · Bahu Rani **219 g** · oranges **2** large · cook fat **2–3 spray** (shared pot).",
-      "confidence": "78–85% sure · weighed; brinjal + regular yogurt + 2–3 spray confirmed (not pot oil / besan).",
+      "notes": "\u201cBegan\u201d = brinjal. Spray-only Bahu Rani \u2014 macros held near prior yogurt+baingan density.",
+      "portions": "seekh **80 g** \u00b7 rice **100 g** \u00b7 Bahu Rani **219 g** \u00b7 oranges **2** large \u00b7 cook fat **2\u20133 spray** (shared pot).",
+      "confidence": "78\u201385% sure \u00b7 weighed; brinjal + regular yogurt + 2\u20133 spray confirmed (not pot oil / besan).",
       "backfill": false
     },
     {
       "date": "2026-11-04",
       "slot": "Breakfast",
-      "dish": "4 whole eggs (1 spray) + 2 Continente classic bread slices + Galão capsule + 1 tsp sucralose",
+      "dish": "4 whole eggs (1 spray) + 2 Continente classic bread slices + Gal\u00e3o capsule + 1 tsp sucralose",
       "kcal": 498,
       "p": 33,
       "c": 34,
       "f": 24,
-      "notes": "No Light Café today — ~20 g less protein vs yesterday’s breakfast. Protein light for AM; add whey/chicken later.",
-      "portions": "eggs **4** · spray **1** · Continente bread **2** slices · Galão **1** capsule · sucralose **1 tsp** (0 kcal).",
-      "confidence": "88–92% sure · bread + Galão labels; large-egg + spray assumed — say if no spray / Bimbo instead.",
+      "notes": "No Light Caf\u00e9 today \u2014 ~20 g less protein vs yesterday\u2019s breakfast. Protein light for AM; add whey/chicken later.",
+      "portions": "eggs **4** \u00b7 spray **1** \u00b7 Continente bread **2** slices \u00b7 Gal\u00e3o **1** capsule \u00b7 sucralose **1 tsp** (0 kcal).",
+      "confidence": "88\u201392% sure \u00b7 bread + Gal\u00e3o labels; large-egg + spray assumed \u2014 say if no spray / Bimbo instead.",
       "backfill": false
     },
     {
@@ -5105,8 +5105,8 @@ window.HC = {
       "c": 38,
       "f": 12,
       "notes": "Same seekh + rice as yesterday dinner, smaller Bahu Rani, no fruit. Day protein still light (~58 g so far).",
-      "portions": "seekh **80 g** · rice **100 g** · Bahu Rani **100 g**.",
-      "confidence": "78–85% sure · weighed; same Bahu Rani pot density as 3 Nov — say if extra oil today.",
+      "portions": "seekh **80 g** \u00b7 rice **100 g** \u00b7 Bahu Rani **100 g**.",
+      "confidence": "78\u201385% sure \u00b7 weighed; same Bahu Rani pot density as 3 Nov \u2014 say if extra oil today.",
       "backfill": false
     },
     {
@@ -5119,7 +5119,7 @@ window.HC = {
       "f": 0,
       "notes": "Fruit after lunch.",
       "portions": "banana **1** medium (~118 g).",
-      "confidence": "90–95% sure · standard medium banana.",
+      "confidence": "90\u201395% sure \u00b7 standard medium banana.",
       "backfill": false
     },
     {
@@ -5131,21 +5131,21 @@ window.HC = {
       "c": 82,
       "f": 22,
       "notes": "No-oil beef helps protein. Day still short of 150 g P unless another snack/whey.",
-      "portions": "aloo matar gajar **192 g** · roti **2** medium · beef tikka boti **120 g** · cook fat **none** on beef (spices only).",
-      "confidence": "72–80% sure · weighed sabzi+beef; roti unweighed; beef fat % + sabzi oil unknown — say if pot oil on sabzi.",
+      "portions": "aloo matar gajar **192 g** \u00b7 roti **2** medium \u00b7 beef tikka boti **120 g** \u00b7 cook fat **none** on beef (spices only).",
+      "confidence": "72\u201380% sure \u00b7 weighed sabzi+beef; roti unweighed; beef fat % + sabzi oil unknown \u2014 say if pot oil on sabzi.",
       "backfill": false
     },
     {
       "date": "2026-11-04",
       "slot": "Evening",
-      "dish": "Continente Light Café 250 ml (~20 g protein)",
+      "dish": "Continente Light Caf\u00e9 250 ml (~20 g protein)",
       "kcal": 135,
       "p": 20,
       "c": 13,
       "f": 1,
       "notes": "Good lean P closer for the day (~126 g running).",
-      "portions": "Light Café **1** carton (250 ml).",
-      "confidence": "92–95% sure · locked shelf label.",
+      "portions": "Light Caf\u00e9 **1** carton (250 ml).",
+      "confidence": "92\u201395% sure \u00b7 locked shelf label.",
       "backfill": false
     },
     {
@@ -5156,9 +5156,9 @@ window.HC = {
       "p": 30,
       "c": 27,
       "f": 20,
-      "notes": "Light AM. Protein still needs a push later (chicken/whey/Light Café).",
-      "portions": "whole eggs **2** · whites **2** · spray **1** · tostas **3** · butter ~**1 tsp** lightly across · chai **1** (200 ml meio-gordo, Canderel assumed).",
-      "confidence": "85–90% sure · tostas + chai labels; butter smear + large-egg size estimated — say if sugar in chai / more butter.",
+      "notes": "Light AM. Protein still needs a push later (chicken/whey/Light Caf\u00e9).",
+      "portions": "whole eggs **2** \u00b7 whites **2** \u00b7 spray **1** \u00b7 tostas **3** \u00b7 butter ~**1 tsp** lightly across \u00b7 chai **1** (200 ml meio-gordo, Canderel assumed).",
+      "confidence": "85\u201390% sure \u00b7 tostas + chai labels; butter smear + large-egg size estimated \u2014 say if sugar in chai / more butter.",
       "backfill": false
     },
     {
@@ -5169,9 +5169,9 @@ window.HC = {
       "p": 23,
       "c": 105,
       "f": 36,
-      "notes": "Corrected: takeout, not canteen — higher oil/sauce. Starch-heavy, protein light.",
-      "portions": "noodles ~**300–350 g** cooked with veg + takeout oil/sauce sheen · dumplings **2** veg · no meat visible.",
-      "confidence": "65–75% sure · photo + takeout confirmed; oil/sauce still estimated — say if plate unfinished or dumplings fried.",
+      "notes": "Corrected: takeout, not canteen \u2014 higher oil/sauce. Starch-heavy, protein light.",
+      "portions": "noodles ~**300\u2013350 g** cooked with veg + takeout oil/sauce sheen \u00b7 dumplings **2** veg \u00b7 no meat visible.",
+      "confidence": "65\u201375% sure \u00b7 photo + takeout confirmed; oil/sauce still estimated \u2014 say if plate unfinished or dumplings fried.",
       "backfill": false
     },
     {
@@ -5182,9 +5182,9 @@ window.HC = {
       "p": 2,
       "c": 17,
       "f": 6,
-      "notes": "Mithai dense; logged mid–high. Rare OK — don’t stack more sweets today.",
-      "portions": "gulab jamun **~⅓–½** small ball · kaju katli **1** small diamond.",
-      "confidence": "60–70% sure · bite/piece size photo-free estimate — say if full jamun or big katli.",
+      "notes": "Mithai dense; logged mid\u2013high. Rare OK \u2014 don\u2019t stack more sweets today.",
+      "portions": "gulab jamun **~\u2153\u2013\u00bd** small ball \u00b7 kaju katli **1** small diamond.",
+      "confidence": "60\u201370% sure \u00b7 bite/piece size photo-free estimate \u2014 say if full jamun or big katli.",
       "backfill": false
     },
     {
@@ -5195,22 +5195,22 @@ window.HC = {
       "p": 108,
       "c": 2,
       "f": 16,
-      "notes": "Big lean protein closer for the day. Day kcal runs high from lunch takeout — this plate is the right kind of calories.",
-      "portions": "total weighed **424 g** · bones discarded **80 g** · edible meat **344 g** · cook fat **1 spray**.",
-      "confidence": "78–85% sure · bone subtract solid; assume mostly lean boti — say if thighs/skin-on heavy.",
+      "notes": "Big lean protein closer for the day. Day kcal runs high from lunch takeout \u2014 this plate is the right kind of calories.",
+      "portions": "total weighed **424 g** \u00b7 bones discarded **80 g** \u00b7 edible meat **344 g** \u00b7 cook fat **1 spray**.",
+      "confidence": "78\u201385% sure \u00b7 bone subtract solid; assume mostly lean boti \u2014 say if thighs/skin-on heavy.",
       "backfill": false
     },
     {
       "date": "2026-11-05",
       "slot": "Evening snack",
-      "dish": "70% dark cooking chocolate — 1 piece ≈ index-finger length",
+      "dish": "70% dark cooking chocolate \u2014 1 piece \u2248 index-finger length",
       "kcal": 80,
       "p": 1,
       "c": 6,
       "f": 5,
-      "notes": "Same cooking chocolate as prior. Day already over band — rare OK.",
-      "portions": "~**12–15 g** estimated (finger-length stick of cooking bar).",
-      "confidence": "60–70% sure · length-only estimate — weigh next time (~10 g vs 20 g swings hard).",
+      "notes": "Same cooking chocolate as prior. Day already over band \u2014 rare OK.",
+      "portions": "~**12\u201315 g** estimated (finger-length stick of cooking bar).",
+      "confidence": "60\u201370% sure \u00b7 length-only estimate \u2014 weigh next time (~10 g vs 20 g swings hard).",
       "backfill": false
     },
     {
@@ -5221,61 +5221,61 @@ window.HC = {
       "p": 0,
       "c": 16,
       "f": 0,
-      "notes": "Late caffeine — may hit sleep. Zero locked at **5 kcal / can**.",
-      "portions": "apple **1** small · Red Bull Zero **250 ml** can.",
-      "confidence": "92–95% sure · small-apple default + Zero label from Hassan (2 kcal/100 ml, 250 ml).",
+      "notes": "Late caffeine \u2014 may hit sleep. Zero locked at **5 kcal / can**.",
+      "portions": "apple **1** small \u00b7 Red Bull Zero **250 ml** can.",
+      "confidence": "92\u201395% sure \u00b7 small-apple default + Zero label from Hassan (2 kcal/100 ml, 250 ml).",
       "backfill": false
     },
     {
       "date": "2026-11-06",
       "slot": "Breakfast",
-      "dish": "Mythos GY 2% 100 g + Philadelphia cottage 50 g + Critical Whey Chocolate Milkshake 1 scoop + Origens granola 2 heaped tbsp + 1 very small apple + 6–7 fresh blueberries",
+      "dish": "Mythos GY 2% 100 g + Philadelphia cottage 50 g + Critical Whey Chocolate Milkshake 1 scoop + Origens granola 2 heaped tbsp + 1 very small apple + 6\u20137 fresh blueberries",
       "kcal": 390,
       "p": 40,
       "c": 37,
       "f": 9,
       "notes": "Heaped granola bump vs level tbsp. Solid AM protein.",
-      "portions": "Mythos **100 g** · cottage **50 g** · whey **1 scoop** (33 g Chocolate) · granola **2 heaped tbsp (~28 g)** · apple **1** very small · blueberries **6–7**.",
-      "confidence": "88–92% sure · Mythos + cottage + whey locked; heaped tbsp ≈28 g (weigh once to confirm).",
+      "portions": "Mythos **100 g** \u00b7 cottage **50 g** \u00b7 whey **1 scoop** (33 g Chocolate) \u00b7 granola **2 heaped tbsp (~28 g)** \u00b7 apple **1** very small \u00b7 blueberries **6\u20137**.",
+      "confidence": "88\u201392% sure \u00b7 Mythos + cottage + whey locked; heaped tbsp \u224828 g (weigh once to confirm).",
       "backfill": false
     },
     {
       "date": "2026-11-06",
       "slot": "Lunch",
-      "dish": "Chicken botiyan 124 g (leftover AF tandoori assumed) + arvi bhujia 187 g (1 spray) + melon 167 g · no roti",
+      "dish": "Chicken botiyan 124 g (leftover AF tandoori assumed) + arvi bhujia 187 g (1 spray) + melon 167 g \u00b7 no roti",
       "kcal": 453,
       "p": 43,
       "c": 47,
       "f": 10,
-      "notes": "No roti — good starch control. Arvi denser than looki; spray-era fat only.",
-      "portions": "botiyan **124 g** edible · arvi bhujia **187 g** · melon **167 g** (orange / meloa) · cook fat **spray** on arvi.",
-      "confidence": "75–82% sure · weighed; assume leftover Shan tandoori chicken — say if beef botiyan or pot oil on arvi.",
+      "notes": "No roti \u2014 good starch control. Arvi denser than looki; spray-era fat only.",
+      "portions": "botiyan **124 g** edible \u00b7 arvi bhujia **187 g** \u00b7 melon **167 g** (orange / meloa) \u00b7 cook fat **spray** on arvi.",
+      "confidence": "75\u201382% sure \u00b7 weighed; assume leftover Shan tandoori chicken \u2014 say if beef botiyan or pot oil on arvi.",
       "backfill": false
     },
     {
       "date": "2026-11-06",
       "slot": "Snack",
-      "dish": "Continente Light Café 250 ml (~20 g protein)",
+      "dish": "Continente Light Caf\u00e9 250 ml (~20 g protein)",
       "kcal": 135,
       "p": 20,
       "c": 13,
       "f": 1,
       "notes": "Lean P top-up.",
-      "portions": "Light Café **1** carton (250 ml).",
-      "confidence": "92–95% sure · locked shelf label.",
+      "portions": "Light Caf\u00e9 **1** carton (250 ml).",
+      "confidence": "92\u201395% sure \u00b7 locked shelf label.",
       "backfill": false
     },
     {
       "date": "2026-11-06",
       "slot": "Dinner",
-      "dish": "Homemade chicken biryani (1 spray) — chicken botiyan with bones 240 g + rice 200 g",
+      "dish": "Homemade chicken biryani (1 spray) \u2014 chicken botiyan with bones 240 g + rice 200 g",
       "kcal": 610,
       "p": 67,
       "c": 57,
       "f": 11,
-      "notes": "Rice at 200 g cap. Spray-era biryani — much leaner than classic oily biryani.",
-      "portions": "chicken bone-in **240 g** (~**195 g** edible @ ~19% bone from 5 Nov ratio) · biryani rice **200 g** · cook fat **1 spray** (pot).",
-      "confidence": "72–80% sure · weighed; bone % assumed from prior plate — say edible meat grams or if pot had more than spray.",
+      "notes": "Rice at 200 g cap. Spray-era biryani \u2014 much leaner than classic oily biryani.",
+      "portions": "chicken bone-in **240 g** (~**195 g** edible @ ~19% bone from 5 Nov ratio) \u00b7 biryani rice **200 g** \u00b7 cook fat **1 spray** (pot).",
+      "confidence": "72\u201380% sure \u00b7 weighed; bone % assumed from prior plate \u2014 say edible meat grams or if pot had more than spray.",
       "backfill": false
     },
     {
@@ -5286,35 +5286,35 @@ window.HC = {
       "p": 2,
       "c": 11,
       "f": 11,
-      "notes": "Weighed — cleaner than finger estimate.",
+      "notes": "Weighed \u2014 cleaner than finger estimate.",
       "portions": "chocolate **25 g** (weighed).",
-      "confidence": "90–95% sure · weighed; same cooking bar density.",
+      "confidence": "90\u201395% sure \u00b7 weighed; same cooking bar density.",
       "backfill": false
     },
     {
       "date": "2026-11-07",
       "slot": "Breakfast",
-      "dish": "Mythos GY 2% 200 g + Philadelphia cottage 50 g + 1 tbsp Origens granola + 1 scoop Chocolate whey + 2 apples (25 g each) + pineapple 25 g + Continente Light Café Cacau 250 ml",
+      "dish": "Mythos GY 2% 200 g + Philadelphia cottage 50 g + 1 tbsp Origens granola + 1 scoop Chocolate whey + 2 apples (25 g each) + pineapple 25 g + Continente Light Caf\u00e9 Cacau 250 ml",
       "kcal": 500,
       "p": 62,
       "c": 41,
       "f": 9,
-      "notes": "Corrected fruit weights + cottage. Cacau café not shelved yet.",
-      "portions": "Mythos **200 g** · cottage **50 g** · granola **1 tbsp (~10 g)** · whey **1 scoop** Chocolate · apples **2 × 25 g** · pineapple **25 g** · Light Café Cacau **250 ml**.",
-      "confidence": "88–92% sure · weighed fruit + locked labels; level tbsp granola assumed — say if heaped.",
+      "notes": "Corrected fruit weights + cottage. Cacau caf\u00e9 not shelved yet.",
+      "portions": "Mythos **200 g** \u00b7 cottage **50 g** \u00b7 granola **1 tbsp (~10 g)** \u00b7 whey **1 scoop** Chocolate \u00b7 apples **2 \u00d7 25 g** \u00b7 pineapple **25 g** \u00b7 Light Caf\u00e9 Cacau **250 ml**.",
+      "confidence": "88\u201392% sure \u00b7 weighed fruit + locked labels; level tbsp granola assumed \u2014 say if heaped.",
       "backfill": false
     },
     {
       "date": "2026-11-07",
       "slot": "Lunch",
-      "dish": "Leftover spray biryani — chicken botiyan 200 g (bone-in assumed) + biryani rice 150 g + Greek yogurt 20 g",
+      "dish": "Leftover spray biryani \u2014 chicken botiyan 200 g (bone-in assumed) + biryani rice 150 g + Greek yogurt 20 g",
       "kcal": 497,
       "p": 57,
       "c": 44,
       "f": 10,
       "notes": "Same spray biryani batch as 6 Nov dinner.",
-      "portions": "botiyan bone-in **200 g** (~**162 g** edible) · rice **150 g** · Mythos/GY **20 g**.",
-      "confidence": "75–82% sure · weighed; bone % from prior biryani plate — say if 200 g was edible meat only.",
+      "portions": "botiyan bone-in **200 g** (~**162 g** edible) \u00b7 rice **150 g** \u00b7 Mythos/GY **20 g**.",
+      "confidence": "75\u201382% sure \u00b7 weighed; bone % from prior biryani plate \u2014 say if 200 g was edible meat only.",
       "backfill": false
     },
     {
@@ -5327,20 +5327,20 @@ window.HC = {
       "f": 0,
       "notes": "Fruit snack.",
       "portions": "melon **220 g**.",
-      "confidence": "90–95% sure · weighed; same melon type as 6 Nov.",
+      "confidence": "90\u201395% sure \u00b7 weighed; same melon type as 6 Nov.",
       "backfill": false
     },
     {
       "date": "2026-11-07",
       "slot": "Dinner",
-      "dish": "Leftover spray biryani — chicken botiyan 172 g (bone-in assumed) + biryani rice 221 g + Greek yogurt 20 g",
+      "dish": "Leftover spray biryani \u2014 chicken botiyan 172 g (bone-in assumed) + biryani rice 221 g + Greek yogurt 20 g",
       "kcal": 554,
       "p": 52,
       "c": 63,
       "f": 10,
-      "notes": "Same spray batch. Rice 221 g — note for next plate.",
-      "portions": "botiyan bone-in **172 g** (~**140 g** edible) · rice **221 g** · Mythos/GY **20 g**.",
-      "confidence": "75–82% sure · weighed; bone % from prior plate — say if 172 g edible only. Rice slightly over 200 g cap.",
+      "notes": "Same spray batch. Rice 221 g \u2014 note for next plate.",
+      "portions": "botiyan bone-in **172 g** (~**140 g** edible) \u00b7 rice **221 g** \u00b7 Mythos/GY **20 g**.",
+      "confidence": "75\u201382% sure \u00b7 weighed; bone % from prior plate \u2014 say if 172 g edible only. Rice slightly over 200 g cap.",
       "backfill": false
     },
     {
@@ -5352,9 +5352,9 @@ window.HC = {
       "p": 2,
       "c": 11,
       "f": 11,
-      "notes": "Same cooking bar as 6 Nov. Eaten 2026-11-07 23:50 (Lisbon) — not 8 Nov.",
+      "notes": "Same cooking bar as 6 Nov. Eaten 2026-11-07 23:50 (Lisbon) \u2014 not 8 Nov.",
       "portions": "chocolate **25 g** (same as 6 Nov weighed piece).",
-      "confidence": "88–92% sure · same weighed portion as yesterday — say if different size.",
+      "confidence": "88\u201392% sure \u00b7 same weighed portion as yesterday \u2014 say if different size.",
       "backfill": false
     },
     {
@@ -5366,8 +5366,8 @@ window.HC = {
       "c": 22,
       "f": 0,
       "notes": "Fruit + black espresso.",
-      "portions": "apple **1** very small · keenu **1** very small · espresso **1**.",
-      "confidence": "88–92% sure · fruit size stated; espresso ~negligible.",
+      "portions": "apple **1** very small \u00b7 keenu **1** very small \u00b7 espresso **1**.",
+      "confidence": "88\u201392% sure \u00b7 fruit size stated; espresso ~negligible.",
       "backfill": false
     },
     {
@@ -5378,9 +5378,9 @@ window.HC = {
       "p": 56,
       "c": 104,
       "f": 60,
-      "notes": "Both takeout. Sandwich photo shows fried egg + creamy mayo — included. Pizza mid–high oil/cheese.",
-      "portions": "pizza **2** slices (ref photo) · crispy chicken sandwich **1/2** (thick toast, breaded chicken, egg, mayo, lettuce).",
-      "confidence": "68–76% sure · photo portions; takeout oil/mayo/crust density estimated — say if thin crust or light mayo.",
+      "notes": "Both takeout. Sandwich photo shows fried egg + creamy mayo \u2014 included. Pizza mid\u2013high oil/cheese.",
+      "portions": "pizza **2** slices (ref photo) \u00b7 crispy chicken sandwich **1/2** (thick toast, breaded chicken, egg, mayo, lettuce).",
+      "confidence": "68\u201376% sure \u00b7 photo portions; takeout oil/mayo/crust density estimated \u2014 say if thin crust or light mayo.",
       "backfill": false
     },
     {
@@ -5391,22 +5391,22 @@ window.HC = {
       "p": 19,
       "c": 32,
       "f": 15,
-      "notes": "Phulki oil mid–high for small bowl; chai milk + sucralose (not sugar).",
-      "portions": "dahi phulki **1** small bowl · chai **1** (meio-gordo milk assumed) · sucralose **1 tsp**.",
-      "confidence": "70–78% sure · no bowl photo; phulki count/oil estimated — say grams or fritter count.",
+      "notes": "Phulki oil mid\u2013high for small bowl; chai milk + sucralose (not sugar).",
+      "portions": "dahi phulki **1** small bowl \u00b7 chai **1** (meio-gordo milk assumed) \u00b7 sucralose **1 tsp**.",
+      "confidence": "70\u201378% sure \u00b7 no bowl photo; phulki count/oil estimated \u2014 say grams or fritter count.",
       "backfill": false
     },
     {
       "date": "2026-11-08",
       "slot": "Late evening",
-      "dish": "Fruit chaat 400 g — apple, oranges, corn, blueberries",
+      "dish": "Fruit chaat 400 g \u2014 apple, oranges, corn, blueberries",
       "kcal": 250,
       "p": 5,
       "c": 59,
       "f": 2,
       "notes": "Closes the day on deficit priority. Protein still soft for Nov 8.",
-      "portions": "mixed bowl **400 g** weighed · apple · oranges · corn · blueberries (shares not weighed).",
-      "confidence": "82–88% sure · weighed total; corn share estimated — say if corn was most of the bowl.",
+      "portions": "mixed bowl **400 g** weighed \u00b7 apple \u00b7 oranges \u00b7 corn \u00b7 blueberries (shares not weighed).",
+      "confidence": "82\u201388% sure \u00b7 weighed total; corn share estimated \u2014 say if corn was most of the bowl.",
       "backfill": false
     },
     {
@@ -5417,9 +5417,9 @@ window.HC = {
       "p": 46,
       "c": 46,
       "f": 10,
-      "notes": "Same chaat mix as 8 Nov. Level tbsp granola assumed — say if heaped.",
-      "portions": "chaat **150 g** · Mythos **200 g** · cottage **50 g** · whey **1 scoop** Chocolate · granola **2 tbsp (~20 g)**.",
-      "confidence": "85–90% sure · weighed chaat + locked labels; level tbsp granola — say if heaped (~+30 kcal).",
+      "notes": "Same chaat mix as 8 Nov. Level tbsp granola assumed \u2014 say if heaped.",
+      "portions": "chaat **150 g** \u00b7 Mythos **200 g** \u00b7 cottage **50 g** \u00b7 whey **1 scoop** Chocolate \u00b7 granola **2 tbsp (~20 g)**.",
+      "confidence": "85\u201390% sure \u00b7 weighed chaat + locked labels; level tbsp granola \u2014 say if heaped (~+30 kcal).",
       "backfill": false
     },
     {
@@ -5430,9 +5430,9 @@ window.HC = {
       "p": 23,
       "c": 30,
       "f": 8,
-      "notes": "Classic bread not Bimbo — more C, less P per slice.",
-      "portions": "whole egg **1** · whites **100 g** · spray **1** · classic bread **2**.",
-      "confidence": "90–94% sure · bread + whites labels; large-egg + spray.",
+      "notes": "Classic bread not Bimbo \u2014 more C, less P per slice.",
+      "portions": "whole egg **1** \u00b7 whites **100 g** \u00b7 spray **1** \u00b7 classic bread **2**.",
+      "confidence": "90\u201394% sure \u00b7 bread + whites labels; large-egg + spray.",
       "backfill": false
     },
     {
@@ -5445,7 +5445,7 @@ window.HC = {
       "f": 0,
       "notes": "Fruit snack.",
       "portions": "melon **290 g**.",
-      "confidence": "90–95% sure · weighed; same melon type as recent.",
+      "confidence": "90\u201395% sure \u00b7 weighed; same melon type as recent.",
       "backfill": false
     },
     {
@@ -5457,8 +5457,8 @@ window.HC = {
       "c": 51,
       "f": 31,
       "notes": "Strong protein dinner. Starch = 2 roti only (no rice).",
-      "portions": "chicken breast tenders **200 g** · qeema **150 g** · roti **2** · cook fat **1 spray** each on chicken + qeema.",
-      "confidence": "72–80% sure · weighed; qeema assumed beef khara-style + spray — say if chicken mince or veg-heavy kachri mix.",
+      "portions": "chicken breast tenders **200 g** \u00b7 qeema **150 g** \u00b7 roti **2** \u00b7 cook fat **1 spray** each on chicken + qeema.",
+      "confidence": "72\u201380% sure \u00b7 weighed; qeema assumed beef khara-style + spray \u2014 say if chicken mince or veg-heavy kachri mix.",
       "backfill": false
     },
     {
@@ -5469,48 +5469,48 @@ window.HC = {
       "p": 1,
       "c": 3,
       "f": 3,
-      "notes": "Small weighed piece — clean close.",
+      "notes": "Small weighed piece \u2014 clean close.",
       "portions": "chocolate **6.2 g** (weighed).",
-      "confidence": "92–95% sure · weighed; same cooking bar density.",
+      "confidence": "92\u201395% sure \u00b7 weighed; same cooking bar density.",
       "backfill": false
     },
     {
       "date": "2026-11-10",
       "slot": "Breakfast",
-      "dish": "GY mix — Mythos 150 g + Philadelphia cottage 50 g + Critical Whey Chocolate 1 scoop + Origens granola 2 tbsp + 7–8 berries",
+      "dish": "GY mix \u2014 Mythos 150 g + Philadelphia cottage 50 g + Critical Whey Chocolate 1 scoop + Origens granola 2 tbsp + 7\u20138 berries",
       "kcal": 341,
       "p": 41,
       "c": 24,
       "f": 8,
-      "notes": "New locked GY mix base (10 Nov). Fruit type may swap; qty stays ~7–8 berries / equal small fruit.",
-      "portions": "Mythos **150 g** · cottage **50 g** · whey **1 scoop** · granola **2 level tbsp (~20 g)** · berries **7–8**.",
-      "confidence": "88–92% sure · locked mix + labels; level tbsp granola — say if heaped.",
+      "notes": "New locked GY mix base (10 Nov). Fruit type may swap; qty stays ~7\u20138 berries / equal small fruit.",
+      "portions": "Mythos **150 g** \u00b7 cottage **50 g** \u00b7 whey **1 scoop** \u00b7 granola **2 level tbsp (~20 g)** \u00b7 berries **7\u20138**.",
+      "confidence": "88\u201392% sure \u00b7 locked mix + labels; level tbsp granola \u2014 say if heaped.",
       "backfill": false
     },
     {
       "date": "2026-11-10",
       "slot": "Snack",
-      "dish": "Knorr Gourmet tomato + mozzarella soup — 1 of 2 pack bowls (250 ml portion)",
+      "dish": "Knorr Gourmet tomato + mozzarella soup \u2014 1 of 2 pack bowls (250 ml portion)",
       "kcal": 122,
       "p": 4,
       "c": 18,
       "f": 4,
       "notes": "Low-kcal warm bowl. Salt ~1.6 g this portion.",
-      "portions": "**1** bowl / **½** pack (full pack makes 2 × 250 ml).",
-      "confidence": "95–98% sure · pack label; half of 2-bowl pack.",
+      "portions": "**1** bowl / **\u00bd** pack (full pack makes 2 \u00d7 250 ml).",
+      "confidence": "95\u201398% sure \u00b7 pack label; half of 2-bowl pack.",
       "backfill": false
     },
     {
       "date": "2026-11-10",
       "slot": "Snack 2",
-      "dish": "Continente classic bread — 1/5 slice, air-fried (no spray stated)",
+      "dish": "Continente classic bread \u2014 1/5 slice, air-fried (no spray stated)",
       "kcal": 16,
       "p": 1,
       "c": 3,
       "f": 0,
       "notes": "Tiny crisp with soup.",
       "portions": "classic bread **0.2** slice.",
-      "confidence": "90–94% sure · label math; say if spray on the bread.",
+      "confidence": "90\u201394% sure \u00b7 label math; say if spray on the bread.",
       "backfill": false
     },
     {
@@ -5522,8 +5522,8 @@ window.HC = {
       "c": 46,
       "f": 20,
       "notes": "One starch (roti). Light chocolate close.",
-      "portions": "chicken breast boti **100 g** (tikka-style / spray assumed) · qeema **80 g** (spray assumed) · roti **1** · arvi bhujia **~30 g** (2 tbsp) · keenu **1** · chocolate **5 g**.",
-      "confidence": "72–80% sure · weighed meat; 2 tbsp arvi ≈30 g · spray assumed on chicken/qeema — say if pot oil or heaped tbsp.",
+      "portions": "chicken breast boti **100 g** (tikka-style / spray assumed) \u00b7 qeema **80 g** (spray assumed) \u00b7 roti **1** \u00b7 arvi bhujia **~30 g** (2 tbsp) \u00b7 keenu **1** \u00b7 chocolate **5 g**.",
+      "confidence": "72\u201380% sure \u00b7 weighed meat; 2 tbsp arvi \u224830 g \u00b7 spray assumed on chicken/qeema \u2014 say if pot oil or heaped tbsp.",
       "backfill": false
     },
     {
@@ -5534,9 +5534,9 @@ window.HC = {
       "p": 55,
       "c": 45,
       "f": 16,
-      "notes": "Second starch today (roti earlier + now) — still in band if day closes here.",
-      "portions": "botiyan **150 g** · aloo palak **120 g** · roti **1** · cook fat **spray** on sabzi (chicken same batch).",
-      "confidence": "75–82% sure · weighed; same tikka breast batch · spray on palak — say if pot oil or extra aloo-heavy.",
+      "notes": "Second starch today (roti earlier + now) \u2014 still in band if day closes here.",
+      "portions": "botiyan **150 g** \u00b7 aloo palak **120 g** \u00b7 roti **1** \u00b7 cook fat **spray** on sabzi (chicken same batch).",
+      "confidence": "75\u201382% sure \u00b7 weighed; same tikka breast batch \u00b7 spray on palak \u2014 say if pot oil or extra aloo-heavy.",
       "backfill": false
     },
     {
@@ -5548,8 +5548,8 @@ window.HC = {
       "c": 6,
       "f": 4,
       "notes": "Small evening smear.",
-      "portions": "tosta **1** · PB **1 tsp (~5 g)**.",
-      "confidence": "85–90% sure · tosta label; generic PB tsp (brand not shelved).",
+      "portions": "tosta **1** \u00b7 PB **1 tsp (~5 g)**.",
+      "confidence": "85\u201390% sure \u00b7 tosta label; generic PB tsp (brand not shelved).",
       "backfill": false
     },
     {
@@ -5561,8 +5561,8 @@ window.HC = {
       "c": 49,
       "f": 16,
       "notes": "Tostas label refreshed from 225 g pack photo. Canderel/sucralose assumed in chai.",
-      "portions": "Mythos **150 g** · cottage **50 g** · whey **1 scoop** · granola **2 level tbsp** · berries **7–8** · chai **1** · tostas **3** · butter ~**1 tsp** lightly across.",
-      "confidence": "85–90% sure · locked mix + tosta label; butter ~1 tsp lightly — say if thicker smear or sugar in chai.",
+      "portions": "Mythos **150 g** \u00b7 cottage **50 g** \u00b7 whey **1 scoop** \u00b7 granola **2 level tbsp** \u00b7 berries **7\u20138** \u00b7 chai **1** \u00b7 tostas **3** \u00b7 butter ~**1 tsp** lightly across.",
+      "confidence": "85\u201390% sure \u00b7 locked mix + tosta label; butter ~1 tsp lightly \u2014 say if thicker smear or sugar in chai.",
       "backfill": false
     },
     {
@@ -5573,9 +5573,9 @@ window.HC = {
       "p": 46,
       "c": 66,
       "f": 17,
-      "notes": "Roti 75 g bigger than unweighed medium — weighed wins.",
-      "portions": "botiyan **107 g** · aloo palak **150 g** · roti **75 g** · spray assumed on sabzi.",
-      "confidence": "78–85% sure · weighed chicken + roti; spray on palak — say if pot oil.",
+      "notes": "Roti 75 g bigger than unweighed medium \u2014 weighed wins.",
+      "portions": "botiyan **107 g** \u00b7 aloo palak **150 g** \u00b7 roti **75 g** \u00b7 spray assumed on sabzi.",
+      "confidence": "78\u201385% sure \u00b7 weighed chicken + roti; spray on palak \u2014 say if pot oil.",
       "backfill": false
     },
     {
@@ -5587,8 +5587,8 @@ window.HC = {
       "c": 49,
       "f": 11,
       "notes": "One starch (rice). Day protein still a bit light unless whey later.",
-      "portions": "chicken **100 g** · matar chawal **150 g** · Bahu Rani **50 g** (baingan + yogurt, spray assumed) · chachumber **50 g**.",
-      "confidence": "78–85% sure · weighed photo plate; matar oil from prior pot density · spray on Bahu Rani — say if pot oil rice.",
+      "portions": "chicken **100 g** \u00b7 matar chawal **150 g** \u00b7 Bahu Rani **50 g** (baingan + yogurt, spray assumed) \u00b7 chachumber **50 g**.",
+      "confidence": "78\u201385% sure \u00b7 weighed photo plate; matar oil from prior pot density \u00b7 spray on Bahu Rani \u2014 say if pot oil rice.",
       "backfill": false
     },
     {
@@ -5601,33 +5601,33 @@ window.HC = {
       "f": 4,
       "notes": "Small evening piece.",
       "portions": "chocolate **10 g**.",
-      "confidence": "90–95% sure · same cooking bar density.",
+      "confidence": "90\u201395% sure \u00b7 same cooking bar density.",
       "backfill": false
     },
     {
       "date": "2026-11-12",
       "slot": "Breakfast",
-      "dish": "GY mix with Mythos 200 g + Philadelphia cottage 50 g + whey 1 scoop + Origens granola 2 tbsp + 7–8 berries + 1 chai",
+      "dish": "GY mix with Mythos 200 g + Philadelphia cottage 50 g + whey 1 scoop + Origens granola 2 tbsp + 7\u20138 berries + 1 chai",
       "kcal": 462,
       "p": 51,
       "c": 36,
       "f": 12,
       "notes": "+50 g GY vs locked base (~+28 kcal / +3 P). Rest of mix unchanged.",
-      "portions": "Mythos **200 g** · cottage **50 g** · whey **1 scoop** · granola **2 level tbsp** · berries **7–8** · chai **1**.",
-      "confidence": "88–92% sure · locked mix scaled + chai; level granola · Canderel/sucralose assumed.",
+      "portions": "Mythos **200 g** \u00b7 cottage **50 g** \u00b7 whey **1 scoop** \u00b7 granola **2 level tbsp** \u00b7 berries **7\u20138** \u00b7 chai **1**.",
+      "confidence": "88\u201392% sure \u00b7 locked mix scaled + chai; level granola \u00b7 Canderel/sucralose assumed.",
       "backfill": false
     },
     {
       "date": "2026-11-12",
       "slot": "Dinner",
-      "dish": "Same as 11 Nov dinner — chicken breast botiyan 100 g (tikka-style) + matar chawal 150 g + Bahu Rani 50 g + chachumber 50 g",
+      "dish": "Same as 11 Nov dinner \u2014 chicken breast botiyan 100 g (tikka-style) + matar chawal 150 g + Bahu Rani 50 g + chachumber 50 g",
       "kcal": 454,
       "p": 40,
       "c": 49,
       "f": 11,
       "notes": "Repeat of 11 Nov dinner plate.",
-      "portions": "chicken **100 g** · matar chawal **150 g** · Bahu Rani **50 g** · chachumber **50 g**.",
-      "confidence": "80–86% sure · same weighed template as yesterday — say if portions differed.",
+      "portions": "chicken **100 g** \u00b7 matar chawal **150 g** \u00b7 Bahu Rani **50 g** \u00b7 chachumber **50 g**.",
+      "confidence": "80\u201386% sure \u00b7 same weighed template as yesterday \u2014 say if portions differed.",
       "backfill": false
     },
     {
@@ -5640,7 +5640,7 @@ window.HC = {
       "f": 19,
       "notes": "After dinner plate. Starch-heavy add-on.",
       "portions": "chicken macaroni **332 g** weighed.",
-      "confidence": "70–78% sure · weighed; pot oil / ketchup amount estimated — say if spray-only or oily onion bhoon.",
+      "confidence": "70\u201378% sure \u00b7 weighed; pot oil / ketchup amount estimated \u2014 say if spray-only or oily onion bhoon.",
       "backfill": false
     },
     {
@@ -5653,33 +5653,33 @@ window.HC = {
       "f": 6,
       "notes": "Logged separate from the 332 g bowl.",
       "portions": "chicken macaroni **100 g**.",
-      "confidence": "70–78% sure · same pot as prior bowl.",
+      "confidence": "70\u201378% sure \u00b7 same pot as prior bowl.",
       "backfill": false
     },
     {
       "date": "2026-11-13",
       "slot": "Breakfast",
-      "dish": "2 whole eggs + 100 g egg whites fried (1 spray) with 1 light processed cheese slice + 1 Continente Clássico bread + 1 Galão capsule",
+      "dish": "2 whole eggs + 100 g egg whites fried (1 spray) with 1 light processed cheese slice + 1 Continente Cl\u00e1ssico bread + 1 Gal\u00e3o capsule",
       "kcal": 342,
       "p": 31,
       "c": 18,
       "f": 16,
-      "notes": "Continente Clássico label refreshed (60 kcal/slice). Cheese = light processed slice @ 38 kcal.",
-      "portions": "whole eggs **2** · whites **100 g** · spray **1** · cheese slice **1 (20 g)** · Classico bread **1** · Galão **1**.",
-      "confidence": "90–94% sure · bread + Galão + whites labels; cheese from this morning’s pack photo (not shelved).",
+      "notes": "Continente Cl\u00e1ssico label refreshed (60 kcal/slice). Cheese = light processed slice @ 38 kcal.",
+      "portions": "whole eggs **2** \u00b7 whites **100 g** \u00b7 spray **1** \u00b7 cheese slice **1 (20 g)** \u00b7 Classico bread **1** \u00b7 Gal\u00e3o **1**.",
+      "confidence": "90\u201394% sure \u00b7 bread + Gal\u00e3o + whites labels; cheese from this morning\u2019s pack photo (not shelved).",
       "backfill": false
     },
     {
       "date": "2026-11-13",
       "slot": "Lunch",
-      "dish": "Yesterday’s chicken macaroni 216 g + 1 big orange (laranja)",
+      "dish": "Yesterday\u2019s chicken macaroni 216 g + 1 big orange (laranja)",
       "kcal": 495,
       "p": 30,
       "c": 68,
       "f": 12,
       "notes": "Leftover from 12 Nov macaroni.",
-      "portions": "chicken macaroni **216 g** · orange **1** big.",
-      "confidence": "75–82% sure · weighed macaroni same pot; orange size estimated big.",
+      "portions": "chicken macaroni **216 g** \u00b7 orange **1** big.",
+      "confidence": "75\u201382% sure \u00b7 weighed macaroni same pot; orange size estimated big.",
       "backfill": false
     },
     {
@@ -5691,8 +5691,8 @@ window.HC = {
       "c": 6,
       "f": 4,
       "notes": "Small snack.",
-      "portions": "tosta **1** · PB **1 tsp (~5 g)**.",
-      "confidence": "85–90% sure · tosta label; generic PB tsp.",
+      "portions": "tosta **1** \u00b7 PB **1 tsp (~5 g)**.",
+      "confidence": "85\u201390% sure \u00b7 tosta label; generic PB tsp.",
       "backfill": false
     },
     {
@@ -5703,36 +5703,36 @@ window.HC = {
       "p": 44,
       "c": 94,
       "f": 43,
-      "notes": "Photo shows generous sauce. Day a bit over band — protein soft for the kcal.",
-      "portions": "patties **55 g + 41 g** · buns **2** (55 g label) · cheese **2** light slices · sauce full share · fries **60 g**.",
-      "confidence": "72–80% sure · weighed patties + fries + bun label; sauce volume from recipe batch ÷4 ×2 · mayo mid–high from photo sheen.",
+      "notes": "Photo shows generous sauce. Day a bit over band \u2014 protein soft for the kcal.",
+      "portions": "patties **55 g + 41 g** \u00b7 buns **2** (55 g label) \u00b7 cheese **2** light slices \u00b7 sauce full share \u00b7 fries **60 g**.",
+      "confidence": "72\u201380% sure \u00b7 weighed patties + fries + bun label; sauce volume from recipe batch \u00f74 \u00d72 \u00b7 mayo mid\u2013high from photo sheen.",
       "backfill": false
     },
     {
       "date": "2026-11-13",
       "slot": "Late snack",
       "time": "01:10",
-      "dish": "Continente Light Café Cacau 250 ml (protein coffee)",
+      "dish": "Continente Light Caf\u00e9 Cacau 250 ml (protein coffee)",
       "kcal": 140,
       "p": 20,
       "c": 12,
       "f": 1,
       "notes": "Logged on 13 Nov (after midnight). Helps day protein. Cacau not shelved unless you say lock.",
-      "portions": "Light Café Cacau **1** carton (250 ml).",
-      "confidence": "95–98% sure · carton label photo.",
+      "portions": "Light Caf\u00e9 Cacau **1** carton (250 ml).",
+      "confidence": "95\u201398% sure \u00b7 carton label photo.",
       "backfill": false
     },
     {
       "date": "2026-11-14",
       "slot": "Breakfast",
-      "dish": "2 whole eggs + 100 g egg whites fried (1 spray assumed) + 1 light cheese · half dressed salad (~130 g of 260 g bowl + half sauces)",
+      "dish": "2 whole eggs + 100 g egg whites fried (1 spray assumed) + 1 light cheese \u00b7 half dressed salad (~130 g of 260 g bowl + half sauces)",
       "kcal": 332,
       "p": 29,
       "c": 20,
       "f": 16,
-      "notes": "Corrected — only half the salad eaten.",
-      "portions": "eggs **2** · whites **100 g** · cheese **1** · salad eaten **~130 g** · onion **½ tbsp** · Singapore sauce **½ tsp** · sweet chili **½ tbsp**.",
-      "confidence": "75–82% sure · half of weighed dressed bowl; spray assumed.",
+      "notes": "Corrected \u2014 only half the salad eaten.",
+      "portions": "eggs **2** \u00b7 whites **100 g** \u00b7 cheese **1** \u00b7 salad eaten **~130 g** \u00b7 onion **\u00bd tbsp** \u00b7 Singapore sauce **\u00bd tsp** \u00b7 sweet chili **\u00bd tbsp**.",
+      "confidence": "75\u201382% sure \u00b7 half of weighed dressed bowl; spray assumed.",
       "backfill": false
     },
     {
@@ -5744,8 +5744,8 @@ window.HC = {
       "c": 19,
       "f": 4,
       "notes": "Closes the 260 g salad bowl.",
-      "portions": "salad leftover **~130 g** · GY **2 tbsp (~30 g)**.",
-      "confidence": "75–82% sure · remaining half of morning bowl + level tbsp GY.",
+      "portions": "salad leftover **~130 g** \u00b7 GY **2 tbsp (~30 g)**.",
+      "confidence": "75\u201382% sure \u00b7 remaining half of morning bowl + level tbsp GY.",
       "backfill": false
     },
     {
@@ -5758,8 +5758,8 @@ window.HC = {
       "c": 56,
       "f": 7,
       "notes": "Eaten 2026-11-14 23:30 (Lisbon). Lean high-protein plate.",
-      "portions": "chicken **100 g** · rice **100 g** · khari masoor **150 g** · no oil/tarka assumed (spray-era).",
-      "confidence": "78–85% sure · weighed; daal no baghaar assumed — say if lehsun tarka.",
+      "portions": "chicken **100 g** \u00b7 rice **100 g** \u00b7 khari masoor **150 g** \u00b7 no oil/tarka assumed (spray-era).",
+      "confidence": "78\u201385% sure \u00b7 weighed; daal no baghaar assumed \u2014 say if lehsun tarka.",
       "backfill": false
     },
     {
@@ -5772,33 +5772,33 @@ window.HC = {
       "f": 0,
       "notes": "Fruit close after dinner. Logged on 14 Nov.",
       "portions": "melon **176 g**.",
-      "confidence": "90–95% sure · weighed; same melon density as recent.",
+      "confidence": "90\u201395% sure \u00b7 weighed; same melon density as recent.",
       "backfill": false
     },
     {
       "date": "2026-11-15",
       "slot": "Breakfast",
-      "dish": "Mythos GY 200 g + Origens granola 20 g + Critical Whey Chocolate 1 scoop + berries 40 g + 1 keenu + Continente Light Café Cacau 250 ml",
+      "dish": "Mythos GY 200 g + Origens granola 20 g + Critical Whey Chocolate 1 scoop + berries 40 g + 1 keenu + Continente Light Caf\u00e9 Cacau 250 ml",
       "kcal": 523,
       "p": 60,
       "c": 51,
       "f": 8,
       "notes": "No cottage this bowl. Strong AM protein.",
-      "portions": "Mythos **200 g** · granola **20 g** · whey **1 scoop** · berries **40 g** · keenu **1** · Light Café Cacau **250 ml**.",
-      "confidence": "88–92% sure · weighed GY/granola/berries + locked labels; medium keenu assumed.",
+      "portions": "Mythos **200 g** \u00b7 granola **20 g** \u00b7 whey **1 scoop** \u00b7 berries **40 g** \u00b7 keenu **1** \u00b7 Light Caf\u00e9 Cacau **250 ml**.",
+      "confidence": "88\u201392% sure \u00b7 weighed GY/granola/berries + locked labels; medium keenu assumed.",
       "backfill": false
     },
     {
       "date": "2026-11-15",
       "slot": "Lunch",
-      "dish": "Party butter chicken (others) + 2 naan + heaped chicken pulao (no oil) + 1 chai — unmeasured, heavy",
+      "dish": "Party butter chicken (others) + 2 naan + heaped chicken pulao (no oil) + 1 chai \u2014 unmeasured, heavy",
       "kcal": 1910,
       "p": 102,
       "c": 206,
       "f": 71,
-      "notes": "Corrected: 2 naan + rice heap (~450 g). Butter chicken mid–high cream. Pulao no-oil. 65–75% sure.",
-      "portions": "butter chicken ~**225 g** · naan **2** · pulao ~**450 g** heap · chai **1**.",
-      "confidence": "65–75% sure",
+      "notes": "Corrected: 2 naan + rice heap (~450 g). Butter chicken mid\u2013high cream. Pulao no-oil. 65\u201375% sure.",
+      "portions": "butter chicken ~**225 g** \u00b7 naan **2** \u00b7 pulao ~**450 g** heap \u00b7 chai **1**.",
+      "confidence": "65\u201375% sure",
       "line": "Food Log | Party butter chicken 2 naan heaped pulao chai | 1910 | 102 | 206 | 71"
     },
     {
@@ -5811,7 +5811,7 @@ window.HC = {
       "f": 0,
       "notes": "Scaled from prior melon density (~34 kcal/100 g).",
       "portions": "melon **756 g**.",
-      "confidence": "90–94% sure",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | Melon 756g | 258 | 4 | 77 | 0"
     },
     {
@@ -5823,34 +5823,34 @@ window.HC = {
       "c": 54,
       "f": 7,
       "notes": "No cottage. Berries ~40 g / medium banana assumed.",
-      "portions": "Mythos **200 g** · granola **20 g** · whey **1 scoop** · berries **~40 g** · banana **1**.",
-      "confidence": "85–90% sure",
+      "portions": "Mythos **200 g** \u00b7 granola **20 g** \u00b7 whey **1 scoop** \u00b7 berries **~40 g** \u00b7 banana **1**.",
+      "confidence": "85\u201390% sure",
       "line": "Food Log | GY granola whey berries banana | 438 | 40 | 54 | 7"
     },
     {
       "date": "2026-11-16",
       "slot": "Afternoon",
-      "dish": "Continente Light Café Cacau 250 ml + 2 small keenu",
+      "dish": "Continente Light Caf\u00e9 Cacau 250 ml + 2 small keenu",
       "kcal": 220,
       "p": 21,
       "c": 32,
       "f": 1,
-      "notes": "Label photo 56/8/4.6/0.4 per 100 ml × 250 ml. Not shelved.",
-      "portions": "Cacau **250 ml** · keenu **2** small.",
-      "confidence": "90–94% sure",
+      "notes": "Label photo 56/8/4.6/0.4 per 100 ml \u00d7 250 ml. Not shelved.",
+      "portions": "Cacau **250 ml** \u00b7 keenu **2** small.",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | Light Cafe Cacau 2 small keenu | 220 | 21 | 32 | 1"
     },
     {
       "date": "2026-11-16",
       "slot": "Dinner",
-      "dish": "Chicken breast botiyan 70 g + salan botiyan edible 100 g (240 start − 112 left − 28 bones, no gravy) + white rice 70 g + kari masoor 144 g (no oil)",
+      "dish": "Chicken breast botiyan 70 g + salan botiyan edible 100 g (240 start \u2212 112 left \u2212 28 bones, no gravy) + white rice 70 g + kari masoor 144 g (no oil)",
       "kcal": 555,
       "p": 68,
       "c": 48,
       "f": 11,
       "notes": "Corrected: edible salan botiyan 100 g from leftover+bones weigh-back.",
-      "portions": "breast **70 g** · edible salan **100 g** · rice **70 g** · daal **144 g**.",
-      "confidence": "85–90% sure",
+      "portions": "breast **70 g** \u00b7 edible salan **100 g** \u00b7 rice **70 g** \u00b7 daal **144 g**.",
+      "confidence": "85\u201390% sure",
       "line": "Food Log | Chicken botiyan rice kari masoor | 555 | 68 | 48 | 11"
     },
     {
@@ -5862,21 +5862,21 @@ window.HC = {
       "c": 12,
       "f": 5,
       "notes": "Half of ~280 batch from shelved labels.",
-      "portions": "½ batch.",
-      "confidence": "88–92% sure",
+      "portions": "\u00bd batch.",
+      "confidence": "88\u201392% sure",
       "line": "Food Log | Half protein cookie | 140 | 12 | 12 | 5"
     },
     {
       "date": "2026-11-17",
       "slot": "Late night",
-      "dish": "AF chicken bone-in 209 g − bones 54 g = edible 155 g + no-oil pilau 150 g (spray assumed)",
+      "dish": "AF chicken bone-in 209 g \u2212 bones 54 g = edible 155 g + no-oil pilau 150 g (spray assumed)",
       "kcal": 465,
       "p": 53,
       "c": 43,
       "f": 7,
       "notes": "Scaled from 5 Nov AF tandoori edible density; say if brush oil or skin-heavy.",
-      "portions": "edible chicken **155 g** · pilau **150 g**.",
-      "confidence": "85–90% sure",
+      "portions": "edible chicken **155 g** \u00b7 pilau **150 g**.",
+      "confidence": "85\u201390% sure",
       "line": "Food Log | AF chicken 155g edible + pilau 150g | 465 | 53 | 43 | 7"
     },
     {
@@ -5887,9 +5887,9 @@ window.HC = {
       "p": 1,
       "c": 14,
       "f": 0,
-      "notes": "Same density as 756 g → 258/4/77/0 melon log.",
+      "notes": "Same density as 756 g \u2192 258/4/77/0 melon log.",
       "portions": "melon **139 g**.",
-      "confidence": "90–94% sure",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | Melon 139g | 47 | 1 | 14 | 0"
     },
     {
@@ -5902,7 +5902,7 @@ window.HC = {
       "f": 4,
       "notes": "Shelved label 16 Nov: 553/10/35/39 per 100 g.",
       "portions": "**10 g**.",
-      "confidence": "92–96% sure",
+      "confidence": "92\u201396% sure",
       "line": "Food Log | Dark chocolate 10g | 55 | 1 | 4 | 4"
     },
     {
@@ -5913,22 +5913,22 @@ window.HC = {
       "p": 39,
       "c": 27,
       "f": 7,
-      "notes": "Berries qty assumed locked 7–8 / ~40 g.",
-      "portions": "Mythos **200 g** · granola **20 g** · whey **1 scoop** · berries **~40 g**.",
-      "confidence": "88–92% sure",
+      "notes": "Berries qty assumed locked 7\u20138 / ~40 g.",
+      "portions": "Mythos **200 g** \u00b7 granola **20 g** \u00b7 whey **1 scoop** \u00b7 berries **~40 g**.",
+      "confidence": "88\u201392% sure",
       "line": "Food Log | GY granola whey berries | 333 | 39 | 27 | 7"
     },
     {
       "date": "2026-11-17",
       "slot": "Lunch",
-      "dish": "AF chicken bone-in 227 g − bones 60 g = edible 167 g + pilau 200 g (no-oil assumed) + dark chocolate 10 g",
+      "dish": "AF chicken bone-in 227 g \u2212 bones 60 g = edible 167 g + pilau 200 g (no-oil assumed) + dark chocolate 10 g",
       "kcal": 606,
       "p": 58,
       "c": 61,
       "f": 12,
       "notes": "Rice assumed same no-oil pot as late night; say if oil/tarka.",
-      "portions": "edible chicken **167 g** · pilau **200 g** · chocolate **10 g**.",
-      "confidence": "85–90% sure",
+      "portions": "edible chicken **167 g** \u00b7 pilau **200 g** \u00b7 chocolate **10 g**.",
+      "confidence": "85\u201390% sure",
       "line": "Food Log | AF chicken 167g edible + pilau 200g + dark choc 10g | 606 | 58 | 61 | 12"
     },
     {
@@ -5939,9 +5939,9 @@ window.HC = {
       "p": 58,
       "c": 75,
       "f": 18,
-      "notes": "No whey in this entry. Light cheese assumed ~33/4/1/2 — not shelved.",
-      "portions": "rice **100 g** · masoor **150 g** · eggs **2** · whites **100 g** · cheese **1** · Bimbo **2**.",
-      "confidence": "80–88% sure",
+      "notes": "No whey in this entry. Light cheese assumed ~33/4/1/2 \u2014 not shelved.",
+      "portions": "rice **100 g** \u00b7 masoor **150 g** \u00b7 eggs **2** \u00b7 whites **100 g** \u00b7 cheese **1** \u00b7 Bimbo **2**.",
+      "confidence": "80\u201388% sure",
       "line": "Food Log | Rice dal omelet cheese 2 Bimbo | 690 | 58 | 75 | 18"
     },
     {
@@ -5954,20 +5954,20 @@ window.HC = {
       "f": 4,
       "notes": "Shelved label 16 Nov: 553/10/35/39 per 100 g.",
       "portions": "**10 g**.",
-      "confidence": "92–96% sure",
+      "confidence": "92\u201396% sure",
       "line": "Food Log | Dark chocolate 10g | 55 | 1 | 4 | 4"
     },
     {
       "date": "2026-11-18",
       "slot": "Breakfast",
-      "dish": "Mythos GY 200 g + Origens granola 20 g + Critical Whey Chocolate 1 scoop + berries ~40 g (no cottage) — same as 17 Nov",
+      "dish": "Mythos GY 200 g + Origens granola 20 g + Critical Whey Chocolate 1 scoop + berries ~40 g (no cottage) \u2014 same as 17 Nov",
       "kcal": 333,
       "p": 39,
       "c": 27,
       "f": 7,
       "notes": "Repeat of 17 Nov breakfast.",
-      "portions": "Mythos **200 g** · granola **20 g** · whey **1 scoop** · berries **~40 g**.",
-      "confidence": "88–92% sure",
+      "portions": "Mythos **200 g** \u00b7 granola **20 g** \u00b7 whey **1 scoop** \u00b7 berries **~40 g**.",
+      "confidence": "88\u201392% sure",
       "line": "Food Log | GY granola whey berries | 333 | 39 | 27 | 7"
     },
     {
@@ -5978,9 +5978,9 @@ window.HC = {
       "p": 20,
       "c": 100,
       "f": 2,
-      "notes": "Morango label 51/3.4/8.8/0 per 160 g — not shelved. Dal assumed no oil.",
-      "portions": "rice **100 g** · kali masoor **150 g** · apple **1** small · keenu **2** small · yogurt drink **160 g**.",
-      "confidence": "88–92% sure",
+      "notes": "Morango label 51/3.4/8.8/0 per 160 g \u2014 not shelved. Dal assumed no oil.",
+      "portions": "rice **100 g** \u00b7 kali masoor **150 g** \u00b7 apple **1** small \u00b7 keenu **2** small \u00b7 yogurt drink **160 g**.",
+      "confidence": "88\u201392% sure",
       "line": "Food Log | Rice kali masoor apple 2 keenu Morango yogurt | 491 | 20 | 100 | 2"
     },
     {
@@ -5991,22 +5991,22 @@ window.HC = {
       "p": 23,
       "c": 4,
       "f": 13,
-      "notes": "Scaled from 3 Nov AF seekh 141 g → 310/31/5/18.",
+      "notes": "Scaled from 3 Nov AF seekh 141 g \u2192 310/31/5/18.",
       "portions": "cooked seekh **105 g**.",
-      "confidence": "78–85% sure",
+      "confidence": "78\u201385% sure",
       "line": "Food Log | AF beef seekh kebab 105g | 231 | 23 | 4 | 13"
     },
     {
       "date": "2026-11-18",
       "slot": "Dinner",
-      "dish": "1 roti + 1 anda + 1 aloo piece salan (no oil) — corrected from 2/2",
+      "dish": "1 roti + 1 anda + 1 aloo piece salan (no oil) \u2014 corrected from 2/2",
       "kcal": 265,
       "p": 13,
       "c": 39,
       "f": 8,
-      "notes": "Aloo piece ~50–70 g cooked guessed.",
-      "portions": "roti **1** · egg **1** · aloo **1** piece.",
-      "confidence": "75–82% sure",
+      "notes": "Aloo piece ~50\u201370 g cooked guessed.",
+      "portions": "roti **1** \u00b7 egg **1** \u00b7 aloo **1** piece.",
+      "confidence": "75\u201382% sure",
       "line": "Food Log | 1 roti 1 anda 1 aloo salan | 265 | 13 | 39 | 8"
     },
     {
@@ -6017,9 +6017,9 @@ window.HC = {
       "p": 1,
       "c": 22,
       "f": 0,
-      "notes": "Photo; ~55 kcal/100 g apple–keenu mix with juice.",
+      "notes": "Photo; ~55 kcal/100 g apple\u2013keenu mix with juice.",
       "portions": "**167 g** weighed.",
-      "confidence": "85–90% sure",
+      "confidence": "85\u201390% sure",
       "line": "Food Log | Fruit chaat 167g | 92 | 1 | 22 | 0"
     },
     {
@@ -6032,7 +6032,7 @@ window.HC = {
       "f": 4,
       "notes": "Shelved label 16 Nov: 553/10/35/39 per 100 g.",
       "portions": "**10 g**.",
-      "confidence": "92–96% sure",
+      "confidence": "92\u201396% sure",
       "line": "Food Log | Dark chocolate 10g | 55 | 1 | 4 | 4"
     },
     {
@@ -6045,20 +6045,20 @@ window.HC = {
       "f": 3,
       "notes": "Batch ~263 kcal / ~181 g; 2 tbsp ~40 g estimated. Leftover not logged.",
       "portions": "eaten **2 tbsp** (~40 g).",
-      "confidence": "65–75% sure",
+      "confidence": "65\u201375% sure",
       "line": "Food Log | 2 tbsp yogurt cocoa granola PB mix | 60 | 4 | 3 | 3"
     },
     {
       "date": "2026-11-19",
       "slot": "Lunch",
-      "dish": "2 anda + 2 aloo salan (seared) + 1 roti + 1 keenu + Continente Light Café 250 ml",
+      "dish": "2 anda + 2 aloo salan (seared) + 1 roti + 1 keenu + Continente Light Caf\u00e9 250 ml",
       "kcal": 600,
       "p": 41,
       "c": 72,
       "f": 19,
-      "notes": "Photo: brown sear on eggs → ~1 tsp oil logged. Light Café for 20 g P leite.",
-      "portions": "eggs **2** · aloo **2** pieces · roti **1** · keenu **1** · Light Café **250 ml**.",
-      "confidence": "75–82% sure",
+      "notes": "Photo: brown sear on eggs \u2192 ~1 tsp oil logged. Light Caf\u00e9 for 20 g P leite.",
+      "portions": "eggs **2** \u00b7 aloo **2** pieces \u00b7 roti **1** \u00b7 keenu **1** \u00b7 Light Caf\u00e9 **250 ml**.",
+      "confidence": "75\u201382% sure",
       "line": "Food Log | 2 anda 2 aloo roti keenu Light Cafe | 600 | 41 | 72 | 19"
     },
     {
@@ -6070,8 +6070,8 @@ window.HC = {
       "c": 63,
       "f": 20,
       "notes": "Salan mid plate unweighed; breast density from prior botiyan logs.",
-      "portions": "breast **138 g** · salan mid · roti **2** · chocolate **10 g**.",
-      "confidence": "72–80% sure",
+      "portions": "breast **138 g** \u00b7 salan mid \u00b7 roti **2** \u00b7 chocolate **10 g**.",
+      "confidence": "72\u201380% sure",
       "line": "Food Log | AF breast 138g chicken salan 2 roti dark choc | 655 | 58 | 63 | 20"
     },
     {
@@ -6083,8 +6083,8 @@ window.HC = {
       "c": 33,
       "f": 9,
       "notes": "All weighed; locked labels including Nesquik choco ball.",
-      "portions": "GY **150 g** · cottage **50 g** · whey **1** · granola **20 g** · cocoa **5 g** · cereal **10 g** · berries **20 g**.",
-      "confidence": "90–94% sure",
+      "portions": "GY **150 g** \u00b7 cottage **50 g** \u00b7 whey **1** \u00b7 granola **20 g** \u00b7 cocoa **5 g** \u00b7 cereal **10 g** \u00b7 berries **20 g**.",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | GY cottage whey granola cocoa cereal berries | 400 | 43 | 33 | 9"
     },
     {
@@ -6096,8 +6096,8 @@ window.HC = {
       "c": 63,
       "f": 22,
       "notes": "Salan mid (oil unspecified); breast-style boti density.",
-      "portions": "botiyan **130 g** · salan mid · roti **2** · chocolate **10 g**.",
-      "confidence": "72–80% sure",
+      "portions": "botiyan **130 g** \u00b7 salan mid \u00b7 roti **2** \u00b7 chocolate **10 g**.",
+      "confidence": "72\u201380% sure",
       "line": "Food Log | Chicken boti 130g salan 2 roti dark choc | 665 | 55 | 63 | 22"
     },
     {
@@ -6108,9 +6108,9 @@ window.HC = {
       "p": 44,
       "c": 40,
       "f": 13,
-      "notes": "Separate second plate — not a correction.",
-      "portions": "breast **100 g** · egg **1** · aloo **1** · roti **1**.",
-      "confidence": "78–85% sure",
+      "notes": "Separate second plate \u2014 not a correction.",
+      "portions": "breast **100 g** \u00b7 egg **1** \u00b7 aloo **1** \u00b7 roti **1**.",
+      "confidence": "78\u201385% sure",
       "line": "Food Log | AF breast 100g 1 anda aloo 1 roti | 440 | 44 | 40 | 13"
     },
     {
@@ -6123,7 +6123,7 @@ window.HC = {
       "f": 9,
       "notes": "Same as 20 Nov locked breakfast base.",
       "portions": "locked 20 Nov GY mix.",
-      "confidence": "90–94% sure",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | GY mix | 400 | 43 | 33 | 9"
     },
     {
@@ -6135,8 +6135,8 @@ window.HC = {
       "c": 63,
       "f": 28,
       "notes": "Paratha est. 80 g from shelf; bread + paratha is a heavy starch stack.",
-      "portions": "eggs **2** · whites **100 g** · Bimbo **2** · paratha **1** · chai **1**.",
-      "confidence": "85–90% sure",
+      "portions": "eggs **2** \u00b7 whites **100 g** \u00b7 Bimbo **2** \u00b7 paratha **1** \u00b7 chai **1**.",
+      "confidence": "85\u201390% sure",
       "line": "Food Log | Eggs whites omelette 2 Bimbo paratha chai | 708 | 51 | 63 | 28"
     },
     {
@@ -6147,9 +6147,9 @@ window.HC = {
       "p": 53,
       "c": 62,
       "f": 8,
-      "notes": "All weighed; no oil stated. Gravy thick tomato–pepper style.",
-      "portions": "rice **200 g** · chicken **150 g** · gravy **60 g**.",
-      "confidence": "85–90% sure",
+      "notes": "All weighed; no oil stated. Gravy thick tomato\u2013pepper style.",
+      "portions": "rice **200 g** \u00b7 chicken **150 g** \u00b7 gravy **60 g**.",
+      "confidence": "85\u201390% sure",
       "line": "Food Log | Rice 200g chicken boti 150g gravy 60g no oil | 550 | 53 | 62 | 8"
     },
     {
@@ -6162,7 +6162,7 @@ window.HC = {
       "f": 0,
       "notes": "Same ~34 kcal/100 g meloa density as recent logs.",
       "portions": "melon **400 g**.",
-      "confidence": "90–94% sure",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | Melon 400g | 136 | 2 | 41 | 0"
     },
     {
@@ -6175,7 +6175,7 @@ window.HC = {
       "f": 9,
       "notes": "Same as 20 Nov locked breakfast base.",
       "portions": "locked 20 Nov GY mix.",
-      "confidence": "90–94% sure",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | GY mix | 400 | 43 | 33 | 9"
     },
     {
@@ -6186,9 +6186,9 @@ window.HC = {
       "p": 36,
       "c": 48,
       "f": 6,
-      "notes": "Gravy mid of 50–60 g; no oil stated.",
-      "portions": "rice **150 g** · chicken **100 g** · gravy **55 g**.",
-      "confidence": "85–90% sure",
+      "notes": "Gravy mid of 50\u201360 g; no oil stated.",
+      "portions": "rice **150 g** \u00b7 chicken **100 g** \u00b7 gravy **55 g**.",
+      "confidence": "85\u201390% sure",
       "line": "Food Log | Rice 150g chicken boti 100g gravy 55g no oil | 397 | 36 | 48 | 6"
     },
     {
@@ -6200,8 +6200,8 @@ window.HC = {
       "c": 22,
       "f": 7,
       "notes": "Melon ~34 kcal/100 g; chocolate ~580 kcal/100 g 70% bar.",
-      "portions": "melon **150 g** · dark chocolate **15 g**.",
-      "confidence": "88–92% sure",
+      "portions": "melon **150 g** \u00b7 dark chocolate **15 g**.",
+      "confidence": "88\u201392% sure",
       "line": "Food Log | Melon 150g dark chocolate 15g | 138 | 2 | 22 | 7"
     },
     {
@@ -6212,9 +6212,9 @@ window.HC = {
       "p": 71,
       "c": 57,
       "f": 18,
-      "notes": "Breast weighed; palak gosht plate unweighed mid–high; no oil stated.",
-      "portions": "breast **120 g** · palak gosht plate · roti **2**.",
-      "confidence": "70–78% sure",
+      "notes": "Breast weighed; palak gosht plate unweighed mid\u2013high; no oil stated.",
+      "portions": "breast **120 g** \u00b7 palak gosht plate \u00b7 roti **2**.",
+      "confidence": "70\u201378% sure",
       "line": "Food Log | AF breast 120g palak gosht 2 roti no oil | 640 | 71 | 57 | 18"
     },
     {
@@ -6227,7 +6227,7 @@ window.HC = {
       "f": 9,
       "notes": "Same as 20 Nov locked breakfast base.",
       "portions": "locked 20 Nov GY mix.",
-      "confidence": "90–94% sure",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | GY mix | 400 | 43 | 33 | 9"
     },
     {
@@ -6239,8 +6239,8 @@ window.HC = {
       "c": 63,
       "f": 7,
       "notes": "All weighed; lobia no-oil density from prior pot; AF breast-lean assumed.",
-      "portions": "chicken **130 g** · rice **100 g** · lobia **150 g**.",
-      "confidence": "85–90% sure",
+      "portions": "chicken **130 g** \u00b7 rice **100 g** \u00b7 lobia **150 g**.",
+      "confidence": "85\u201390% sure",
       "line": "Food Log | AF chicken 130g rice 100g lobia 150g no oil | 549 | 57 | 63 | 7"
     },
     {
@@ -6253,7 +6253,7 @@ window.HC = {
       "f": 9,
       "notes": "Same as 20 Nov locked breakfast base.",
       "portions": "locked 20 Nov GY mix.",
-      "confidence": "90–94% sure",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | GY mix | 400 | 43 | 33 | 9"
     },
     {
@@ -6265,8 +6265,8 @@ window.HC = {
       "c": 56,
       "f": 8,
       "notes": "Masoor no-oil density assumed; chicken breast-lean AF density.",
-      "portions": "chawal **100 g** · daal **150 g** · chicken **123 g**.",
-      "confidence": "82–88% sure",
+      "portions": "chawal **100 g** \u00b7 daal **150 g** \u00b7 chicken **123 g**.",
+      "confidence": "82\u201388% sure",
       "line": "Food Log | Chawal 100g daal 150g chicken 123g | 517 | 54 | 56 | 8"
     },
     {
@@ -6278,8 +6278,8 @@ window.HC = {
       "c": 54,
       "f": 13,
       "notes": "Breast weighed; sabzi plate unweighed mid + spray assumed.",
-      "portions": "breast **120 g** · sabzi plate · roti **1**.",
-      "confidence": "72–80% sure",
+      "portions": "breast **120 g** \u00b7 sabzi plate \u00b7 roti **1**.",
+      "confidence": "72\u201380% sure",
       "line": "Food Log | Breast 120g aloo matar gajar 1 roti | 505 | 47 | 54 | 13"
     },
     {
@@ -6291,8 +6291,8 @@ window.HC = {
       "c": 12,
       "f": 1,
       "notes": "Carton photo; same label density as 16 Nov (not solid dark chocolate).",
-      "portions": "carton **1 × 250 ml**.",
-      "confidence": "90–94% sure",
+      "portions": "carton **1 \u00d7 250 ml**.",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | Continente Leite Cacau 250ml | 140 | 20 | 12 | 1"
     },
     {
@@ -6305,7 +6305,7 @@ window.HC = {
       "f": 9,
       "notes": "70% cooking bar density; grams from earlier message.",
       "portions": "dark chocolate **20 g**.",
-      "confidence": "88–92% sure",
+      "confidence": "88\u201392% sure",
       "line": "Food Log | Dark chocolate 20g | 116 | 2 | 9 | 9"
     },
     {
@@ -6318,7 +6318,7 @@ window.HC = {
       "f": 9,
       "notes": "Same as 20 Nov locked breakfast base.",
       "portions": "locked 20 Nov GY mix.",
-      "confidence": "90–94% sure",
+      "confidence": "90\u201394% sure",
       "line": "Food Log | GY mix | 400 | 43 | 33 | 9"
     },
     {
@@ -6330,8 +6330,8 @@ window.HC = {
       "c": 71,
       "f": 14,
       "notes": "Drink from label photo (P inferred); sabzi plate unweighed mid + spray assumed.",
-      "portions": "chicken **100 g** · sabzi plate · roti **1** · drink **160 g**.",
-      "confidence": "75–82% sure",
+      "portions": "chicken **100 g** \u00b7 sabzi plate \u00b7 roti **1** \u00b7 drink **160 g**.",
+      "confidence": "75\u201382% sure",
       "line": "Food Log | Chicken 100g aloo matar gajar 1 roti Stracciatella | 577 | 47 | 71 | 14"
     },
     {
@@ -6342,9 +6342,9 @@ window.HC = {
       "p": 81,
       "c": 59,
       "f": 27,
-      "notes": "Chicken/choc/drink solid; piyaz gosht plate unweighed mid–high spray assumed.",
-      "portions": "chicken **100 g** · gosht plate · roti **1** · choc **26 g** · Cacau **250 ml**.",
-      "confidence": "72–80% sure",
+      "notes": "Chicken/choc/drink solid; piyaz gosht plate unweighed mid\u2013high spray assumed.",
+      "portions": "chicken **100 g** \u00b7 gosht plate \u00b7 roti **1** \u00b7 choc **26 g** \u00b7 Cacau **250 ml**.",
+      "confidence": "72\u201380% sure",
       "line": "Food Log | Chicken 100g piyaz gosht 1 roti choc 26g Cacau | 771 | 81 | 59 | 27"
     },
     {
@@ -6355,9 +6355,9 @@ window.HC = {
       "p": 62,
       "c": 52,
       "f": 21,
-      "notes": "Chicken/choc weighed; piyaz gosht plate unweighed mid–high spray assumed.",
-      "portions": "chicken **100 g** · gosht plate · roti **1.5** · choc **10 g**.",
-      "confidence": "72–80% sure",
+      "notes": "Chicken/choc weighed; piyaz gosht plate unweighed mid\u2013high spray assumed.",
+      "portions": "chicken **100 g** \u00b7 gosht plate \u00b7 roti **1.5** \u00b7 choc **10 g**.",
+      "confidence": "72\u201380% sure",
       "line": "Food Log | Chicken 100g piyaz gosht 1.5 roti choc 10g | 595 | 62 | 52 | 21"
     },
     {
@@ -6369,8 +6369,8 @@ window.HC = {
       "c": 9,
       "f": 15,
       "notes": "Corrected: spray not 1 tsp oil; 1 light cheese slice.",
-      "portions": "half pot · spray · 6 lettuce wraps · light cheese **1**.",
-      "confidence": "78–85% sure",
+      "portions": "half pot \u00b7 spray \u00b7 6 lettuce wraps \u00b7 light cheese **1**.",
+      "confidence": "78\u201385% sure",
       "line": "Food Log | Beef qeema lettuce wraps half recipe light cheese | 288 | 32 | 9 | 15"
     },
     {
@@ -6381,9 +6381,9 @@ window.HC = {
       "p": 36,
       "c": 58,
       "f": 17,
-      "notes": "Qorma plate unweighed mid–high; spray stated.",
-      "portions": "qorma plate · roti **2**.",
-      "confidence": "68–75% sure",
+      "notes": "Qorma plate unweighed mid\u2013high; spray stated.",
+      "portions": "qorma plate \u00b7 roti **2**.",
+      "confidence": "68\u201375% sure",
       "line": "Food Log | Beef qorma spray 2 roti | 470 | 36 | 58 | 17"
     },
     {
@@ -6394,9 +6394,9 @@ window.HC = {
       "p": 59,
       "c": 127,
       "f": 44,
-      "notes": "Heavy starch stack; qorma unweighed mid–high; paratha ~80 g each.",
-      "portions": "paratha **2** · roti **1** · qorma plate · Bimbo **1** · PB **1 tsp** · jam **1 tsp** · chai **1**.",
-      "confidence": "70–78% sure",
+      "notes": "Heavy starch stack; qorma unweighed mid\u2013high; paratha ~80 g each.",
+      "portions": "paratha **2** \u00b7 roti **1** \u00b7 qorma plate \u00b7 Bimbo **1** \u00b7 PB **1 tsp** \u00b7 jam **1 tsp** \u00b7 chai **1**.",
+      "confidence": "70\u201378% sure",
       "line": "Food Log | Beef qorma 2 paratha 1 roti Bimbo PB jam chai | 1097 | 59 | 127 | 44"
     },
     {
@@ -6408,8 +6408,21 @@ window.HC = {
       "c": 92,
       "f": 20,
       "notes": "Qeema from 27 Nov spray pot; daal no-oil assumed.",
-      "portions": "Bimbo **2** · qeema **100 g** · rice **100 g** · daal **150 g** · Cacau **250 ml** · choc **10 g**.",
-      "confidence": "80–86% sure",
+      "portions": "Bimbo **2** \u00b7 qeema **100 g** \u00b7 rice **100 g** \u00b7 daal **150 g** \u00b7 Cacau **250 ml** \u00b7 choc **10 g**.",
+      "confidence": "80\u201386% sure",
+      "line": "Food Log | Qeema sandwich rice kali daal Cacau choc | 832 | 70 | 92 | 20"
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "Late dinner",
+      "dish": "2 protein bread + 100 g yesterday qeema (no cheese) + rice 100 g + kali daal 150 g + Leite Cacau + dark chocolate 10 g",
+      "kcal": 832,
+      "p": 70,
+      "c": 92,
+      "f": 20,
+      "notes": "Qeema from 27 Nov spray batch; daal no-oil assumed.",
+      "portions": "Bimbo **2** \u00b7 qeema **100 g** \u00b7 rice **100 g** \u00b7 daal **150 g** \u00b7 Cacau **250 ml** \u00b7 chocolate **10 g**.",
+      "confidence": "80\u201386% sure",
       "line": "Food Log | Qeema sandwich rice kali daal Cacau choc | 832 | 70 | 92 | 20"
     }
   ],
@@ -6904,96 +6917,96 @@ window.HC = {
     },
     {
       "date": "2026-11-28",
-      "kcal": 1929,
-      "p": 129,
-      "c": 219,
-      "f": 64,
-      "n": 2
+      "kcal": 2761,
+      "p": 199,
+      "c": 311,
+      "f": 84,
+      "n": 3
     }
   ],
   "recipes": [
     {
       "name": "Choley chawal",
-      "body": "- Brown onion (adhi/pao) hard like matar pulao.\n- Sabut garam masala, lehsan-adrak, namak, hari mirch → bhoon.\n- Add choley → bhoon → add chawal.\n- **Log notes:** Rice + chickpeas + browned-onion oil. Starch-heavy. Confirm rice heap on plate."
+      "body": "- Brown onion (adhi/pao) hard like matar pulao.\n- Sabut garam masala, lehsan-adrak, namak, hari mirch \u2192 bhoon.\n- Add choley \u2192 bhoon \u2192 add chawal.\n- **Log notes:** Rice + chickpeas + browned-onion oil. Starch-heavy. Confirm rice heap on plate."
     },
     {
       "name": "Matar chawal",
-      "body": "- Brown onion → garam masala, GG → heavy bhoon.\n- Fine hari mirch → splash water → paste.\n- Matar → short bhoon → soften → fill water → boil → add chawal.\n- **Log notes:** Rice + peas + onion oil. Similar to choley chawal without choley calories."
+      "body": "- Brown onion \u2192 garam masala, GG \u2192 heavy bhoon.\n- Fine hari mirch \u2192 splash water \u2192 paste.\n- Matar \u2192 short bhoon \u2192 soften \u2192 fill water \u2192 boil \u2192 add chawal.\n- **Log notes:** Rice + peas + onion oil. Similar to choley chawal without choley calories."
     },
     {
       "name": "Aloo ki qatliyan",
-      "body": "- Oil → zeera → potato slices. **No water.**\n- Sabut + crushed mirch, haldi, salt, little imli → dum.\n- **Log notes:** Oil-cooked potatoes (absorbs fat). No roti stacking if rice elsewhere. Ask how oily / how many slices."
+      "body": "- Oil \u2192 zeera \u2192 potato slices. **No water.**\n- Sabut + crushed mirch, haldi, salt, little imli \u2192 dum.\n- **Log notes:** Oil-cooked potatoes (absorbs fat). No roti stacking if rice elsewhere. Ask how oily / how many slices."
     },
     {
       "name": "Khara qeema",
-      "body": "- 1 onion light pink → qeema → dry meat water → GG → bhoon.\n- Kuti mirch, 1 cut sabut mirch, sabut garam masala, haldi, namak.\n- 2 tomatoes → yoghurt → bhoon → 6–8 hari mirch → fine ginger on top → bhoon. **No water at all.**\n- **Log notes:** Beef/chicken qeema (ask which). Yoghurt + dry bhoon = moderate fat. Typical with 1–2 roti."
+      "body": "- 1 onion light pink \u2192 qeema \u2192 dry meat water \u2192 GG \u2192 bhoon.\n- Kuti mirch, 1 cut sabut mirch, sabut garam masala, haldi, namak.\n- 2 tomatoes \u2192 yoghurt \u2192 bhoon \u2192 6\u20138 hari mirch \u2192 fine ginger on top \u2192 bhoon. **No water at all.**\n- **Log notes:** Beef/chicken qeema (ask which). Yoghurt + dry bhoon = moderate fat. Typical with 1\u20132 roti."
     },
     {
       "name": "Aloo matar gajar",
-      "body": "- Brown onion → soften tomatoes → GG.\n- ~¼ tsp each pisi + kuti mirch, little haldi → bhoon.\n- Gajar + aloo + matar → bhoon → water → simmer soft.\n- **Log notes:** Veg-forward; oil mainly from onion bhoon. Lower cal than meat salans if oil measured."
+      "body": "- Brown onion \u2192 soften tomatoes \u2192 GG.\n- ~\u00bc tsp each pisi + kuti mirch, little haldi \u2192 bhoon.\n- Gajar + aloo + matar \u2192 bhoon \u2192 water \u2192 simmer soft.\n- **Log notes:** Veg-forward; oil mainly from onion bhoon. Lower cal than meat salans if oil measured."
     },
     {
       "name": "Bhindi",
-      "body": "- Half onion to **gulaabi** (not very brown) → little zeera → bhindi.\n- **No water.** Sabut or kuti mirch → bhoon → 5–6 imli grains → salt only when soft, before off.\n- **Log notes:** Dry bhindi can soak oil. Ask ladle oiliness / how much bhindi on plate."
+      "body": "- Half onion to **gulaabi** (not very brown) \u2192 little zeera \u2192 bhindi.\n- **No water.** Sabut or kuti mirch \u2192 bhoon \u2192 5\u20136 imli grains \u2192 salt only when soft, before off.\n- **Log notes:** Dry bhindi can soak oil. Ask ladle oiliness / how much bhindi on plate."
     },
     {
       "name": "Red beans (same method as khari masur)",
-      "body": "- Mirch, haldi, namak, GG, ground dhaniya → cook.\n- Mirch = dhaniya qty, not too much.\n- Finish: **lehsun ka baghaar**.\n- **Log notes:** Beans + garlic baghaar oil spike at end. Ask baghaar heaviness."
+      "body": "- Mirch, haldi, namak, GG, ground dhaniya \u2192 cook.\n- Mirch = dhaniya qty, not too much.\n- Finish: **lehsun ka baghaar**.\n- **Log notes:** Beans + garlic baghaar oil spike at end. Ask baghaar heaviness."
     },
     {
       "name": "Haleem (large batch)",
-      "body": "1. **Chicken stock:** 1–1.5 kg bone-in chicken, water, sabut kali mirch, sabut lehsan, sabut adrak (or 1 tsp powder), 1 big rough onion → boil soft → shred, keep stock.\n2. **Daal mix:** 1 haleem daal packet + 1 tbsp chana dal + 1 tbsp urad dal + 1 tbsp rice → wash → full heat 1–2 h until maleeda → set aside.\n3. **Combine:** Big pot → brown onion → full packet masala + 1 tsp qorma masala + little haldi → GG → bhoon → chicken → bhoon → maleeda daal + stock → ghota → texture.\n- **Log notes:** Dense cal (chicken + lentils + rice + browned onion oil). Batch is huge — ask **bowl size** (katori vs large). Per-adult share is a fraction of 1–1.5 kg chicken pot."
+      "body": "1. **Chicken stock:** 1\u20131.5 kg bone-in chicken, water, sabut kali mirch, sabut lehsan, sabut adrak (or 1 tsp powder), 1 big rough onion \u2192 boil soft \u2192 shred, keep stock.\n2. **Daal mix:** 1 haleem daal packet + 1 tbsp chana dal + 1 tbsp urad dal + 1 tbsp rice \u2192 wash \u2192 full heat 1\u20132 h until maleeda \u2192 set aside.\n3. **Combine:** Big pot \u2192 brown onion \u2192 full packet masala + 1 tsp qorma masala + little haldi \u2192 GG \u2192 bhoon \u2192 chicken \u2192 bhoon \u2192 maleeda daal + stock \u2192 ghota \u2192 texture.\n- **Log notes:** Dense cal (chicken + lentils + rice + browned onion oil). Batch is huge \u2014 ask **bowl size** (katori vs large). Per-adult share is a fraction of 1\u20131.5 kg chicken pot."
     },
     {
       "name": "Karhi",
-      "body": "- 250 g dahi (2 boxes) + **2 heaped tbsp besan** + 1 medium ground onion + haldi, mirch, water → cook.\n- Salt at end → add **pakoray** → baghaar: curry leaves, zeera, sabut mirch, lehsan.\n- **Log notes:** Yoghurt + besan base; **pakoray + baghaar** drive fat. Ask pakora count in bowl. Related to besan dishes (cf. Paltay/karhi family)."
+      "body": "- 250 g dahi (2 boxes) + **2 heaped tbsp besan** + 1 medium ground onion + haldi, mirch, water \u2192 cook.\n- Salt at end \u2192 add **pakoray** \u2192 baghaar: curry leaves, zeera, sabut mirch, lehsan.\n- **Log notes:** Yoghurt + besan base; **pakoray + baghaar** drive fat. Ask pakora count in bowl. Related to besan dishes (cf. Paltay/karhi family)."
     },
     {
       "name": "Chicken salan",
-      "body": "- Brown onions → grind, set aside.\n- Sabut garam masala → dhaniya + laal mirch + haldi → bhoon → dahi → bhoon → ground onion → bhoon (splash water if dry).\n- Chicken + GG → bhoon → when oil separates add water for shorba → medium flame until done; oil rises → off.\n- **Log notes:** Classic oily shorba chicken. Ask gravy amount drunk/soaked + roti count. Skinless chicken assumed from household default."
+      "body": "- Brown onions \u2192 grind, set aside.\n- Sabut garam masala \u2192 dhaniya + laal mirch + haldi \u2192 bhoon \u2192 dahi \u2192 bhoon \u2192 ground onion \u2192 bhoon (splash water if dry).\n- Chicken + GG \u2192 bhoon \u2192 when oil separates add water for shorba \u2192 medium flame until done; oil rises \u2192 off.\n- **Log notes:** Classic oily shorba chicken. Ask gravy amount drunk/soaked + roti count. Skinless chicken assumed from household default."
     },
     {
       "name": "Makhan wali daal",
-      "body": "- Lehsan-adrak, kuti mirch, zeera, chopped green chillies, little haldi.\n- Salt at end.\n- **Log notes:** Name implies butter — **ask if makhan/butter added** (not in spice list). Otherwise light dal + tadka oil."
+      "body": "- Lehsan-adrak, kuti mirch, zeera, chopped green chillies, little haldi.\n- Salt at end.\n- **Log notes:** Name implies butter \u2014 **ask if makhan/butter added** (not in spice list). Otherwise light dal + tadka oil."
     },
     {
-      "name": "Dahi baray (batter for 8–10 barey)",
-      "body": "- 3 tbsp besan + 1–1.25 tbsp maida + ¼ tsp soda.\n- Beat well; batter not too thin/thick.\n- **Shallow fry only** (not deep fry).\n- **Log notes:** ~8–10 pieces total batch. Log by **piece count** + yoghurt topping amount. Shallow fry ≠ zero oil."
+      "name": "Dahi baray (batter for 8\u201310 barey)",
+      "body": "- 3 tbsp besan + 1\u20131.25 tbsp maida + \u00bc tsp soda.\n- Beat well; batter not too thin/thick.\n- **Shallow fry only** (not deep fry).\n- **Log notes:** ~8\u201310 pieces total batch. Log by **piece count** + yoghurt topping amount. Shallow fry \u2260 zero oil."
     },
     {
       "name": "Chicken sticks",
-      "body": "- **1 pao (250 g) chicken**.\n- Marinade: 2 tbsp sirka, 1 spoon soya, GG, ½ tbsp tandoori, ½ tbsp chicken tikka → 30 min fridge.\n- Brush maida slurry **or** egg + breadcrumbs (pepper + salt in crumbs); don’t dunk stick.\n- Freeze 5–10 min → **shallow fry**; don’t disturb while frying.\n- **Log notes:** Fixed protein base 250 g raw chicken for whole batch — ask how many sticks he ate / share of batch. Breadcrumb + shallow fry adds carbs/fat."
+      "body": "- **1 pao (250 g) chicken**.\n- Marinade: 2 tbsp sirka, 1 spoon soya, GG, \u00bd tbsp tandoori, \u00bd tbsp chicken tikka \u2192 30 min fridge.\n- Brush maida slurry **or** egg + breadcrumbs (pepper + salt in crumbs); don\u2019t dunk stick.\n- Freeze 5\u201310 min \u2192 **shallow fry**; don\u2019t disturb while frying.\n- **Log notes:** Fixed protein base 250 g raw chicken for whole batch \u2014 ask how many sticks he ate / share of batch. Breadcrumb + shallow fry adds carbs/fat."
     },
     {
-      "name": "Pakistani Tandoori Chicken (Shan Masala) · oven / air fryer",
-      "body": "- Source: recipe card saved **6 Nov 2026** · Easy · restaurant-style\n- **Batch:** **1 kg** chicken (legs or whole pieces / botiyan)\n- **Marinade:** 4 tbsp Shan Tandoori Masala · **½ cup** thick yoghurt · 1 tbsp GG paste · 1 tbsp lemon juice · **1 tbsp oil** · optional ½ tsp red chilli · optional ½ tsp garam masala\n- **Brush (recipe card):** 1 tbsp oil or melted butter — **only if he uses it**; household AF default is often **1 spray** instead\n- **Prep:** Wash + pat dry → 2–3 deep cuts per piece → mix marinade → coat into cuts → cover → fridge **≥4 h**, preferably overnight\n- **Cook (household):** air fryer preferred; oven OK. Ask spray vs brush oil/butter.\n- **Log notes:** Weigh **total cooked** then subtract **bones left** = edible (as 5 Nov: 424 g − 80 g bones). Marinade yoghurt/spice cling is light; fat swings on **brush oil/butter** and dark meat/skin. Prefer edible grams over “1 kg raw batch share” when he weighs."
+      "name": "Pakistani Tandoori Chicken (Shan Masala) \u00b7 oven / air fryer",
+      "body": "- Source: recipe card saved **6 Nov 2026** \u00b7 Easy \u00b7 restaurant-style\n- **Batch:** **1 kg** chicken (legs or whole pieces / botiyan)\n- **Marinade:** 4 tbsp Shan Tandoori Masala \u00b7 **\u00bd cup** thick yoghurt \u00b7 1 tbsp GG paste \u00b7 1 tbsp lemon juice \u00b7 **1 tbsp oil** \u00b7 optional \u00bd tsp red chilli \u00b7 optional \u00bd tsp garam masala\n- **Brush (recipe card):** 1 tbsp oil or melted butter \u2014 **only if he uses it**; household AF default is often **1 spray** instead\n- **Prep:** Wash + pat dry \u2192 2\u20133 deep cuts per piece \u2192 mix marinade \u2192 coat into cuts \u2192 cover \u2192 fridge **\u22654 h**, preferably overnight\n- **Cook (household):** air fryer preferred; oven OK. Ask spray vs brush oil/butter.\n- **Log notes:** Weigh **total cooked** then subtract **bones left** = edible (as 5 Nov: 424 g \u2212 80 g bones). Marinade yoghurt/spice cling is light; fat swings on **brush oil/butter** and dark meat/skin. Prefer edible grams over \u201c1 kg raw batch share\u201d when he weighs."
     },
     {
-      "name": "GY mix (locked breakfast base · 20 Nov 2026)",
-      "body": "- Mythos GY 2% **150 g** · Philly cottage **50 g** · Critical Whey Chocolate **1 scoop** · Origens granola **20 g** · Cacau Magro **5 g** · sucralose **5 g** · Nesquik choco ball **10 g** · blueberries **20 g**\n- **Base macros:** **~400 kcal · P 43 · C 33 · F 9**\n- Quick log: `GY mix` / `breakfast GY` → **400 / 43 / 33 / 9**\n- Prefer Mythos; heaped granola +~30 kcal; prior 10 Nov base (~341/41/24/8) superseded."
+      "name": "GY mix (locked breakfast base \u00b7 20 Nov 2026)",
+      "body": "- Mythos GY 2% **150 g** \u00b7 Philly cottage **50 g** \u00b7 Critical Whey Chocolate **1 scoop** \u00b7 Origens granola **20 g** \u00b7 Cacau Magro **5 g** \u00b7 sucralose **5 g** \u00b7 Nesquik choco ball **10 g** \u00b7 blueberries **20 g**\n- **Base macros:** **~400 kcal \u00b7 P 43 \u00b7 C 33 \u00b7 F 9**\n- Quick log: `GY mix` / `breakfast GY` \u2192 **400 / 43 / 33 / 9**\n- Prefer Mythos; heaped granola +~30 kcal; prior 10 Nov base (~341/41/24/8) superseded."
     }
   ],
   "labels": [
     {
-      "name": "Brand — product name",
+      "name": "Brand \u2014 product name",
       "bullets": [
-        "Saved: YYYY-MM-DD · source: label photo / pack",
+        "Saved: YYYY-MM-DD \u00b7 source: label photo / pack",
         "Log unit: **1 slice / 1 piece / 1 scoop / 100 g**",
-        "Per unit: **kcal · P · C · F** (fiber/salt optional)",
-        "Per 100 g: … (if useful)",
+        "Per unit: **kcal \u00b7 P \u00b7 C \u00b7 F** (fiber/salt optional)",
+        "Per 100 g: \u2026 (if useful)",
         "Pack notes: pieces per pack, flavours, Halal, etc.",
-        "Quick log: `N × unit` → multiply per-unit macros"
+        "Quick log: `N \u00d7 unit` \u2192 multiply per-unit macros"
       ],
       "macros": null
     },
     {
-      "name": "Continente — Pão de Forma Clássico (sliced white / classic)",
+      "name": "Continente \u2014 P\u00e3o de Forma Cl\u00e1ssico (sliced white / classic)",
       "bullets": [
-        "Saved: 2026-09 · refreshed **2026-11-13** · source: pack nutrition photo · locked by Hassan",
-        "Product: pão especial · **22** slices · **1 slice = 23.6 g**",
-        "Per slice: **60 kcal · P 2.1 · C 10.6 · F 0.8** (fiber 0.9, salt 0.23)",
-        "Per 100 g: **254 / 9.1 / 45 / 3.3** · Quick log: `N Classico` → N × **60 / 2 / 11 / 1**",
-        "Older logs used 31.5 g / 80 kcal — use **60/slice** for this Clássico pack going forward."
+        "Saved: 2026-09 \u00b7 refreshed **2026-11-13** \u00b7 source: pack nutrition photo \u00b7 locked by Hassan",
+        "Product: p\u00e3o especial \u00b7 **22** slices \u00b7 **1 slice = 23.6 g**",
+        "Per slice: **60 kcal \u00b7 P 2.1 \u00b7 C 10.6 \u00b7 F 0.8** (fiber 0.9, salt 0.23)",
+        "Per 100 g: **254 / 9.1 / 45 / 3.3** \u00b7 Quick log: `N Classico` \u2192 N \u00d7 **60 / 2 / 11 / 1**",
+        "Older logs used 31.5 g / 80 kcal \u2014 use **60/slice** for this Cl\u00e1ssico pack going forward."
       ],
       "macros": {
         "kcal": 60.0,
@@ -7003,14 +7016,14 @@ window.HC = {
       }
     },
     {
-      "name": "Bimbo — protein bread (pan semillas + pea protein)",
+      "name": "Bimbo \u2014 protein bread (pan semillas + pea protein)",
       "bullets": [
-        "Saved: 2026-10 · refreshed 2026-10-16 · source: pack label photo",
-        "Product: special wheat bread with seeds (4.2%) + pea protein (3.8%) · **14 slices / ~475 g**",
+        "Saved: 2026-10 \u00b7 refreshed 2026-10-16 \u00b7 source: pack label photo",
+        "Product: special wheat bread with seeds (4.2%) + pea protein (3.8%) \u00b7 **14 slices / ~475 g**",
         "Log unit: **1 slice (~33.9 g)**",
-        "Per slice: **81 kcal · P 6.8 · C 8.5 · F 1.8** (fiber 2.1, sugars 1.2, salt 0.28)",
-        "Per 100 g: **239 kcal · P 20 · C 25 · F 5.2** (fiber 6.1, salt 0.84)",
-        "Quick log: `N Bimbo` / `N protein bread` → N × **81 / 7 / 8.5 / 1.8**",
+        "Per slice: **81 kcal \u00b7 P 6.8 \u00b7 C 8.5 \u00b7 F 1.8** (fiber 2.1, sugars 1.2, salt 0.28)",
+        "Per 100 g: **239 kcal \u00b7 P 20 \u00b7 C 25 \u00b7 F 5.2** (fiber 6.1, salt 0.84)",
+        "Quick log: `N Bimbo` / `N protein bread` \u2192 N \u00d7 **81 / 7 / 8.5 / 1.8**",
         "Prefer over Continente white for toast/omelette breakfasts (higher protein, lower carbs)."
       ],
       "macros": {
@@ -7021,12 +7034,12 @@ window.HC = {
       }
     },
     {
-      "name": "Tostas — crisp toast / rusk",
+      "name": "Tostas \u2014 crisp toast / rusk",
       "bullets": [
-        "Saved: 2026-10 · refreshed **2026-11-11** · source: pack nutrition photo (225 g bag)",
-        "Per tosta: **30 kcal · P 0.9 · C 5.0 · F 0.6**",
-        "15 g = 2 tostas → **60 / 1.8 / 10 / 1.2** · per 100 g **403 / 12 / 67 / 8.1**",
-        "Pack shown: **225 g** ≈ 15 servings · Quick log: `N tostas` → N × 30 / 0.9 / 5 / 0.6"
+        "Saved: 2026-10 \u00b7 refreshed **2026-11-11** \u00b7 source: pack nutrition photo (225 g bag)",
+        "Per tosta: **30 kcal \u00b7 P 0.9 \u00b7 C 5.0 \u00b7 F 0.6**",
+        "15 g = 2 tostas \u2192 **60 / 1.8 / 10 / 1.2** \u00b7 per 100 g **403 / 12 / 67 / 8.1**",
+        "Pack shown: **225 g** \u2248 15 servings \u00b7 Quick log: `N tostas` \u2192 N \u00d7 30 / 0.9 / 5 / 0.6"
       ],
       "macros": {
         "kcal": 30.0,
@@ -7036,15 +7049,15 @@ window.HC = {
       }
     },
     {
-      "name": "Crown — Tandoori roti (frozen flatbread, 460 g)",
+      "name": "Crown \u2014 Tandoori roti (frozen flatbread, 460 g)",
       "bullets": [
-        "Saved: 2026-10-23 · source: pack nutrition photo",
-        "Product: frozen tandoori-style roti · **CROWN Frozen Foods / Tiefkühlkost** · net **460 g**",
+        "Saved: 2026-10-23 \u00b7 source: pack nutrition photo",
+        "Product: frozen tandoori-style roti \u00b7 **CROWN Frozen Foods / Tiefk\u00fchlkost** \u00b7 net **460 g**",
         "Ingredients: wheat flour, water, sunflower oil, sugar, salt, yeast & baking powder",
-        "Log unit: **per 100 g** (prefer weigh 1 roti — piece count not on front panel)",
-        "Per **100 g**: **378 kcal · P 10.6 · C 56.8 · F 12.1** (sat 1.4, sugars 2.6, salt 0.5)",
+        "Log unit: **per 100 g** (prefer weigh 1 roti \u2014 piece count not on front panel)",
+        "Per **100 g**: **378 kcal \u00b7 P 10.6 \u00b7 C 56.8 \u00b7 F 12.1** (sat 1.4, sugars 2.6, salt 0.5)",
         "Quick log examples:",
-        "Heavier than house roti (oil in dough) — weigh when possible; don’t use house-roti ~100 kcal default for this pack."
+        "Heavier than house roti (oil in dough) \u2014 weigh when possible; don\u2019t use house-roti ~100 kcal default for this pack."
       ],
       "macros": {
         "kcal": 378.0,
@@ -7054,15 +7067,15 @@ window.HC = {
       }
     },
     {
-      "name": "Fulya Merguez — hot dog / sausage (Merguez Soslu Sade)",
+      "name": "Fulya Merguez \u2014 hot dog / sausage (Merguez Soslu Sade)",
       "bullets": [
-        "Saved: 2026-10 · refreshed **2026-10-23** · source: pack back nutrition photo",
-        "Product: smoked chicken + beef/lamb merguez-style · net **400 g**",
-        "Log unit: **1 piece (~50 g)** · pack **400 g / 8 pieces**",
-        "Per **100 g**: **236 kcal · P 11 · C 6.3 · F 19** (sat 5.7, sugars 0.7, fiber 0.7, salt **3.3**)",
-        "Per **1 piece (~50 g)**: **118 kcal · P 5.5 · C 3.2 · F 9.5** (salt ~1.7 g)",
-        "Quick log: `N Merguez` / `N hotdog` → N × **118 / 5.5 / 3 / 9.5**",
-        "Air fry / grill / boil preferred; if shallow-fried ask oil. High salt — don’t stack many on one day."
+        "Saved: 2026-10 \u00b7 refreshed **2026-10-23** \u00b7 source: pack back nutrition photo",
+        "Product: smoked chicken + beef/lamb merguez-style \u00b7 net **400 g**",
+        "Log unit: **1 piece (~50 g)** \u00b7 pack **400 g / 8 pieces**",
+        "Per **100 g**: **236 kcal \u00b7 P 11 \u00b7 C 6.3 \u00b7 F 19** (sat 5.7, sugars 0.7, fiber 0.7, salt **3.3**)",
+        "Per **1 piece (~50 g)**: **118 kcal \u00b7 P 5.5 \u00b7 C 3.2 \u00b7 F 9.5** (salt ~1.7 g)",
+        "Quick log: `N Merguez` / `N hotdog` \u2192 N \u00d7 **118 / 5.5 / 3 / 9.5**",
+        "Air fry / grill / boil preferred; if shallow-fried ask oil. High salt \u2014 don\u2019t stack many on one day."
       ],
       "macros": {
         "kcal": 236.0,
@@ -7072,14 +7085,14 @@ window.HC = {
       }
     },
     {
-      "name": "Chicken salami / cooked sausage (yellow pack — “salami”)",
+      "name": "Chicken salami / cooked sausage (yellow pack \u2014 \u201csalami\u201d)",
       "bullets": [
-        "Saved: 2026-10-24 · source: pack nutrition photo",
-        "Product: boiled cooked chicken sausage (`salchicha cocida`) · chicken meat ~48% · chicken fat ~24% · wheat starch · soy flour",
+        "Saved: 2026-10-24 \u00b7 source: pack nutrition photo",
+        "Product: boiled cooked chicken sausage (`salchicha cocida`) \u00b7 chicken meat ~48% \u00b7 chicken fat ~24% \u00b7 wheat starch \u00b7 soy flour",
         "Log unit: **per 100 g** (weigh slices / stick)",
-        "Per **100 g**: **240 kcal · P 11 · C 4 · F 20** (sat 7, sugars 0.2, salt **2.5**)",
+        "Per **100 g**: **240 kcal \u00b7 P 11 \u00b7 C 4 \u00b7 F 20** (sat 7, sugars 0.2, salt **2.5**)",
         "Quick log:",
-        "Fat-heavy / moderate protein — fine as a small add-on, not a main cut protein. High salt."
+        "Fat-heavy / moderate protein \u2014 fine as a small add-on, not a main cut protein. High salt."
       ],
       "macros": {
         "kcal": 240.0,
@@ -7089,15 +7102,15 @@ window.HC = {
       }
     },
     {
-      "name": "Continente — Veggie dumplings / gyoza (frozen)",
+      "name": "Continente \u2014 Veggie dumplings / gyoza (frozen)",
       "bullets": [
-        "Saved: 2026-10-24 · source: pack nutrition photo",
-        "Product: vegetable gyozas (~55% veg: cabbage, carrot, green beans + wheat, oils, mushrooms) · ~**20 pieces / pack**",
+        "Saved: 2026-10-24 \u00b7 source: pack nutrition photo",
+        "Product: vegetable gyozas (~55% veg: cabbage, carrot, green beans + wheat, oils, mushrooms) \u00b7 ~**20 pieces / pack**",
         "Log unit: **1 dumpling = 20 g** (as labeled) or weigh",
-        "Per **1 dumpling (20 g)**: **29 kcal · P 0.7 · C 5.3 · F 0.5** (sugars 1.0, fiber 0.5, sat 0.2, salt 0.22)",
-        "Per **100 g**: **147 kcal · P 3.7 · C 26.6 · F 2.4** (fiber 2.5, salt 1.1)",
+        "Per **1 dumpling (20 g)**: **29 kcal \u00b7 P 0.7 \u00b7 C 5.3 \u00b7 F 0.5** (sugars 1.0, fiber 0.5, sat 0.2, salt 0.22)",
+        "Per **100 g**: **147 kcal \u00b7 P 3.7 \u00b7 C 26.6 \u00b7 F 2.4** (fiber 2.5, salt 1.1)",
         "Quick log:",
-        "Prefer **steam / air fry** (label macros). Pan-fry with oil: add ~40–80 kcal for the oil used."
+        "Prefer **steam / air fry** (label macros). Pan-fry with oil: add ~40\u201380 kcal for the oil used."
       ],
       "macros": {
         "kcal": 29.0,
@@ -7107,24 +7120,24 @@ window.HC = {
       }
     },
     {
-      "name": "Applied Nutrition — Critical Whey (**Chocolate Milkshake + Frappuccino**)",
+      "name": "Applied Nutrition \u2014 Critical Whey (**Chocolate Milkshake + Frappuccino**)",
       "bullets": [
-        "Saved: 2026-10-14 · jar photo + official retailer/brand labels",
-        "Mix with **water** on cut days · always Food Log when drunk",
+        "Saved: 2026-10-14 \u00b7 jar photo + official retailer/brand labels",
+        "Mix with **water** on cut days \u00b7 always Food Log when drunk",
         "Say flavour when logging (`whey chocolate` / `whey frappuccino`)",
         "Source: his nutrition-panel photo (= H&B / Applied Nutrition Chocolate Milkshake, 33 g formula)",
-        "Serving: **2 level scoops = 33 g** · ~61 servings/tub",
-        "Per serving: **122 kcal · P 23.6 · C 4.1 · F 1.2** (sugars 3.4)",
+        "Serving: **2 level scoops = 33 g** \u00b7 ~61 servings/tub",
+        "Per serving: **122 kcal \u00b7 P 23.6 \u00b7 C 4.1 \u00b7 F 1.2** (sugars 3.4)",
         "Ingredients include **cocoa powder**",
-        "Quick log: `1 whey chocolate` / `Critical Whey chocolate milkshake` → **122 / 24 / 4 / 1**",
+        "Quick log: `1 whey chocolate` / `Critical Whey chocolate milkshake` \u2192 **122 / 24 / 4 / 1**",
         "Source: Applied Nutrition / retailer label for Frappuccino (current 33 g formula)",
         "Serving: **2 level scoops = 33 g**",
-        "Per serving: **130 kcal · P 24 · C 3.8 · F 2.0** (sugars 2.3, salt 0.2)",
-        "Contains **freeze-dried coffee + ~100 mg caffeine** per serving — don’t stack late at night with extra coffee",
-        "Quick log: `1 whey frappuccino` → **130 / 24 / 4 / 2**",
+        "Per serving: **130 kcal \u00b7 P 24 \u00b7 C 3.8 \u00b7 F 2.0** (sugars 2.3, salt 0.2)",
+        "Contains **freeze-dried coffee + ~100 mg caffeine** per serving \u2014 don\u2019t stack late at night with extra coffee",
+        "Quick log: `1 whey frappuccino` \u2192 **130 / 24 / 4 / 2**",
         "Both are fine on the cut; **Chocolate Milkshake** is slightly lower kcal for similar protein.",
-        "If he says `1 whey` with no flavour → default **Chocolate Milkshake** (122 / 24).",
-        "Older 30 g Critical Whey tubs (some labels ~110 kcal / P 21) — only use if a tub still lists **30 g** serving; his Chocolate panel is the **33 g** line."
+        "If he says `1 whey` with no flavour \u2192 default **Chocolate Milkshake** (122 / 24).",
+        "Older 30 g Critical Whey tubs (some labels ~110 kcal / P 21) \u2014 only use if a tub still lists **30 g** serving; his Chocolate panel is the **33 g** line."
       ],
       "macros": {
         "kcal": 122.0,
@@ -7134,12 +7147,12 @@ window.HC = {
       }
     },
     {
-      "name": "Biotech — Protein Power (backup / if used)",
+      "name": "Biotech \u2014 Protein Power (backup / if used)",
       "bullets": [
-        "Saved: 2026-10 · source: product facts (discussed in chat)",
+        "Saved: 2026-10 \u00b7 source: product facts (discussed in chat)",
         "Log unit: **1 scoop (30 g)**",
-        "Per scoop: **115 kcal · P 24 · C 2 · F 0.9**",
-        "Quick log: `1 scoop Biotech` → 115 / 24 / 2 / 0.9",
+        "Per scoop: **115 kcal \u00b7 P 24 \u00b7 C 2 \u00b7 F 0.9**",
+        "Quick log: `1 scoop Biotech` \u2192 115 / 24 / 2 / 0.9",
         "Prefer **Applied Nutrition Critical Whey** numbers while those jars are in use."
       ],
       "macros": {
@@ -7150,15 +7163,15 @@ window.HC = {
       }
     },
     {
-      "name": "Origens Bio — Granola Proteica Chocolate (organic) · default granola",
+      "name": "Origens Bio \u2014 Granola Proteica Chocolate (organic) \u00b7 default granola",
       "bullets": [
-        "Saved: **2026-11-05** · source: back-of-pack nutrition photo (Continente) · locked by Hassan",
-        "Product: organic protein granola / chocolate · pack ~**275 g** · ~6 × **45 g** servings",
-        "Log unit: **per 100 g** (tbsp varies — prefer weigh)",
-        "Per **100 g**: **406 kcal · P 22 · C 49 · F 10** (sugars 10, sat 3.0, fiber 10, salt 0.04) · energy **1700 kJ**",
-        "Per **45 g** pack serving: **183 kcal · P 10 · C 22 · F 4.5** (sugars 4.6)",
-        "Quick log: `1 tbsp (~10 g)` → **41 / 2.2 / 5 / 1** · `2 tbsp (~20 g)` → **81 / 4 / 10 / 2**",
-        "Prefer over old FUEL / generic protein granola. Still a topping — keep tbsp small."
+        "Saved: **2026-11-05** \u00b7 source: back-of-pack nutrition photo (Continente) \u00b7 locked by Hassan",
+        "Product: organic protein granola / chocolate \u00b7 pack ~**275 g** \u00b7 ~6 \u00d7 **45 g** servings",
+        "Log unit: **per 100 g** (tbsp varies \u2014 prefer weigh)",
+        "Per **100 g**: **406 kcal \u00b7 P 22 \u00b7 C 49 \u00b7 F 10** (sugars 10, sat 3.0, fiber 10, salt 0.04) \u00b7 energy **1700 kJ**",
+        "Per **45 g** pack serving: **183 kcal \u00b7 P 10 \u00b7 C 22 \u00b7 F 4.5** (sugars 4.6)",
+        "Quick log: `1 tbsp (~10 g)` \u2192 **41 / 2.2 / 5 / 1** \u00b7 `2 tbsp (~20 g)` \u2192 **81 / 4 / 10 / 2**",
+        "Prefer over old FUEL / generic protein granola. Still a topping \u2014 keep tbsp small."
       ],
       "macros": {
         "kcal": 406.0,
@@ -7168,14 +7181,14 @@ window.HC = {
       }
     },
     {
-      "name": "Philadelphia — Queijo Fresco Cottage (tub)",
+      "name": "Philadelphia \u2014 Queijo Fresco Cottage (tub)",
       "bullets": [
-        "Saved: **2026-11-06** · source: side-label photo · locked by Hassan",
-        "Product: cottage / queijo fresco granulado · skimmed milk + cream + salt",
-        "Per **100 g**: **96 kcal · P 10 · C 3.1 · F 4.6** (sugars 3.1, sat 3.3, salt 0.82)",
-        "Per **75 g**: **72 kcal · P 7.6 · C 2.3 · F 3.5**",
-        "Quick log: `50 g` → **48 / 5 / 2 / 2** · `100 g` → **96 / 10 / 3 / 5**",
-        "OK in GY mix; mid fat — prefer magro if found. Salted."
+        "Saved: **2026-11-06** \u00b7 source: side-label photo \u00b7 locked by Hassan",
+        "Product: cottage / queijo fresco granulado \u00b7 skimmed milk + cream + salt",
+        "Per **100 g**: **96 kcal \u00b7 P 10 \u00b7 C 3.1 \u00b7 F 4.6** (sugars 3.1, sat 3.3, salt 0.82)",
+        "Per **75 g**: **72 kcal \u00b7 P 7.6 \u00b7 C 2.3 \u00b7 F 3.5**",
+        "Quick log: `50 g` \u2192 **48 / 5 / 2 / 2** \u00b7 `100 g` \u2192 **96 / 10 / 3 / 5**",
+        "OK in GY mix; mid fat \u2014 prefer magro if found. Salted."
       ],
       "macros": {
         "kcal": 96.0,
@@ -7185,14 +7198,14 @@ window.HC = {
       }
     },
     {
-      "name": "Knorr Gourmet — Sopa de Tomate com Queijo Mozarela",
+      "name": "Knorr Gourmet \u2014 Sopa de Tomate com Queijo Mozarela",
       "bullets": [
-        "Saved: **2026-11-10** · source: back-of-pack nutrition photo · locked by Hassan",
-        "Product: dehydrated tomato + mozzarella soup · pack **64 g** → **2 × 250 ml**",
-        "Per **250 ml portion**: **122 kcal · P 3.7 · C 18 · F 3.9** (sugars 9.2, sat 2.5, fiber 1.7, salt **1.6**)",
-        "Per **100 ml prepared**: **49 / 1.5 / 7 / 1.6** · dry **100 g**: **382 / 12 / 55 / 12**",
-        "Quick log: `1 portion` → **122 / 4 / 18 / 4** · `full pack` → **244 / 7 / 36 / 8**",
-        "Low protein · sugar + salt high — warm low-kcal bowl, not a protein meal."
+        "Saved: **2026-11-10** \u00b7 source: back-of-pack nutrition photo \u00b7 locked by Hassan",
+        "Product: dehydrated tomato + mozzarella soup \u00b7 pack **64 g** \u2192 **2 \u00d7 250 ml**",
+        "Per **250 ml portion**: **122 kcal \u00b7 P 3.7 \u00b7 C 18 \u00b7 F 3.9** (sugars 9.2, sat 2.5, fiber 1.7, salt **1.6**)",
+        "Per **100 ml prepared**: **49 / 1.5 / 7 / 1.6** \u00b7 dry **100 g**: **382 / 12 / 55 / 12**",
+        "Quick log: `1 portion` \u2192 **122 / 4 / 18 / 4** \u00b7 `full pack` \u2192 **244 / 7 / 36 / 8**",
+        "Low protein \u00b7 sugar + salt high \u2014 warm low-kcal bowl, not a protein meal."
       ],
       "macros": {
         "kcal": 122.0,
@@ -7202,11 +7215,11 @@ window.HC = {
       }
     },
     {
-      "name": "Protein granola — flocos crocantes aveia/trigo + fruta (0.4 kg) · legacy",
+      "name": "Protein granola \u2014 flocos crocantes aveia/trigo + fruta (0.4 kg) \u00b7 legacy",
       "bullets": [
-        "Saved: 2026-10-15 · superseded **2026-11-05** by Origens Bio (use only if that pack is what he ate)",
-        "Per **100 g**: **431 kcal · P 16 · C 62 · F 12** (sugars 18, fiber 6.4, salt 0.05)",
-        "Quick log: `1 tbsp (~10 g)` → **43 / 1.6 / 6 / 1.2**"
+        "Saved: 2026-10-15 \u00b7 superseded **2026-11-05** by Origens Bio (use only if that pack is what he ate)",
+        "Per **100 g**: **431 kcal \u00b7 P 16 \u00b7 C 62 \u00b7 F 12** (sugars 18, fiber 6.4, salt 0.05)",
+        "Quick log: `1 tbsp (~10 g)` \u2192 **43 / 1.6 / 6 / 1.2**"
       ],
       "macros": {
         "kcal": 431.0,
@@ -7216,12 +7229,12 @@ window.HC = {
       }
     },
     {
-      "name": "Continente — Morangos inteiros congelados (frozen whole strawberries)",
+      "name": "Continente \u2014 Morangos inteiros congelados (frozen whole strawberries)",
       "bullets": [
-        "Saved: 2026-10-15 · source: label photo",
-        "Log unit: **per 100 g** (pack portion 150 g ≈ 5 portions/bag)",
-        "Per **100 g**: **40 kcal · P 0.7 · C 7.0 · F 0.5** (sugars 7.0, fiber 2.2, salt 0.01)",
-        "Per **150 g** pack portion: **60 kcal · P 1.1 · C 10.5 · F 0.8** (fiber 3.3)",
+        "Saved: 2026-10-15 \u00b7 source: label photo",
+        "Log unit: **per 100 g** (pack portion 150 g \u2248 5 portions/bag)",
+        "Per **100 g**: **40 kcal \u00b7 P 0.7 \u00b7 C 7.0 \u00b7 F 0.5** (sugars 7.0, fiber 2.2, salt 0.01)",
+        "Per **150 g** pack portion: **60 kcal \u00b7 P 1.1 \u00b7 C 10.5 \u00b7 F 0.8** (fiber 3.3)",
         "Quick log examples:",
         "Great cut fruit: low kcal, pairs well with Continente 2% yogurt + Canderel"
       ],
@@ -7233,14 +7246,14 @@ window.HC = {
       }
     },
     {
-      "name": "Continente — Light Café (protein coffee, 250 ml)",
+      "name": "Continente \u2014 Light Caf\u00e9 (protein coffee, 250 ml)",
       "bullets": [
-        "Saved: 2026-10-17 · source: carton label photo",
-        "Product: filtered skim milk, reinforced protein, lactose-free, chicory + coffee · no added sugar · sweeteners · UHT",
+        "Saved: 2026-10-17 \u00b7 source: carton label photo",
+        "Product: filtered skim milk, reinforced protein, lactose-free, chicory + coffee \u00b7 no added sugar \u00b7 sweeteners \u00b7 UHT",
         "Log unit: **per 100 ml** or whole **250 ml** carton",
-        "Per **100 ml**: **54 kcal · P 8.0 · C 5.0 · F 0.2** (sugars 4.9, fiber 0.6, salt 0.10, caffeine ~6 mg)",
-        "Per **250 ml** carton: **135 kcal · P 20 · C 12.5 · F 0.5** (caffeine ~15 mg)",
-        "Quick log: `1 Continente Light Café` / `protein coffee 250ml` → **135 / 20 / 13 / 0.5**",
+        "Per **100 ml**: **54 kcal \u00b7 P 8.0 \u00b7 C 5.0 \u00b7 F 0.2** (sugars 4.9, fiber 0.6, salt 0.10, caffeine ~6 mg)",
+        "Per **250 ml** carton: **135 kcal \u00b7 P 20 \u00b7 C 12.5 \u00b7 F 0.5** (caffeine ~15 mg)",
+        "Quick log: `1 Continente Light Caf\u00e9` / `protein coffee 250ml` \u2192 **135 / 20 / 13 / 0.5**",
         "Strong lean protein drink for breakfast; replaces old Mimosa coffee estimate"
       ],
       "macros": {
@@ -7251,13 +7264,13 @@ window.HC = {
       }
     },
     {
-      "name": "Galão Café au Lait — coffee pods (16 × 10 g)",
+      "name": "Gal\u00e3o Caf\u00e9 au Lait \u2014 coffee pods (16 \u00d7 10 g)",
       "bullets": [
-        "Saved: 2026-10-19 · refreshed **2026-11-13** · source: box nutrition table photo (reconfirmed)",
-        "Pack: **16 × 10 g** · 1 capsule → **~190 ml**",
-        "Per capsule: **45 kcal · P 2.2 · C 3.6 · F 2.2** (sugars 3.0, sat 1.3, salt 0.09)",
-        "Per 100 g powder: **459 / 22.2 / 38.3 / 22.0** · Quick log: `1 Galão pod` → **45 / 2 / 4 / 2**",
-        "Not the same as Continente Light Café carton (higher protein)."
+        "Saved: 2026-10-19 \u00b7 refreshed **2026-11-13** \u00b7 source: box nutrition table photo (reconfirmed)",
+        "Pack: **16 \u00d7 10 g** \u00b7 1 capsule \u2192 **~190 ml**",
+        "Per capsule: **45 kcal \u00b7 P 2.2 \u00b7 C 3.6 \u00b7 F 2.2** (sugars 3.0, sat 1.3, salt 0.09)",
+        "Per 100 g powder: **459 / 22.2 / 38.3 / 22.0** \u00b7 Quick log: `1 Gal\u00e3o pod` \u2192 **45 / 2 / 4 / 2**",
+        "Not the same as Continente Light Caf\u00e9 carton (higher protein)."
       ],
       "macros": {
         "kcal": 45.0,
@@ -7267,16 +7280,16 @@ window.HC = {
       }
     },
     {
-      "name": "Continente Equilíbrio — Mythos Grego Ligeiro Natural 2% (1 kg)",
+      "name": "Continente Equil\u00edbrio \u2014 Mythos Grego Ligeiro Natural 2% (1 kg)",
       "bullets": [
-        "Saved: 2026-10-14/15 · source: label + Continente product page",
+        "Saved: 2026-10-14/15 \u00b7 source: label + Continente product page",
         "Product: **Greek-style yogurt** (`iogurte estilo grego`), light/natural, **2% fat**",
         "Log unit: **per 100 g**",
-        "Per **100 g**: **55 kcal · P 5.3 · C 3.9 · F 2.0** (sugars 3.9, salt 0.14)",
-        "Per **125 g**: **69 kcal · P 6.6 · C 4.9 · F 2.5**",
+        "Per **100 g**: **55 kcal \u00b7 P 5.3 \u00b7 C 3.9 \u00b7 F 2.0** (sugars 3.9, salt 0.14)",
+        "Per **125 g**: **69 kcal \u00b7 P 6.6 \u00b7 C 4.9 \u00b7 F 2.5**",
         "Quick log examples:",
-        "Note: “Greek-style” here is thick/light branding — protein is **moderate** (~5.3 g/100 g), not like 0% high-protein GY (~9–10 g/100 g). Pair with whey when the meal needs more P.",
-        "**Keep this over Mimosa Batido Natural** — better P/kcal and less fat for the breakfast bowl."
+        "Note: \u201cGreek-style\u201d here is thick/light branding \u2014 protein is **moderate** (~5.3 g/100 g), not like 0% high-protein GY (~9\u201310 g/100 g). Pair with whey when the meal needs more P.",
+        "**Keep this over Mimosa Batido Natural** \u2014 better P/kcal and less fat for the breakfast bowl."
       ],
       "macros": {
         "kcal": 55.0,
@@ -7286,15 +7299,15 @@ window.HC = {
       }
     },
     {
-      "name": "Mimosa — Iogurte Batido Natural (1 kg)",
+      "name": "Mimosa \u2014 Iogurte Batido Natural (1 kg)",
       "bullets": [
-        "Saved: **2026-10-31** · source: tub nutrition photo",
-        "Product: natural **stirred** yogurt (`iogurte batido natural`) — **not** Greek-style · Portugal",
-        "Badge “−50% lípidos” is vs **Mimosa Estilo Grego Natural**, not vs Mythos",
+        "Saved: **2026-10-31** \u00b7 source: tub nutrition photo",
+        "Product: natural **stirred** yogurt (`iogurte batido natural`) \u2014 **not** Greek-style \u00b7 Portugal",
+        "Badge \u201c\u221250% l\u00edpidos\u201d is vs **Mimosa Estilo Grego Natural**, not vs Mythos",
         "Log unit: **per 100 g**",
-        "Per **100 g**: **72 kcal · P 4.5 · C 4.8 · F 3.5** (sugars 4.8, sat 2.2, salt 0.10, Ca 140 mg)",
-        "Per **125 g**: **90 kcal · P 5.7 · C 6.0 · F 4.4**",
-        "**Vs Mythos GY 2% @ 100 g:** +17 kcal · −0.8 P · +0.9 C · +1.5 F → **worse for the cut**. Prefer Mythos."
+        "Per **100 g**: **72 kcal \u00b7 P 4.5 \u00b7 C 4.8 \u00b7 F 3.5** (sugars 4.8, sat 2.2, salt 0.10, Ca 140 mg)",
+        "Per **125 g**: **90 kcal \u00b7 P 5.7 \u00b7 C 6.0 \u00b7 F 4.4**",
+        "**Vs Mythos GY 2% @ 100 g:** +17 kcal \u00b7 \u22120.8 P \u00b7 +0.9 C \u00b7 +1.5 F \u2192 **worse for the cut**. Prefer Mythos."
       ],
       "macros": {
         "kcal": 72.0,
@@ -7304,15 +7317,15 @@ window.HC = {
       }
     },
     {
-      "name": "Mimosa — Reduzido de matéria gorda com sal (spread, 250 g)",
+      "name": "Mimosa \u2014 Reduzido de mat\u00e9ria gorda com sal (spread, 250 g)",
       "bullets": [
-        "Saved: 2026-10-16 · source: lid label photo",
-        "Product: reduced-fat salted butter-style spread · gluten-free",
+        "Saved: 2026-10-16 \u00b7 source: lid label photo",
+        "Product: reduced-fat salted butter-style spread \u00b7 gluten-free",
         "Log unit: **per 5 g (1 tsp on pack)** or weigh",
-        "Per **5 g (1 tsp)**: **28 kcal · P 0 · C 0.1 · F 3.1** (sat 2.0, salt 0.06)",
-        "Per **100 g**: **561 kcal · P 0.4 · C 2.7 · F 61** (sat 40, salt 1.2)",
+        "Per **5 g (1 tsp)**: **28 kcal \u00b7 P 0 \u00b7 C 0.1 \u00b7 F 3.1** (sat 2.0, salt 0.06)",
+        "Per **100 g**: **561 kcal \u00b7 P 0.4 \u00b7 C 2.7 \u00b7 F 61** (sat 40, salt 1.2)",
         "Quick log:",
-        "Still calorie-dense — measure on bread; prefer thin smear on cut days"
+        "Still calorie-dense \u2014 measure on bread; prefer thin smear on cut days"
       ],
       "macros": {
         "kcal": 28.0,
@@ -7322,12 +7335,12 @@ window.HC = {
       }
     },
     {
-      "name": "Continente — Clara de ovo pasteurizada (liquid egg whites, 1 kg)",
+      "name": "Continente \u2014 Clara de ovo pasteurizada (liquid egg whites, 1 kg)",
       "bullets": [
-        "Saved: 2026-10-16 · source: label photo",
-        "Product: pasteurized chicken egg white · ~35 whites / ~10×100 g portions",
+        "Saved: 2026-10-16 \u00b7 source: label photo",
+        "Product: pasteurized chicken egg white \u00b7 ~35 whites / ~10\u00d7100 g portions",
         "Log unit: **per 100 g**",
-        "Per **100 g**: **47 kcal · P 11 · C 0.7 · F 0.2** (sugars 0.4, salt 0.40)",
+        "Per **100 g**: **47 kcal \u00b7 P 11 \u00b7 C 0.7 \u00b7 F 0.2** (sugars 0.4, salt 0.40)",
         "Quick log examples:",
         "Excellent lean protein add-on for sauces/omelettes/shakes"
       ],
@@ -7339,12 +7352,12 @@ window.HC = {
       }
     },
     {
-      "name": "Household milk — meio-gordo / semi-skimmed (1.6% fat)",
+      "name": "Household milk \u2014 meio-gordo / semi-skimmed (1.6% fat)",
       "bullets": [
-        "Saved: 2026-10-18 · refreshed **2026-11-16** · carton photo · locked by Hassan",
-        "Per **100 ml**: **47 kcal · P 3.3 · C 4.9 · F 1.6** (sugars 4.9, Ca 110 mg)",
-        "Quick log: `100 ml` → **47 / 3 / 5 / 2** · `200 ml` / chai default → **94 / 7 / 10 / 3**",
-        "Meio-gordo 1.6% — household chai milk."
+        "Saved: 2026-10-18 \u00b7 refreshed **2026-11-16** \u00b7 carton photo \u00b7 locked by Hassan",
+        "Per **100 ml**: **47 kcal \u00b7 P 3.3 \u00b7 C 4.9 \u00b7 F 1.6** (sugars 4.9, Ca 110 mg)",
+        "Quick log: `100 ml` \u2192 **47 / 3 / 5 / 2** \u00b7 `200 ml` / chai default \u2192 **94 / 7 / 10 / 3**",
+        "Meio-gordo 1.6% \u2014 household chai milk."
       ],
       "macros": {
         "kcal": 47.0,
@@ -7354,15 +7367,15 @@ window.HC = {
       }
     },
     {
-      "name": "Continente / Seleção — Pão de Queijo (Receita Brasileira)",
+      "name": "Continente / Sele\u00e7\u00e3o \u2014 P\u00e3o de Queijo (Receita Brasileira)",
       "bullets": [
-        "Saved: 2026-10-20 · source: pack front nutrition photo (+ full table matched to Continente Seleção same energy/fat line)",
-        "Product: Brazilian cheese bread (tapioca/cheese) · frozen/bake bag · green “Receita Brasileira” pack",
-        "Log unit: **25 g portion** (≈ 1 small ball on pack) or **100 g** / weigh pieces",
-        "Per **25 g**: **68 kcal · P 1.5 · C 8.8 · F 2.9** (sugars 0.4, sat 1.1, salt 0.33) — energy/fat/sugar/salt from his pack photo",
-        "Per **100 g**: **271 kcal · P 5.8 · C 35 · F 11.7** (sugars 1.6, fiber 1.1, sat 4.4, salt 1.3)",
+        "Saved: 2026-10-20 \u00b7 source: pack front nutrition photo (+ full table matched to Continente Sele\u00e7\u00e3o same energy/fat line)",
+        "Product: Brazilian cheese bread (tapioca/cheese) \u00b7 frozen/bake bag \u00b7 green \u201cReceita Brasileira\u201d pack",
+        "Log unit: **25 g portion** (\u2248 1 small ball on pack) or **100 g** / weigh pieces",
+        "Per **25 g**: **68 kcal \u00b7 P 1.5 \u00b7 C 8.8 \u00b7 F 2.9** (sugars 0.4, sat 1.1, salt 0.33) \u2014 energy/fat/sugar/salt from his pack photo",
+        "Per **100 g**: **271 kcal \u00b7 P 5.8 \u00b7 C 35 \u00b7 F 11.7** (sugars 1.6, fiber 1.1, sat 4.4, salt 1.3)",
         "Quick log:",
-        "Note: front panel omits P/C — protein/carbs filled from Continente Seleção declaration that matches **271 kcal / 11.7 g fat / 100 g**. Photo the back table once if you want pack-only confirmation."
+        "Note: front panel omits P/C \u2014 protein/carbs filled from Continente Sele\u00e7\u00e3o declaration that matches **271 kcal / 11.7 g fat / 100 g**. Photo the back table once if you want pack-only confirmation."
       ],
       "macros": {
         "kcal": 68.0,
@@ -7372,15 +7385,15 @@ window.HC = {
       }
     },
     {
-      "name": "Canderel — Erythritol & Sucralose (granulated pouch)",
+      "name": "Canderel \u2014 Erythritol & Sucralose (granulated pouch)",
       "bullets": [
-        "Saved: 2026-10-14 · source: label photo",
-        "Product: sugar substitute · **0 sugar** · erythritol (~99.8%) + sucralose (~0.22%)",
-        "Sweetness: **2 g (½ tsp) ≈ 4 g (1 tsp) sugar**",
-        "Per **2 g** portion: **1 kcal · P 0 · C 2 (polyols) · F 0** · sugars **0**",
-        "Per **100 g**: 28 kcal · C 99 g (all polyols) · sugars 0",
-        "Quick log: usually **skip** (≈1 kcal); if logging: `Canderel erythritol ½ tsp` → **1 / 0 / 2 / 0**",
-        "Prefer this over agave / dextrose sticks · excess erythritol may loosen stool"
+        "Saved: 2026-10-14 \u00b7 source: label photo",
+        "Product: sugar substitute \u00b7 **0 sugar** \u00b7 erythritol (~99.8%) + sucralose (~0.22%)",
+        "Sweetness: **2 g (\u00bd tsp) \u2248 4 g (1 tsp) sugar**",
+        "Per **2 g** portion: **1 kcal \u00b7 P 0 \u00b7 C 2 (polyols) \u00b7 F 0** \u00b7 sugars **0**",
+        "Per **100 g**: 28 kcal \u00b7 C 99 g (all polyols) \u00b7 sugars 0",
+        "Quick log: usually **skip** (\u22481 kcal); if logging: `Canderel erythritol \u00bd tsp` \u2192 **1 / 0 / 2 / 0**",
+        "Prefer this over agave / dextrose sticks \u00b7 excess erythritol may loosen stool"
       ],
       "macros": {
         "kcal": 1.0,
@@ -7390,10 +7403,10 @@ window.HC = {
       }
     },
     {
-      "name": "Critical Whey — Chocolate Milkshake",
+      "name": "Critical Whey \u2014 Chocolate Milkshake",
       "bullets": [
         "2 scoops/33g serving",
-        "122 kcal · P 23.6 · C 4.1 · F 1.2"
+        "122 kcal \u00b7 P 23.6 \u00b7 C 4.1 \u00b7 F 1.2"
       ],
       "macros": {
         "kcal": 122,
@@ -7403,10 +7416,10 @@ window.HC = {
       }
     },
     {
-      "name": "Critical Whey — Frappuccino",
+      "name": "Critical Whey \u2014 Frappuccino",
       "bullets": [
         "2 scoops/33g",
-        "130 kcal · P 24 · C 3.8 · F 2.0 · ~100mg caffeine"
+        "130 kcal \u00b7 P 24 \u00b7 C 3.8 \u00b7 F 2.0 \u00b7 ~100mg caffeine"
       ],
       "macros": {
         "kcal": 130,
@@ -7418,7 +7431,7 @@ window.HC = {
     {
       "name": "Continente Mythos Greek Yogurt 2%",
       "bullets": [
-        "100 g: 55 kcal · P 5.3 · C 3.9 · F 2.0"
+        "100 g: 55 kcal \u00b7 P 5.3 \u00b7 C 3.9 \u00b7 F 2.0"
       ],
       "macros": {
         "kcal": 55,
@@ -7430,7 +7443,7 @@ window.HC = {
     {
       "name": "Origens Bio granola proteica chocolate",
       "bullets": [
-        "100 g: 406 · P 22 · C 49 · F 10 · sugars 10 · default GY topping 1 tbsp ~41/2"
+        "100 g: 406 \u00b7 P 22 \u00b7 C 49 \u00b7 F 10 \u00b7 sugars 10 \u00b7 default GY topping 1 tbsp ~41/2"
       ],
       "macros": {
         "kcal": 406,
@@ -7442,7 +7455,7 @@ window.HC = {
     {
       "name": "Continente frozen strawberries",
       "bullets": [
-        "100 g: 40 · P 0.7 · C 7 · F 0.5"
+        "100 g: 40 \u00b7 P 0.7 \u00b7 C 7 \u00b7 F 0.5"
       ],
       "macros": {
         "kcal": 40,
@@ -7452,9 +7465,9 @@ window.HC = {
       }
     },
     {
-      "name": "Continente Light Café",
+      "name": "Continente Light Caf\u00e9",
       "bullets": [
-        "250 ml: 135 · P 20 · C 12.5 · F 0.5"
+        "250 ml: 135 \u00b7 P 20 \u00b7 C 12.5 \u00b7 F 0.5"
       ],
       "macros": {
         "kcal": 135,
@@ -7466,7 +7479,7 @@ window.HC = {
     {
       "name": "Meio-gordo milk 1.6%",
       "bullets": [
-        "100 ml: 47 · P 3.3 · C 4.9 · F 1.6"
+        "100 ml: 47 \u00b7 P 3.3 \u00b7 C 4.9 \u00b7 F 1.6"
       ],
       "macros": {
         "kcal": 47,
@@ -7478,7 +7491,7 @@ window.HC = {
     {
       "name": "Default chai 200 ml + Canderel",
       "bullets": [
-        "94 kcal · P 7 · C 10 · F 3"
+        "94 kcal \u00b7 P 7 \u00b7 C 10 \u00b7 F 3"
       ],
       "macros": {
         "kcal": 94,
@@ -7490,7 +7503,7 @@ window.HC = {
     {
       "name": "Crown Tandoori Roti",
       "bullets": [
-        "100 g: 378 · P 10.6 · C 56.8 · F 12.1"
+        "100 g: 378 \u00b7 P 10.6 \u00b7 C 56.8 \u00b7 F 12.1"
       ],
       "macros": {
         "kcal": 378,
@@ -7500,9 +7513,9 @@ window.HC = {
       }
     },
     {
-      "name": "Continente Pão de Queijo",
+      "name": "Continente P\u00e3o de Queijo",
       "bullets": [
-        "25 g: 68 · P 1.5 · C 8.8 · F 2.9"
+        "25 g: 68 \u00b7 P 1.5 \u00b7 C 8.8 \u00b7 F 2.9"
       ],
       "macros": {
         "kcal": 68,
@@ -7514,7 +7527,7 @@ window.HC = {
     {
       "name": "Chicken salami (yellow pack)",
       "bullets": [
-        "100 g: 240 · P 11 · C 4 · F 20"
+        "100 g: 240 \u00b7 P 11 \u00b7 C 4 \u00b7 F 20"
       ],
       "macros": {
         "kcal": 240,
@@ -7526,7 +7539,7 @@ window.HC = {
     {
       "name": "Continente Veggie Dumplings",
       "bullets": [
-        "1 dumpling 20 g: 29 · P 0.7 · C 5.3 · F 0.5"
+        "1 dumpling 20 g: 29 \u00b7 P 0.7 \u00b7 C 5.3 \u00b7 F 0.5"
       ],
       "macros": {
         "kcal": 29,
@@ -7538,7 +7551,7 @@ window.HC = {
     {
       "name": "Banana protein pancakes (per pancake)",
       "bullets": [
-        "Batch/4 ~520 · per pancake ~130 · P 11 · C 15 · F 4"
+        "Batch/4 ~520 \u00b7 per pancake ~130 \u00b7 P 11 \u00b7 C 15 \u00b7 F 4"
       ],
       "macros": {
         "kcal": 130,
@@ -7548,14 +7561,14 @@ window.HC = {
       }
     },
     {
-      "name": "Continente Equilíbrio — Cacau Magro em Pó (100% cacau)",
+      "name": "Continente Equil\u00edbrio \u2014 Cacau Magro em P\u00f3 (100% cacau)",
       "bullets": [
-        "Saved: **2026-11-16** · source: front + back nutrition photos · locked by Hassan",
-        "Product: low-fat cocoa powder · **100% cacau** · pack **125 g** · ~**12 × 10 g**",
-        "Per **10 g**: **33 kcal · P 2.4 · C 1.6 · F 1.1** (sugars 0.2, fiber 3.4)",
-        "Per **100 g**: **327 kcal · P 24 · C 16 · F 11**",
-        "Quick log: `1 tsp (~5 g)` → **17 / 1 / 1 / 1** · `10 g` → **33 / 2 / 2 / 1**",
-        "Daily sweet tooth: 1–2 tsp in GY + whey — not the pack date/nut truffle recipe."
+        "Saved: **2026-11-16** \u00b7 source: front + back nutrition photos \u00b7 locked by Hassan",
+        "Product: low-fat cocoa powder \u00b7 **100% cacau** \u00b7 pack **125 g** \u00b7 ~**12 \u00d7 10 g**",
+        "Per **10 g**: **33 kcal \u00b7 P 2.4 \u00b7 C 1.6 \u00b7 F 1.1** (sugars 0.2, fiber 3.4)",
+        "Per **100 g**: **327 kcal \u00b7 P 24 \u00b7 C 16 \u00b7 F 11**",
+        "Quick log: `1 tsp (~5 g)` \u2192 **17 / 1 / 1 / 1** \u00b7 `10 g` \u2192 **33 / 2 / 2 / 1**",
+        "Daily sweet tooth: 1\u20132 tsp in GY + whey \u2014 not the pack date/nut truffle recipe."
       ],
       "macros": {
         "kcal": 33.0,
@@ -7567,10 +7580,10 @@ window.HC = {
     {
       "name": "Dark chocolate / cooking chocolate (household bar)",
       "bullets": [
-        "Saved: **2026-11-16** · source: back nutrition photo · locked by Hassan",
-        "Pack ~**8 × 25 g** · per **100 g**: **553 kcal · P 10 · C 35 · F 39** (sugars 30)",
-        "Per **25 g**: **138 / 2.5 / 8.8 / 9.8** · per **10 g**: **55 / 1 / 4 / 4**",
-        "Weigh grams. Daily sweet tooth → prefer Continente Cacau Magro powder."
+        "Saved: **2026-11-16** \u00b7 source: back nutrition photo \u00b7 locked by Hassan",
+        "Pack ~**8 \u00d7 25 g** \u00b7 per **100 g**: **553 kcal \u00b7 P 10 \u00b7 C 35 \u00b7 F 39** (sugars 30)",
+        "Per **25 g**: **138 / 2.5 / 8.8 / 9.8** \u00b7 per **10 g**: **55 / 1 / 4 / 4**",
+        "Weigh grams. Daily sweet tooth \u2192 prefer Continente Cacau Magro powder."
       ],
       "macros": {
         "kcal": 553.0,
@@ -7580,12 +7593,12 @@ window.HC = {
       }
     },
     {
-      "name": "Fábricas Lusitana — Self-raising wheat flour",
+      "name": "F\u00e1bricas Lusitana \u2014 Self-raising wheat flour",
       "bullets": [
-        "Saved: **2026-11-16** · locked by Hassan (called AP — pack is **auto-levedante**)",
-        "Per **100 g**: **353 kcal · P 9.6 · C 74 · F 1.5** (sugars 2.7, salt 0.82)",
-        "Quick log: `50 g` → **177 / 5 / 37 / 1** · `100 g` → **353 / 10 / 74 / 2**",
-        "Not Ashirwad roti flour — raising agents already in bag."
+        "Saved: **2026-11-16** \u00b7 locked by Hassan (called AP \u2014 pack is **auto-levedante**)",
+        "Per **100 g**: **353 kcal \u00b7 P 9.6 \u00b7 C 74 \u00b7 F 1.5** (sugars 2.7, salt 0.82)",
+        "Quick log: `50 g` \u2192 **177 / 5 / 37 / 1** \u00b7 `100 g` \u2192 **353 / 10 / 74 / 2**",
+        "Not Ashirwad roti flour \u2014 raising agents already in bag."
       ],
       "macros": {
         "kcal": 353.0,
@@ -7595,12 +7608,12 @@ window.HC = {
       }
     },
     {
-      "name": "Household peanut butter — crunchy 100% peanuts",
+      "name": "Household peanut butter \u2014 crunchy 100% peanuts",
       "bullets": [
-        "Saved: **2026-11-16** · jar photo · locked by Hassan · pack **500 g** · **100% peanuts**",
-        "Per **100 g**: **629 kcal · P 26 · C 13 · F 51** (sugars 5.2, salt 0.05)",
-        "Quick log: `1 tsp (~5 g)` → **31 / 1 / 1 / 3** · `1 tbsp (~16 g)` → **101 / 4 / 2 / 8**",
-        "Dense — prefer teaspoon portions on cut."
+        "Saved: **2026-11-16** \u00b7 jar photo \u00b7 locked by Hassan \u00b7 pack **500 g** \u00b7 **100% peanuts**",
+        "Per **100 g**: **629 kcal \u00b7 P 26 \u00b7 C 13 \u00b7 F 51** (sugars 5.2, salt 0.05)",
+        "Quick log: `1 tsp (~5 g)` \u2192 **31 / 1 / 1 / 3** \u00b7 `1 tbsp (~16 g)` \u2192 **101 / 4 / 2 / 8**",
+        "Dense \u2014 prefer teaspoon portions on cut."
       ],
       "macros": {
         "kcal": 629.0,
@@ -7610,12 +7623,12 @@ window.HC = {
       }
     },
     {
-      "name": "Nestlé Nesquik — choco ball cereal (cereal / choco balls)",
+      "name": "Nestl\u00e9 Nesquik \u2014 choco ball cereal (cereal / choco balls)",
       "bullets": [
-        "Saved: **2026-11-20** · box photo · locked by Hassan as **cereal** / **choco ball**",
-        "Per **100 g**: **375 kcal · P 8.6 · C 74.3 · F 2.9** (sugars 22.0, fiber 8.6)",
-        "Per **30 g**: **113 / 2.6 / 22.3 / 0.9** · quick: `30 g choco ball` → **113 / 3 / 22 / 1**",
-        "Sugar-forward — weigh pours; pair with GY/whey if used as a bowl."
+        "Saved: **2026-11-20** \u00b7 box photo \u00b7 locked by Hassan as **cereal** / **choco ball**",
+        "Per **100 g**: **375 kcal \u00b7 P 8.6 \u00b7 C 74.3 \u00b7 F 2.9** (sugars 22.0, fiber 8.6)",
+        "Per **30 g**: **113 / 2.6 / 22.3 / 0.9** \u00b7 quick: `30 g choco ball` \u2192 **113 / 3 / 22 / 1**",
+        "Sugar-forward \u2014 weigh pours; pair with GY/whey if used as a bowl."
       ],
       "macros": {
         "kcal": 375.0,
@@ -7625,12 +7638,12 @@ window.HC = {
       }
     },
     {
-      "name": "Crown — Frozen paratha (plain, 1600 g)",
+      "name": "Crown \u2014 Frozen paratha (plain, 1600 g)",
       "bullets": [
-        "Saved: **2026-11-22** · back label photo · locked as **frozen paratha**",
-        "Per **100 g**: **320 kcal · P 8 · C 42.6 · F 13.1** (margarine 15% in dough)",
-        "Est. piece ~**80 g** → **256 / 6 / 34 / 10** — weigh once to lock",
-        "Cut: fat-heavy vs house roti · **1 piece** = meal starch · dry pan, no extra oil"
+        "Saved: **2026-11-22** \u00b7 back label photo \u00b7 locked as **frozen paratha**",
+        "Per **100 g**: **320 kcal \u00b7 P 8 \u00b7 C 42.6 \u00b7 F 13.1** (margarine 15% in dough)",
+        "Est. piece ~**80 g** \u2192 **256 / 6 / 34 / 10** \u2014 weigh once to lock",
+        "Cut: fat-heavy vs house roti \u00b7 **1 piece** = meal starch \u00b7 dry pan, no extra oil"
       ],
       "macros": {
         "kcal": 320.0,
@@ -7645,15 +7658,15 @@ window.HC = {
       "week": 0,
       "date": "27/Sep/2026",
       "weight": 115.9,
-      "waist": "—",
-      "chest": "—",
-      "bicep": "—",
-      "thigh": "—",
-      "steps": "—",
-      "intake": "—",
-      "burn": "—",
-      "deficit": "—",
-      "motiv": "—"
+      "waist": "\u2014",
+      "chest": "\u2014",
+      "bicep": "\u2014",
+      "thigh": "\u2014",
+      "steps": "\u2014",
+      "intake": "\u2014",
+      "burn": "\u2014",
+      "deficit": "\u2014",
+      "motiv": "\u2014"
     },
     {
       "week": 1,
@@ -7664,9 +7677,9 @@ window.HC = {
       "bicep": "15",
       "thigh": "23",
       "steps": "21593",
-      "intake": "9558 / 5d → **avg 1912**",
-      "burn": "15690 / 5d → **avg 3138**",
-      "deficit": "6132 / 5d → **avg 1226**",
+      "intake": "9558 / 5d \u2192 **avg 1912**",
+      "burn": "15690 / 5d \u2192 **avg 3138**",
+      "deficit": "6132 / 5d \u2192 **avg 1226**",
       "motiv": "8"
     },
     {
@@ -7678,9 +7691,9 @@ window.HC = {
       "bicep": "15",
       "thigh": "22",
       "steps": "16098",
-      "intake": "11533 / 7d → **avg 1648**",
-      "burn": "21213 / 7d → **avg 3030**",
-      "deficit": "9680 / 7d → **avg 1383**",
+      "intake": "11533 / 7d \u2192 **avg 1648**",
+      "burn": "21213 / 7d \u2192 **avg 3030**",
+      "deficit": "9680 / 7d \u2192 **avg 1383**",
       "motiv": "7 (2 cookies extra)"
     },
     {
@@ -7692,9 +7705,9 @@ window.HC = {
       "bicep": "14.5",
       "thigh": "23.5",
       "steps": "20007",
-      "intake": "11529 / 7d → **avg 1647**",
-      "burn": "21037 / 7d → **avg 3005**",
-      "deficit": "9508 / 7d → **avg 1358**",
+      "intake": "11529 / 7d \u2192 **avg 1647**",
+      "burn": "21037 / 7d \u2192 **avg 3005**",
+      "deficit": "9508 / 7d \u2192 **avg 1358**",
       "motiv": "8 (good overall)"
     },
     {
@@ -7706,9 +7719,9 @@ window.HC = {
       "bicep": "14.5",
       "thigh": "22",
       "steps": "17165",
-      "intake": "11996 / 7d → **avg 1714**",
-      "burn": "18405 / 7d → **avg 2629**",
-      "deficit": "6409 / 7d → **avg 916**",
+      "intake": "11996 / 7d \u2192 **avg 1714**",
+      "burn": "18405 / 7d \u2192 **avg 2629**",
+      "deficit": "6409 / 7d \u2192 **avg 916**",
       "motiv": "5 (skipped walk whole week)"
     },
     {
@@ -7720,9 +7733,9 @@ window.HC = {
       "bicep": "14.5",
       "thigh": "22.5",
       "steps": "21520",
-      "intake": "12014 / 7d → **avg 1716**",
-      "burn": "20935 / 7d → **avg 2991**",
-      "deficit": "8921 / 7d → **avg 1274**",
+      "intake": "12014 / 7d \u2192 **avg 1716**",
+      "burn": "20935 / 7d \u2192 **avg 2991**",
+      "deficit": "8921 / 7d \u2192 **avg 1274**",
       "motiv": "8 (very good, no walk miss, no cheat, good protein)"
     },
     {
@@ -7734,9 +7747,9 @@ window.HC = {
       "bicep": "14.5",
       "thigh": "22",
       "steps": "13457",
-      "intake": "10804 / 7d → **avg 1543**",
-      "burn": "19014 / 7d → **avg 2716**",
-      "deficit": "8210 / 7d → **avg 1173**",
+      "intake": "10804 / 7d \u2192 **avg 1543**",
+      "burn": "19014 / 7d \u2192 **avg 2716**",
+      "deficit": "8210 / 7d \u2192 **avg 1173**",
       "motiv": "6 (skipped walk weather; chores + grocery NEAT)"
     },
     {
@@ -7748,15 +7761,15 @@ window.HC = {
       "bicep": "14.5",
       "thigh": "22",
       "steps": "29750",
-      "intake": "10654 (−1 meal) / 7d → **avg 1522**",
-      "burn": "21507 / 7d → **avg 3072**",
-      "deficit": "10883 / 7d → **avg 1555**",
+      "intake": "10654 (\u22121 meal) / 7d \u2192 **avg 1522**",
+      "burn": "21507 / 7d \u2192 **avg 3072**",
+      "deficit": "10883 / 7d \u2192 **avg 1555**",
       "motiv": "7 (felt good overall)"
     }
   ],
-  "profileMd": "# Health Coach — Hassan Khan profile\n\nSee also: Cursor skill `.cursor/skills/food-log/SKILL.md` for meal photo → estimate → shortcuts:// log.  \n**Public dashboard:** https://hk9900.github.io/cursor/ (source `docs/` — keep in sync; see `.cursor/rules/health-coach-site.mdc`).\n\n## Identity & body\n- Male, born Aug 1991 (~35) · Lisbon\n- Height **180.3 cm** (5′11″)\n- **Current (22 Nov 2026 / W7):** **108.7 kg** · waist **45″** · chest 46.5″ · bicep R 14.5″ · thigh R 22″ · WHtR ≈ **0.63**\n- Fitbit start **120 kg** (23 Sep) · W0 **115.9** (27 Sep) · W1 **113.5 / 48″** · W2 **112.9 / 46.5″** · W3 **111.5 / 45.5″** · W4 **111.2 / 45″** · W5 **109.9 / 45″** · W6 **109.5 / 45″**\n- Past low ~88–92 kg after crash cut; regained ~1 year\n- Phased targets: **105–108 → hold 92–95 → later 70–80** aspirational · **entering first band edge**\n\n## Activity & lifestyle\n- Fitbit Air (+ **monthly Google Takeout slim**) · Apple Health Food Log Shortcut\n- Takeout ingest: `health-coach/takeout.md` + `scripts/ingest_takeout_slim.py` · last ingest **16 Nov 2026** · Fitbit series through **13 Nov 2026** (`meta.fitbitThrough`)\n- Apple Health export: `health-coach/apple-export.md` + `scripts/ingest_apple_export.py` · last ingest **16 Nov 2026** · dietary through **16 Nov 2026** (`meta.appleThrough`) · avg intake ~**1,771** · avg protein ~**127 g** (Shortcuts Food Log)\n- Sleep aim 6–8 h · lower back history · acidity (chai OK)\n- Smokes · family heart-attack history · Coke Zero · fruit for sweet tooth\n- Walks are the main NEAT lever (don’t eat Fitbit burn back) · W4 skipped · W5 restored · W6 weather skip · **W7 strong walks** (TILSD ~4.25k/day)\n- Takeout week avgs (Lisbon, max-per-minute burn): **W5** burn ~**3,109** · steps ~**7,200** · **W6** (through 13 Nov) burn ~**2,707** · steps ~**3,200** — W7 Notes burn avg ~**3,072**\n\n## Labs (Unilabs 28 Apr 2026)\n- Total 219 · LDL 149 · HDL 30 · TG 198 · Glucose 94\n\n## Energy (locked cut)\n- **Priority stack (locked 8 Nov):** **1) calorie deficit** → **2) optimal protein** → **3) fats & carbs under check**\n  - Never blow the deficit to “fix” macros. Prefer fruit / lean volume over more pizza-mayo when kcal is tight.\n  - After kcal is safe, push protein toward **150–170 g** (whey / Light Café / chicken / GY) before adding starch or fat.\n  - Fat **45–65 g** · carbs **120–190 g** are guardrails, not the main scoreboard.\n- Food band **1,550–1,800 kcal/day** (prefer ~**1,650** like W2–W3 Notes avg)\n- Protein **150–170 g** · Fat **45–65 g** · Carbs **120–190 g**\n- BMR Mifflin ~**2,045** at 108.7 kg · Fitbit TDEE trend ~**2,600–3,100** (walks swing it)\n- Notes weekly intake: W1 ~1,912 (5d) · W2 **1,648** · W3 **1,647** · W4 **1,714** · W5 **1,716** · W6 **1,543** · W7 **~1,522** (−1 meal)\n\n## Accuracy calibration (locked 1 Nov 2026)\n- **Accuracy > feel-good** on Food Logs — see `health-coach/calibration.md`\n- Fitbit Air burn: trust **direction**; absolute likely **~10–15% high** on walk weeks · never eat burn back\n- Food logs / Notes intake: trend good; absolute likely **~10–15% low** when oil/starch estimated\n- Notes deficit ≈ **1.4×** over W1→W4; **W5 ≈ 0.89×**; **W6 ≈ 2.7×**; **W7 ≈ 1.76×** — forecast fat with deficit × **~0.65–0.75** on multi-week windows\n- On every Sunday weekly paste: reconcile predicted vs actual kg and **nudge** logging defaults in `calibration.md`\n- Active nudge now: sabzi/gosht **spray** · unweighed roti **~120 kcal** · mayo/fusion/pasta/burger sauce **mid–high** · unweighed salan/gravy **mid–high** (tightened 22 Nov)\n\n## Diet defaults (locked Oct 2026)\n- ~90% Pakistani household food · Ashirwad chakki atta · Qilla white rice\n- **One starch per meal:** ≤**2 roti** **or** ≤**200 g** cooked rice — not both\n- **Daal / lobia** = good staples (keep)\n- **Tostas** rare OK · **Haleem** 1–2×/month\n- Oil (current cut, **locked 2 Nov**): household cook = **1 spray** by default (in use ~3 weeks / since ~mid-Oct)  \n  Pot oil **1–1.5 tbsp** only if he says pot/tarka/baghaar/oily. Older **2 dish spoons ≈ 5–7 tbsp** — never unless he reverts.\n- Pot often feeds him + wife + toddler; leftovers common\n- Chai 1×/day — **keep** sugar or Canderel as logged; milk = meio-gordo 1.6%\n- Creep order now: **kcal / portions** > oil > chai sugar · protein protected second\n- **Bread (locked 5 Nov):** **Continente Shape / shelf Shape = haram** — do not buy. Default sliced bread = **Bimbo Proteína** (~81 kcal / 7 P / slice). Prefer house roti when possible.\n- **GY mix (locked 20 Nov):** Mythos **150 g** + Philly cottage **50 g** + whey **1 scoop** + Origens granola **20 g** + Cacau Magro **5 g** + sucralose **5 g** + choco ball cereal **10 g** + blueberries **20 g**. Base ~**400 / 43 / 33 / 9**.\n\n## Shelf & recipes\n- Labels: `health-coach/labels.md`\n- Recipes: `health-coach/recipes.md`\n- **Shelf rule (locked 5 Nov):** do **not** add new products to `labels.md` / site shelf until Hassan says **shelf / lock / save this label**. Chat recommendations OK without shelving.\n- Meal mirror: `health-coach/food-log.md`\n- Weekly tape: `health-coach/weekly-metrics.md`\n- Calibration: `health-coach/calibration.md`\n\n## Food Log (locked)\nFormat:\n```\nFood Log | {dish name} | {kcal} | {protein} | {carbs} | {fat}\n{low}–{high}% sure\n```\nThen tappable `shortcuts://run-shortcut?name=Food%20Log&input=text&text=...`  \nSMS backup: +351926194305  \nLearned: Paltay salan = besan (chickpea flour) · chicken skinless by default\n",
+  "profileMd": "# Health Coach \u2014 Hassan Khan profile\n\nSee also: Cursor skill `.cursor/skills/food-log/SKILL.md` for meal photo \u2192 estimate \u2192 shortcuts:// log.  \n**Public dashboard:** https://hk9900.github.io/cursor/ (source `docs/` \u2014 keep in sync; see `.cursor/rules/health-coach-site.mdc`).\n\n## Identity & body\n- Male, born Aug 1991 (~35) \u00b7 Lisbon\n- Height **180.3 cm** (5\u203211\u2033)\n- **Current (22 Nov 2026 / W7):** **108.7 kg** \u00b7 waist **45\u2033** \u00b7 chest 46.5\u2033 \u00b7 bicep R 14.5\u2033 \u00b7 thigh R 22\u2033 \u00b7 WHtR \u2248 **0.63**\n- Fitbit start **120 kg** (23 Sep) \u00b7 W0 **115.9** (27 Sep) \u00b7 W1 **113.5 / 48\u2033** \u00b7 W2 **112.9 / 46.5\u2033** \u00b7 W3 **111.5 / 45.5\u2033** \u00b7 W4 **111.2 / 45\u2033** \u00b7 W5 **109.9 / 45\u2033** \u00b7 W6 **109.5 / 45\u2033**\n- Past low ~88\u201392 kg after crash cut; regained ~1 year\n- Phased targets: **105\u2013108 \u2192 hold 92\u201395 \u2192 later 70\u201380** aspirational \u00b7 **entering first band edge**\n\n## Activity & lifestyle\n- Fitbit Air (+ **monthly Google Takeout slim**) \u00b7 Apple Health Food Log Shortcut\n- Takeout ingest: `health-coach/takeout.md` + `scripts/ingest_takeout_slim.py` \u00b7 last ingest **16 Nov 2026** \u00b7 Fitbit series through **13 Nov 2026** (`meta.fitbitThrough`)\n- Apple Health export: `health-coach/apple-export.md` + `scripts/ingest_apple_export.py` \u00b7 last ingest **16 Nov 2026** \u00b7 dietary through **16 Nov 2026** (`meta.appleThrough`) \u00b7 avg intake ~**1,771** \u00b7 avg protein ~**127 g** (Shortcuts Food Log)\n- Sleep aim 6\u20138 h \u00b7 lower back history \u00b7 acidity (chai OK)\n- Smokes \u00b7 family heart-attack history \u00b7 Coke Zero \u00b7 fruit for sweet tooth\n- Walks are the main NEAT lever (don\u2019t eat Fitbit burn back) \u00b7 W4 skipped \u00b7 W5 restored \u00b7 W6 weather skip \u00b7 **W7 strong walks** (TILSD ~4.25k/day)\n- Takeout week avgs (Lisbon, max-per-minute burn): **W5** burn ~**3,109** \u00b7 steps ~**7,200** \u00b7 **W6** (through 13 Nov) burn ~**2,707** \u00b7 steps ~**3,200** \u2014 W7 Notes burn avg ~**3,072**\n\n## Labs (Unilabs 28 Apr 2026)\n- Total 219 \u00b7 LDL 149 \u00b7 HDL 30 \u00b7 TG 198 \u00b7 Glucose 94\n\n## Energy (locked cut)\n- **Priority stack (locked 8 Nov):** **1) calorie deficit** \u2192 **2) optimal protein** \u2192 **3) fats & carbs under check**\n  - Never blow the deficit to \u201cfix\u201d macros. Prefer fruit / lean volume over more pizza-mayo when kcal is tight.\n  - After kcal is safe, push protein toward **150\u2013170 g** (whey / Light Caf\u00e9 / chicken / GY) before adding starch or fat.\n  - Fat **45\u201365 g** \u00b7 carbs **120\u2013190 g** are guardrails, not the main scoreboard.\n- Food band **1,550\u20131,800 kcal/day** (prefer ~**1,650** like W2\u2013W3 Notes avg)\n- Protein **150\u2013170 g** \u00b7 Fat **45\u201365 g** \u00b7 Carbs **120\u2013190 g**\n- BMR Mifflin ~**2,045** at 108.7 kg \u00b7 Fitbit TDEE trend ~**2,600\u20133,100** (walks swing it)\n- Notes weekly intake: W1 ~1,912 (5d) \u00b7 W2 **1,648** \u00b7 W3 **1,647** \u00b7 W4 **1,714** \u00b7 W5 **1,716** \u00b7 W6 **1,543** \u00b7 W7 **~1,522** (\u22121 meal)\n\n## Accuracy calibration (locked 1 Nov 2026)\n- **Accuracy > feel-good** on Food Logs \u2014 see `health-coach/calibration.md`\n- Fitbit Air burn: trust **direction**; absolute likely **~10\u201315% high** on walk weeks \u00b7 never eat burn back\n- Food logs / Notes intake: trend good; absolute likely **~10\u201315% low** when oil/starch estimated\n- Notes deficit \u2248 **1.4\u00d7** over W1\u2192W4; **W5 \u2248 0.89\u00d7**; **W6 \u2248 2.7\u00d7**; **W7 \u2248 1.76\u00d7** \u2014 forecast fat with deficit \u00d7 **~0.65\u20130.75** on multi-week windows\n- On every Sunday weekly paste: reconcile predicted vs actual kg and **nudge** logging defaults in `calibration.md`\n- Active nudge now: sabzi/gosht **spray** \u00b7 unweighed roti **~120 kcal** \u00b7 mayo/fusion/pasta/burger sauce **mid\u2013high** \u00b7 unweighed salan/gravy **mid\u2013high** (tightened 22 Nov)\n\n## Diet defaults (locked Oct 2026)\n- ~90% Pakistani household food \u00b7 Ashirwad chakki atta \u00b7 Qilla white rice\n- **One starch per meal:** \u2264**2 roti** **or** \u2264**200 g** cooked rice \u2014 not both\n- **Daal / lobia** = good staples (keep)\n- **Tostas** rare OK \u00b7 **Haleem** 1\u20132\u00d7/month\n- Oil (current cut, **locked 2 Nov**): household cook = **1 spray** by default (in use ~3 weeks / since ~mid-Oct)  \n  Pot oil **1\u20131.5 tbsp** only if he says pot/tarka/baghaar/oily. Older **2 dish spoons \u2248 5\u20137 tbsp** \u2014 never unless he reverts.\n- Pot often feeds him + wife + toddler; leftovers common\n- Chai 1\u00d7/day \u2014 **keep** sugar or Canderel as logged; milk = meio-gordo 1.6%\n- Creep order now: **kcal / portions** > oil > chai sugar \u00b7 protein protected second\n- **Bread (locked 5 Nov):** **Continente Shape / shelf Shape = haram** \u2014 do not buy. Default sliced bread = **Bimbo Prote\u00edna** (~81 kcal / 7 P / slice). Prefer house roti when possible.\n- **GY mix (locked 20 Nov):** Mythos **150 g** + Philly cottage **50 g** + whey **1 scoop** + Origens granola **20 g** + Cacau Magro **5 g** + sucralose **5 g** + choco ball cereal **10 g** + blueberries **20 g**. Base ~**400 / 43 / 33 / 9**.\n\n## Shelf & recipes\n- Labels: `health-coach/labels.md`\n- Recipes: `health-coach/recipes.md`\n- **Shelf rule (locked 5 Nov):** do **not** add new products to `labels.md` / site shelf until Hassan says **shelf / lock / save this label**. Chat recommendations OK without shelving.\n- Meal mirror: `health-coach/food-log.md`\n- Weekly tape: `health-coach/weekly-metrics.md`\n- Calibration: `health-coach/calibration.md`\n\n## Food Log (locked)\nFormat:\n```\nFood Log | {dish name} | {kcal} | {protein} | {carbs} | {fat}\n{low}\u2013{high}% sure\n```\nThen tappable `shortcuts://run-shortcut?name=Food%20Log&input=text&text=...`  \nSMS backup: +351926194305  \nLearned: Paltay salan = besan (chickpea flour) \u00b7 chicken skinless by default\n",
   "totals": {
-    "meals": 239,
+    "meals": 240,
     "days": 49,
     "kcal": 85646,
     "protein": 6033,
@@ -7988,7 +8001,7 @@ window.HC = {
     8
   ],
   "apple": {
-    "source": "Apple Health export 2 (export.xml) · Dietary* from Shortcuts Food Log",
+    "source": "Apple Health export 2 (export.xml) \u00b7 Dietary* from Shortcuts Food Log",
     "through": "2026-11-16",
     "ingested": "2026-11-16",
     "days": [
