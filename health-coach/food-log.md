@@ -3456,3 +3456,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Leite Cacau in photo logged as full 250 ml carton.
 
 ---
+
+
+## 2026-11-29 — Lunch
+
+**Dish:** Custom GY bowl + egg sandwich (no cheese).
+
+**Portions:** Mythos GY **131 g** · cottage **32 g** · chocolate whey **1 scoop** · sucralose **5 g** · cocoa powder **5 g** · granola **24 g** · Nesquik choco balls **7 g** · whole egg **1** · egg whites **50 g** · Bimbo protein bread **2**.
+
+**Macros:** **626 kcal · P 68 · C 45 · F 18**  
+(GY **72/7/5/3** · cottage **26/4/1/1** · whey **130/24/4/2** · cocoa **17/1/1/1** · granola **97/5/12/2** · choco balls **26/1/5/0** · egg **72/6/1/5** · whites **24/6/1/0** · 2 Bimbo **162/14/17/4**.)
+
+**Shortcut line:** `Food Log | GY bowl egg sandwich no cheese | 626 | 68 | 45 | 18`  
+**Confidence:** 90–94% sure · weighed/label math.
+
+**Notes:** No cheese included.
+
+---
