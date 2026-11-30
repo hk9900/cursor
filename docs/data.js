@@ -6506,15 +6506,15 @@ window.HC = {
     {
       "date": "2026-11-30",
       "slot": "Late snack",
-      "dish": "Weeel medium frozen yogurt + chocolate + fruit sauce + crunch",
-      "kcal": 360,
-      "p": 10,
-      "c": 60,
+      "dish": "Weeel medium frozen yogurt + dark chocolate + fruit of the jungle + granola",
+      "kcal": 375,
+      "p": 12,
+      "c": 61,
       "f": 10,
-      "notes": "Base ~200 g @ 94 kcal/100 g; toppings estimated from photo.",
-      "portions": "medium cup \u00b7 choc sauce \u00b7 fruit sauce \u00b7 crunch.",
+      "notes": "Toppings corrected: dark chocolate, fruit of the jungle, granola.",
+      "portions": "medium cup \u00b7 dark chocolate \u00b7 fruit of the jungle \u00b7 granola.",
       "confidence": "62\u201372% sure",
-      "line": "Food Log | Weeel medium froyo choc fruit crunch | 360 | 10 | 60 | 10"
+      "line": "Food Log | Weeel medium froyo dark choc fruit jungle granola | 375 | 12 | 61 | 10"
     }
   ],
   "daily": [
@@ -7024,9 +7024,9 @@ window.HC = {
     },
     {
       "date": "2026-11-30",
-      "kcal": 1145,
-      "p": 80,
-      "c": 130,
+      "kcal": 1160,
+      "p": 82,
+      "c": 131,
       "f": 33,
       "n": 3
     }

@@ -3562,16 +3562,16 @@ With sandwich → **~895 / 53 / 87 / 38**.
 
 ## 2026-11-30 — Late snack
 
-**Dish:** Weeel Frozen Yogurt **medium** cup + chocolate sauce + red fruit sauce + crunch toppings (photo).
+**Dish:** Weeel Frozen Yogurt **medium** cup + **dark chocolate** + **fruit of the jungle** + **granola** (photo; toppings named by Hassan).
 
-**Portions:** yogurt base est. **~200 g** @ **94 kcal/100 g** poster · toppings unweighed (choc + fruit + crunch).
+**Portions:** yogurt base est. **~200 g** @ **94 kcal/100 g** poster · toppings unweighed.
 
-**Macros:** **360 kcal · P 10 · C 60 · F 10**  
-(Base ~**188/8/36/2** · chocolate sauce ~**90/1/12/5** · crunch ~**55/1/6/3** · fruit sauce ~**25/0/6/0**.)
+**Macros:** **375 kcal · P 12 · C 61 · F 10**  
+(Base ~**188/8/36/2** · dark chocolate ~**100/1/12/6** · fruit of the jungle ~**25/0/6/0** · granola ~**62/3/7/2**.)
 
-**Shortcut line:** `Food Log | Weeel medium froyo choc fruit crunch | 360 | 10 | 60 | 10`  
-**Confidence:** 62–72% sure · medium cup unweighed; toppings from photo mid–high — weigh next time if possible.
+**Shortcut line:** `Food Log | Weeel medium froyo dark choc fruit jungle granola | 375 | 12 | 61 | 10`  
+**Confidence:** 62–72% sure · medium cup unweighed; toppings named but not weighed — mid–high.
 
-**Notes:** Poster macros are plain yogurt only; toppings drive most of the fat/sugar.
+**Notes:** Corrected topping IDs (dark chocolate / fruit of the jungle / granola).
 
 ---
