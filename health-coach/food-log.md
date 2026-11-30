@@ -3558,3 +3558,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Rice under 200 g starch cap.
 
 ---
+
+
+## 2026-11-30 — Late snack
+
+**Dish:** Weeel Frozen Yogurt **medium** cup + chocolate sauce + red fruit sauce + crunch toppings (photo).
+
+**Portions:** yogurt base est. **~200 g** @ **94 kcal/100 g** poster · toppings unweighed (choc + fruit + crunch).
+
+**Macros:** **360 kcal · P 10 · C 60 · F 10**  
+(Base ~**188/8/36/2** · chocolate sauce ~**90/1/12/5** · crunch ~**55/1/6/3** · fruit sauce ~**25/0/6/0**.)
+
+**Shortcut line:** `Food Log | Weeel medium froyo choc fruit crunch | 360 | 10 | 60 | 10`  
+**Confidence:** 62–72% sure · medium cup unweighed; toppings from photo mid–high — weigh next time if possible.
+
+**Notes:** Poster macros are plain yogurt only; toppings drive most of the fat/sugar.
+
+---
