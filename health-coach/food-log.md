@@ -3524,3 +3524,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Sweet close.
 
 ---
+
+
+## 2026-11-30 — Breakfast
+
+**Dish:** Locked GY mix **without** blueberries and Nesquik choco balls — Mythos **150 g** + cottage **50 g** + whey Chocolate **1 scoop** + granola **20 g** + cocoa **5 g** + sucralose **5 g**.
+
+**Portions:** locked 20 Nov base minus berries **20 g** and choco balls **10 g**.
+
+**Macros:** **351 kcal · P 42 · C 23 · F 9**  
+(Locked **400/43/33/9** − berries ~**11/0/3/0** − choco balls ~**38/1/7/0**.)
+
+**Shortcut line:** `Food Log | GY mix no berries no choco balls | 351 | 42 | 23 | 9`  
+**Confidence:** 90–94% sure · locked recipe minus weighed label extras.
+
+**Notes:** Same base bowl, no fruit/cereal toppers.
+
+---
