@@ -3541,3 +3541,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Same base bowl, no fruit/cereal toppers.
 
 ---
+
+
+## 2026-11-30 — Lunch
+
+**Dish:** Beef biryani **260 g** total (includes beef boti **100 g** · rice/spice **160 g**). Spray-era assumed.
+
+**Portions:** total plate **260 g** · beef boti **100 g** · biryani rice **160 g**.
+
+**Macros:** **434 kcal · P 28 · C 47 · F 14**  
+(Rice **217/5/44/2** · beef boti **217/23/3/12** from spray biryani density.)
+
+**Shortcut line:** `Food Log | Beef biryani 260g with 100g boti | 434 | 28 | 47 | 14`  
+**Confidence:** 80–86% sure · weighed; spray assumed (say if pot oil); boti separated from total.
+
+**Notes:** Rice under 200 g starch cap.
+
+---
