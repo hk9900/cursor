@@ -3575,3 +3575,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Corrected topping IDs (dark chocolate / fruit of the jungle / granola).
 
 ---
+
+
+## 2026-12-01 — Breakfast
+
+**Dish:** GY mix like 30 Nov (no berries / no choco balls) + **2** whole eggs half-fried (**2 sprays**) + **2** Bimbo protein bread.
+
+**Portions:** Mythos **150 g** · cottage **50 g** · whey **1 scoop** · granola **20 g** · cocoa **5 g** · sucralose **5 g** · eggs **2** · spray **2** · Bimbo **2**.
+
+**Macros:** **669 kcal · P 69 · C 41 · F 25**  
+(GY **351/42/23/9** · eggs **144/13/1/10** · 2 spray **12/0/0/2** · 2 Bimbo **162/14/17/4**.)
+
+**Shortcut line:** `Food Log | GY mix no berries eggs 2 Bimbo | 669 | 69 | 41 | 25`  
+**Confidence:** 90–94% sure · locked GY variant + weighed-style egg/bread defaults.
+
+**Notes:** Same GY as yesterday minus fruit/cereal toppers.
+
+---
