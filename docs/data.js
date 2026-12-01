@@ -6532,15 +6532,15 @@ window.HC = {
     {
       "date": "2026-12-01",
       "slot": "Dinner",
-      "dish": "Beef biryani 250 g (80% rice) + chicken botiyan 100 g",
-      "kcal": 555,
-      "p": 50,
-      "c": 58,
-      "f": 14,
-      "notes": "Rice 200 g + beef 50 g from 80% split; chicken AF breast-lean assumed; spray assumed.",
-      "portions": "biryani **250 g** \u00b7 chicken **100 g**.",
+      "dish": "Beef biryani 250 g (70% rice) + chicken botiyan 100 g + dark chocolate 25 g",
+      "kcal": 713,
+      "p": 57,
+      "c": 60,
+      "f": 26,
+      "notes": "Corrected to 70% rice; chocolate 25 g added; spray/AF assumed.",
+      "portions": "biryani **250 g** \u00b7 chicken **100 g** \u00b7 choc **25 g**.",
       "confidence": "80\u201386% sure",
-      "line": "Food Log | Beef biryani 250g 80pct rice AF chicken 100g | 555 | 50 | 58 | 14"
+      "line": "Food Log | Beef biryani 250g 70pct rice chicken 100g choc 25g | 713 | 57 | 60 | 26"
     }
   ],
   "daily": [
@@ -7058,10 +7058,10 @@ window.HC = {
     },
     {
       "date": "2026-12-01",
-      "kcal": 1224,
-      "p": 119,
-      "c": 99,
-      "f": 39,
+      "kcal": 1382,
+      "p": 126,
+      "c": 101,
+      "f": 51,
       "n": 2
     }
   ],

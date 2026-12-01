@@ -3596,16 +3596,16 @@ With sandwich → **~895 / 53 / 87 / 38**.
 
 ## 2026-12-01 — Dinner
 
-**Dish:** Beef biryani **250 g** (**80%** rice → rice **200 g** · beef boti **50 g**) + chicken botiyan **100 g** (AF / breast-lean assumed). Spray-era assumed.
+**Dish:** Beef biryani **250 g** (**70%** rice → rice **175 g** · beef boti **75 g**) + chicken botiyan **100 g** + dark chocolate **25 g**. Spray-era assumed.
 
-**Portions:** biryani total **250 g** · rice **200 g** · beef **50 g** · chicken **100 g**.
+**Portions:** biryani total **250 g** · rice **175 g** · beef **75 g** · chicken **100 g** · chocolate **25 g**.
 
-**Macros:** **555 kcal · P 50 · C 58 · F 14**  
-(Rice **271/7/55/3** · beef **109/12/2/6** · chicken **175/31/1/5**.)
+**Macros:** **713 kcal · P 57 · C 60 · F 26**  
+(Rice **237/6/48/2** · beef **163/17/2/9** · chicken **175/31/1/5** · choc **138/3/9/10**.)
 
-**Shortcut line:** `Food Log | Beef biryani 250g 80pct rice AF chicken 100g | 555 | 50 | 58 | 14`  
-**Confidence:** 80–86% sure · weighed; 80% rice split used; spray assumed — say if pot oil or chicken not AF.
+**Shortcut line:** `Food Log | Beef biryani 250g 70pct rice chicken 100g choc 25g | 713 | 57 | 60 | 26`  
+**Confidence:** 80–86% sure · weighed; 70% rice split (corrected from 80%); spray assumed; chicken AF/breast-lean assumed.
 
-**Notes:** Rice at starch cap.
+**Notes:** Corrected rice share to **70%** + chocolate added.
 
 ---
