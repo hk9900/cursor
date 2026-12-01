@@ -3609,3 +3609,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Corrected rice share to **70%** + chocolate added.
 
 ---
+
+
+## 2026-12-01 — Late snack
+
+**Dish:** Homemade microwave dessert — Mythos GY **100 g** + sucralose **15 g** + cocoa **15 g** + dark chocolate **15 g** (microwaved **1 min**).
+
+**Portions:** GY **100 g** · sucralose **15 g** · Cacau Magro **15 g** · dark chocolate **15 g**.
+
+**Macros:** **188 kcal · P 11 · C 11 · F 10**  
+(GY **55/5/4/2** · sucralose **0** · cocoa **50/4/2/2** · chocolate **83/2/5/6**.)
+
+**Shortcut line:** `Food Log | GY cocoa chocolate microwave dessert | 188 | 11 | 11 | 10`  
+**Confidence:** 90–94% sure · all weighed; labels for GY/cocoa/choc; microwave doesn’t add kcal.
+
+**Notes:** Dense cocoa + chocolate mug dessert.
+
+---
