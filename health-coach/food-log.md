@@ -3592,3 +3592,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Same GY as yesterday minus fruit/cereal toppers.
 
 ---
+
+
+## 2026-12-01 — Dinner
+
+**Dish:** Beef biryani **250 g** (**80%** rice → rice **200 g** · beef boti **50 g**) + chicken botiyan **100 g** (AF / breast-lean assumed). Spray-era assumed.
+
+**Portions:** biryani total **250 g** · rice **200 g** · beef **50 g** · chicken **100 g**.
+
+**Macros:** **555 kcal · P 50 · C 58 · F 14**  
+(Rice **271/7/55/3** · beef **109/12/2/6** · chicken **175/31/1/5**.)
+
+**Shortcut line:** `Food Log | Beef biryani 250g 80pct rice AF chicken 100g | 555 | 50 | 58 | 14`  
+**Confidence:** 80–86% sure · weighed; 80% rice split used; spray assumed — say if pot oil or chicken not AF.
+
+**Notes:** Rice at starch cap.
+
+---
