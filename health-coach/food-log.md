@@ -3660,3 +3660,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Not shelved — photo used for this log only.
 
 ---
+
+
+## 2026-12-02 — Dinner
+
+**Dish:** White rice **100 g** + aloo baigan **150 g** + beef seekh kebab **150 g** (**spray** throughout).
+
+**Portions:** rice **100 g** · aloo baigan **150 g** · seekh **150 g** · cook fat **spray** (stated).
+
+**Macros:** **625 kcal · P 40 · C 58 · F 24**  
+(Rice **130/3/28/0** · aloo baigan spray ~**165/4/25/5** · seekh **330/33/5/19** @ ~220/100 g AF density.)
+
+**Shortcut line:** `Food Log | Rice 100g aloo baigan 150g seekh 150g spray | 625 | 40 | 58 | 24`  
+**Confidence:** 75–82% sure · all weighed; seekh from prior AF density; aloo baigan potato share estimated — say if very aloo-heavy.
+
+**Notes:** Solid protein dinner; rice under cap.
+
+---
