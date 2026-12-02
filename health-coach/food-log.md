@@ -3643,3 +3643,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Light starch; protein-heavy plate.
 
 ---
+
+
+## 2026-12-02 — Afternoon snack
+
+**Dish:** Continente **Creme Stracciatella** **160 g** (label photo).
+
+**Portions:** bottle **1 × 160 g**.
+
+**Macros:** **107 kcal · P 4 · C 17 · F 2**  
+(Label **107 kcal · F 1.6 · sugars 16.9** · protein **~3.9** from side panel → **107/4/17/2**.)
+
+**Shortcut line:** `Food Log | Continente Creme Stracciatella 160g | 107 | 4 | 17 | 2`  
+**Confidence:** 90–94% sure · carton label photo.
+
+**Notes:** Not shelved — photo used for this log only.
+
+---
