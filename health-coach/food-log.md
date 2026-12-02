@@ -3626,3 +3626,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Dense cocoa + chocolate mug dessert.
 
 ---
+
+
+## 2026-12-02 — Lunch
+
+**Dish:** Biryani rice **100 g** + beef botiyan **150 g** (spray-era assumed · same beef biryani batch).
+
+**Portions:** rice **100 g** · botiyan **150 g**.
+
+**Macros:** **461 kcal · P 38 · C 32 · F 19**  
+(Rice **135/3/27/1** · beef boti **326/35/5/18**.)
+
+**Shortcut line:** `Food Log | Biryani rice 100g beef botiyan 150g | 461 | 38 | 32 | 19`  
+**Confidence:** 78–85% sure · weighed; beef assumed (say if chicken AF); spray assumed.
+
+**Notes:** Light starch; protein-heavy plate.
+
+---
