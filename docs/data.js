@@ -6558,15 +6558,15 @@ window.HC = {
     {
       "date": "2026-12-02",
       "slot": "Lunch",
-      "dish": "Biryani rice 100 g + beef botiyan 150 g",
-      "kcal": 461,
-      "p": 38,
-      "c": 32,
-      "f": 19,
-      "notes": "Beef boti assumed from biryani batch; spray assumed.",
-      "portions": "rice **100 g** \u00b7 botiyan **150 g**.",
-      "confidence": "78\u201385% sure",
-      "line": "Food Log | Biryani rice 100g beef botiyan 150g | 461 | 38 | 32 | 19"
+      "dish": "Biryani rice 100 g + chicken botiyan 150 g",
+      "kcal": 398,
+      "p": 50,
+      "c": 29,
+      "f": 9,
+      "notes": "Corrected to chicken botiyan (not beef); AF breast-lean density.",
+      "portions": "rice **100 g** \u00b7 chicken botiyan **150 g**.",
+      "confidence": "82\u201388% sure",
+      "line": "Food Log | Biryani rice 100g chicken botiyan 150g | 398 | 50 | 29 | 9"
     },
     {
       "date": "2026-12-02",
@@ -7105,10 +7105,10 @@ window.HC = {
     },
     {
       "date": "2026-12-02",
-      "kcal": 568,
-      "p": 42,
-      "c": 49,
-      "f": 21,
+      "kcal": 505,
+      "p": 54,
+      "c": 46,
+      "f": 11,
       "n": 2
     }
   ],

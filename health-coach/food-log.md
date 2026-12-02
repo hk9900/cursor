@@ -3630,17 +3630,17 @@ With sandwich → **~895 / 53 / 87 / 38**.
 
 ## 2026-12-02 — Lunch
 
-**Dish:** Biryani rice **100 g** + beef botiyan **150 g** (spray-era assumed · same beef biryani batch).
+**Dish:** Biryani rice **100 g** + chicken botiyan **150 g** (AF / breast-lean · spray-era assumed).
 
-**Portions:** rice **100 g** · botiyan **150 g**.
+**Portions:** rice **100 g** · chicken botiyan **150 g**.
 
-**Macros:** **461 kcal · P 38 · C 32 · F 19**  
-(Rice **135/3/27/1** · beef boti **326/35/5/18**.)
+**Macros:** **398 kcal · P 50 · C 29 · F 9**  
+(Rice **135/3/27/1** · chicken **263/47/2/8** @ ~175/31/1/5 per 100 g.)
 
-**Shortcut line:** `Food Log | Biryani rice 100g beef botiyan 150g | 461 | 38 | 32 | 19`  
-**Confidence:** 78–85% sure · weighed; beef assumed (say if chicken AF); spray assumed.
+**Shortcut line:** `Food Log | Biryani rice 100g chicken botiyan 150g | 398 | 50 | 29 | 9`  
+**Confidence:** 82–88% sure · weighed; corrected to **chicken** (not beef); spray assumed.
 
-**Notes:** Light starch; protein-heavy plate.
+**Notes:** Corrected meat type.
 
 ---
 
