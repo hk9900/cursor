@@ -3677,3 +3677,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Solid protein dinner; rice under cap.
 
 ---
+
+
+## 2026-12-03 — Breakfast
+
+**Dish:** Mythos GY **120 g** + Origens granola **20 g** + chocolate whey **1 scoop** + cocoa **5 g** + sucralose **5 g**.
+
+**Portions:** GY **120 g** · granola **20 g** · whey **1 scoop** · cocoa **5 g** · sucralose **5 g**.
+
+**Macros:** **294 kcal · P 36 · C 19 · F 7**  
+(GY **66/6/5/2** · granola **81/4/10/2** · whey **130/24/4/2** · cocoa **17/1/1/1** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | GY 120g granola whey cocoa | 294 | 36 | 19 | 7`  
+**Confidence:** 90–94% sure · weighed + locked labels.
+
+**Notes:** Lighter bowl — no cottage / berries / choco balls.
+
+---
