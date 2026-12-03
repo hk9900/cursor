@@ -3694,3 +3694,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Lighter bowl — no cottage / berries / choco balls.
 
 ---
+
+
+## 2026-12-03 — Lunch
+
+**Dish:** White rice **100 g** + bhujiya **150 g** + beef kabab **155 g** + **1** pastel de nata + **1** small Egyptian sweet. Spray assumed on rice/bhujiya/kabab.
+
+**Portions:** rice **100 g** · bhujiya **150 g** · kabab **155 g** · pastel de nata **1** · Egyptian sweet **1** small.
+
+**Macros:** **1016 kcal · P 47 · C 100 · F 45**  
+(Rice **130/3/28/0** · bhujiya spray ~**165/4/25/5** · kabab **341/34/5/20** @ seekh ~220/100 g · nata ~**240/4/26/13** · Egypt sweet mid–high ~**140/2/16/7**.)
+
+**Shortcut line:** `Food Log | Rice bhujiya kabab pastel nata Egypt sweet | 1016 | 47 | 100 | 45`  
+**Confidence:** 65–75% sure · rice/kabab weighed; bhujiya type unspecified; nata + Egyptian sweet unweighed mid–high — say veg type or sweet name if different.
+
+**Notes:** Sweets are the soft part of the estimate.
+
+---
