@@ -3711,3 +3711,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Sweets are the soft part of the estimate.
 
 ---
+
+
+## 2026-12-03 — Dinner
+
+**Dish:** Aloo qeema (**spray only**) — aloo **60 g** + qeema **120 g** + **2** roti.
+
+**Portions:** aloo **60 g** · beef qeema **120 g** · roti **2** medium · cook fat **spray** (stated).
+
+**Macros:** **528 kcal · P 30 · C 61 · F 20**  
+(Aloo **48/1/11/0** · qeema spray mid–high **240/21/4/14** · 2 roti **240/8/46/6**.)
+
+**Shortcut line:** `Food Log | Aloo qeema spray 60g aloo 120g qeema 2 roti | 528 | 30 | 61 | 20`  
+**Confidence:** 80–86% sure · weighed; spray stated; beef qeema assumed — say if chicken mince.
+
+**Notes:** Protein soft for dinner; 2 roti is the starch.
+
+---
