@@ -3728,3 +3728,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Protein soft for dinner; 2 roti is the starch.
 
 ---
+
+
+## 2026-12-04 — Lunch
+
+**Dish:** Qeema **100 g** from aloo qeema (**no aloo**) + biryani rice **100 g** (**no boti**). Spray-era leftovers assumed.
+
+**Portions:** qeema **100 g** · biryani rice **100 g**.
+
+**Macros:** **335 kcal · P 21 · C 30 · F 13**  
+(Qeema spray **200/18/3/12** · biryani rice **135/3/27/1**.)
+
+**Shortcut line:** `Food Log | Qeema 100g biryani rice 100g | 335 | 21 | 30 | 13`  
+**Confidence:** 82–88% sure · weighed; densities from recent spray batches.
+
+**Notes:** Light lunch; protein soft — add lean protein later if needed.
+
+---
