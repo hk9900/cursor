@@ -6649,15 +6649,15 @@ window.HC = {
     {
       "date": "2026-12-05",
       "slot": "Lunch",
-      "dish": "1 tortilla + 2 whole eggs + 100 g egg whites (1 spray assumed)",
-      "kcal": 355,
-      "p": 28,
-      "c": 29,
+      "dish": "1 tortilla (59 g) + 2 whole eggs + 100 g egg whites (1 spray assumed)",
+      "kcal": 383,
+      "p": 29,
+      "c": 33,
       "f": 15,
-      "notes": "Tortilla ~50 g from shelf label; spray assumed for egg cook.",
-      "portions": "tortilla **1** (~50 g) \u00b7 eggs **2** \u00b7 whites **100 g**.",
-      "confidence": "75\u201382% sure",
-      "line": "Food Log | 1 tortilla eggs whites | 355 | 28 | 29 | 15"
+      "notes": "Tortilla weighed 59 g; spray assumed for egg cook.",
+      "portions": "tortilla **59 g** \u00b7 eggs **2** \u00b7 whites **100 g**.",
+      "confidence": "88\u201392% sure",
+      "line": "Food Log | 1 tortilla eggs whites | 383 | 29 | 33 | 15"
     }
   ],
   "daily": [
@@ -7207,9 +7207,9 @@ window.HC = {
     },
     {
       "date": "2026-12-05",
-      "kcal": 355,
-      "p": 28,
-      "c": 29,
+      "kcal": 383,
+      "p": 29,
+      "c": 33,
       "f": 15,
       "n": 1
     }
@@ -7947,8 +7947,8 @@ window.HC = {
       "bullets": [
         "Saved: **2026-12-05** \u00b7 back label photo \u00b7 locked as **tortillas**",
         "Per **100 g**: **316 kcal \u00b7 P 8 \u00b7 C 53 \u00b7 F 7.4** (fiber 2.7, salt 1.1)",
-        "Quick: `50 g` \u2192 **158 / 4 / 27 / 4** \u00b7 `60 g` \u2192 **190 / 5 / 32 / 4** \u00b7 `100 g` \u2192 **316 / 8 / 53 / 7**",
-        "Weigh pieces once \u2014 counts as meal starch (don\u2019t stack rice/paratha)."
+        "Quick: `1 tortilla` / `59 g` \u2192 **186 / 5 / 31 / 4** \u00b7 `100 g` \u2192 **316 / 8 / 53 / 7**",
+        "Piece locked **~59 g** (5 Dec) \u2014 counts as meal starch."
       ],
       "macros": {
         "kcal": 316.0,

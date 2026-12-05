@@ -370,11 +370,12 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
 - Saved: **2026-12-05** · source: back nutrition photo · locked by Hassan as **tortillas** / **wheat flour tortillas**
 - Product: wheat flour tortillas · green plastic pack · brand not on this panel (say if you want brand titled from front)
 - Ingredients: **wheat** flour **58%** · water · sunflower vegetable oil · stabilisers E422/E412 · emulsifier E471 · acidity regulator E296 · preservatives E281/E202 · raising agent E500 · salt · may contain **soy** / **mustard**
-- Log unit: **weigh grams** (best) — piece weight varies; weigh once to lock per tortilla
+- Log unit: **weigh grams** (best) · household piece locked **~59 g** (5 Dec weigh)
 - Per **100 g**: **316 kcal · P 8.0 · C 53 · F 7.4** (sugars 1.5, fiber 2.7, sat 1.3, salt 1.1)
 - Quick log (scale from 100 g):
   - `40 g` → **126 / 3 / 21 / 3**
   - `50 g` → **158 / 4 / 27 / 4**
+  - `59 g` / `1 tortilla` → **186 / 5 / 31 / 4**
   - `60 g` → **190 / 5 / 32 / 4**
   - `80 g` → **253 / 6 / 42 / 6**
   - `100 g` → **316 / 8 / 53 / 7**
