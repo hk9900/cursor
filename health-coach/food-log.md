@@ -3745,3 +3745,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Light lunch; protein soft — add lean protein later if needed.
 
 ---
+
+
+## 2026-12-05 — Lunch
+
+**Dish:** **1** wheat tortilla + **2** whole eggs + **100 g** egg whites (**1 spray** cook assumed).
+
+**Portions:** tortilla **1** (est. **~50 g** — weigh next time) · eggs **2** · whites **100 g** · spray **1** assumed.
+
+**Macros:** **355 kcal · P 28 · C 29 · F 15**  
+(Tortilla ~**158/4/27/4** @ 50 g from shelf · eggs **144/13/1/10** · whites **47/11/1/0** · spray **6/0/0/1**.)
+
+**Shortcut line:** `Food Log | 1 tortilla eggs whites | 355 | 28 | 29 | 15`  
+**Confidence:** 75–82% sure · eggs/whites clear; tortilla ~50 g assumed from new label — say grams or no spray.
+
+**Notes:** First tortilla log with shelved label.
+
+---
