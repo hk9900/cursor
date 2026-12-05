@@ -8,7 +8,7 @@ window.HC = {
     "heightCm": 180.3,
     "dob": "1991-08-08",
     "city": "Lisbon",
-    "siteUpdated": "2026-12-04",
+    "siteUpdated": "2026-12-05",
     "fitbitThrough": "2026-11-13",
     "takeoutIngested": "2026-11-16",
     "appleThrough": "2026-11-16",
@@ -7920,6 +7920,21 @@ window.HC = {
         "c": 42.6,
         "f": 13.1
       }
+    },
+    {
+      "name": "Wheat flour tortillas (green pack)",
+      "bullets": [
+        "Saved: **2026-12-05** \u00b7 back label photo \u00b7 locked as **tortillas**",
+        "Per **100 g**: **316 kcal \u00b7 P 8 \u00b7 C 53 \u00b7 F 7.4** (fiber 2.7, salt 1.1)",
+        "Quick: `50 g` \u2192 **158 / 4 / 27 / 4** \u00b7 `60 g` \u2192 **190 / 5 / 32 / 4** \u00b7 `100 g` \u2192 **316 / 8 / 53 / 7**",
+        "Weigh pieces once \u2014 counts as meal starch (don\u2019t stack rice/paratha)."
+      ],
+      "macros": {
+        "kcal": 316.0,
+        "p": 8.0,
+        "c": 53.0,
+        "f": 7.4
+      }
     }
   ],
   "weeks": [
@@ -8056,7 +8071,7 @@ window.HC = {
     "days": 49,
     "kcal": 85646,
     "protein": 6033,
-    "labels": 43,
+    "labels": 44,
     "recipes": 15
   },
   "topMeals": [

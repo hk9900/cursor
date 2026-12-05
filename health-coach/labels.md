@@ -366,6 +366,20 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
 - Cook: dry non-stick pan **2–3 min**, no extra oil (label). Microwave ~1 min OK.
 - Cut note: **fat-forward** vs house roti (~120 kcal / ~3 F). **1 piece** = starch for the meal (don’t stack rice). Prefer house roti most days.
 
+## Wheat flour tortillas (green pack)
+- Saved: **2026-12-05** · source: back nutrition photo · locked by Hassan as **tortillas** / **wheat flour tortillas**
+- Product: wheat flour tortillas · green plastic pack · brand not on this panel (say if you want brand titled from front)
+- Ingredients: **wheat** flour **58%** · water · sunflower vegetable oil · stabilisers E422/E412 · emulsifier E471 · acidity regulator E296 · preservatives E281/E202 · raising agent E500 · salt · may contain **soy** / **mustard**
+- Log unit: **weigh grams** (best) — piece weight varies; weigh once to lock per tortilla
+- Per **100 g**: **316 kcal · P 8.0 · C 53 · F 7.4** (sugars 1.5, fiber 2.7, sat 1.3, salt 1.1)
+- Quick log (scale from 100 g):
+  - `40 g` → **126 / 3 / 21 / 3**
+  - `50 g` → **158 / 4 / 27 / 4**
+  - `60 g` → **190 / 5 / 32 / 4**
+  - `80 g` → **253 / 6 / 42 / 6**
+  - `100 g` → **316 / 8 / 53 / 7**
+- Cut note: denser than house roti on carbs/fat per 100 g — count as meal starch (don’t stack with rice/paratha). Prefer weigh-per-piece.
+
 ## Pending (photo the label next time)
 Add when a clear label photo arrives:
 - ~~Dark chocolate bar~~ — saved **16 Nov** (brand name optional if he photos the front)
@@ -373,6 +387,7 @@ Add when a clear label photo arrives:
 - ~~Peanut butter~~ — saved **16 Nov** (100% crunchy; brand optional)
 - ~~Nesquik / choco ball cereal~~ — saved **20 Nov**
 - ~~Crown frozen paratha~~ — saved **22 Nov**
+- ~~Wheat flour tortillas~~ — saved **5 Dec**
 - ~~FUEL brand granola~~ — default now **Origens Bio Granola Proteica Chocolate** (locked 5 Nov)
 - Other Greek yogurts (Oikos 0% / Mimosa Estilo Grego) if he switches tubs — macros differ · Mimosa Batido Natural already saved (weaker than Mythos)
 - Buondi (or café sachet) + sugar separate
