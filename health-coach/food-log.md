@@ -3762,3 +3762,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Piece weight locked at **59 g** for this pack.
 
 ---
+
+
+## 2026-12-05 — Late snack
+
+**Dish:** Chicken botiyan with bones **220 g** (bones discarded **30 g** → edible **190 g**) + matar chawal **100 g** + onion–tomato salad **30 g** + dark chocolate **50 g**.
+
+**Portions:** chicken with bones **220 g** · bones left **30 g** · edible **190 g** · matar chawal **100 g** · salad **30 g** · chocolate **50 g**.
+
+**Macros:** **777 kcal · P 69 · C 50 · F 33**  
+(Edible chicken **332/59/2/10** @ ~175/31/1/5 per 100 g · matar chawal **160/5/28/3** · salad **10/0/2/0** · choc **275/5/18/20**.)
+
+**Shortcut line:** `Food Log | Chicken 190g edible matar chawal salad choc 50g | 777 | 69 | 50 | 33`  
+**Confidence:** 82–88% sure · weighed; AF/breast-lean chicken assumed; matar chawal spray-era density.
+
+**Notes:** Heavy chocolate close. Protein strong.
+
+---
