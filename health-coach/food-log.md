@@ -3779,3 +3779,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Heavy chocolate close. Protein strong.
 
 ---
+
+
+## 2026-12-06 — Lunch
+
+**Dish:** Aloo qeema **175 g** (aloo **50 g** · qeema **125 g**, spray) + **1** whole egg spray-fried + **1** tortilla (**59 g**) + **1** Galão.
+
+**Portions:** aloo qeema **175 g** · aloo in mix **50 g** · qeema **125 g** · egg **1** · spray **1** · tortilla **59 g** · Galão **1**.
+
+**Macros:** **599 kcal · P 37 · C 49 · F 27**  
+(Aloo **40/1/9/0** · qeema **250/23/4/15** · egg **72/6/1/5** · spray **6/0/0/1** · tortilla **186/5/31/4** · Galão **45/2/4/2**.)
+
+**Shortcut line:** `Food Log | Aloo qeema egg tortilla Galao | 599 | 37 | 49 | 27`  
+**Confidence:** 85–90% sure · weighed mix split; tortilla/Galão locked; beef qeema assumed.
+
+**Notes:** Tortilla = meal starch.
+
+---
