@@ -3,20 +3,21 @@
 Locked **1 Nov 2026 (W4)** after reconciling Notes deficit vs Sunday scale.  
 Hassan asked for **accuracy, not flattering lows**. Update this file on every Sunday weekly log.
 
-## Empirical finding (W1 → W8)
+## Empirical finding (W1 → W9)
 
 | Signal | Rating | Bias |
 |--------|--------|------|
 | Fitbit Air / Google Fit **total burn** | Direction strong · absolute soft | Likely **~10–15% high** on walk weeks |
 | Food Log / Notes **intake** | Trend strong · absolute soft | Likely **~10–15% low** (oil + starch + “light” assumptions) |
-| Notes **deficit** (burn − intake) | Soft as raw fat predictor | W1→W4 ≈ **1.4×**; **W5 ≈ 0.89×**; **W6 ≈ 2.7×**; **W7 ≈ 1.76×**; **W8 ≈ 1.28×** (still over-predicts on rolling windows) |
+| Notes **deficit** (burn − intake) | Soft as raw fat predictor | W1→W4 ≈ **1.4×**; **W5 ≈ 0.89×**; **W6 ≈ 2.7×**; **W7 ≈ 1.76×**; **W8 ≈ 1.28×**; **W9 ≈ 0.95×** (rolling W8+W9 ≈ **1.08×**) |
 
 - W1→W4 scale: **−2.3 kg**. Notes deficit sum ≈ **25.6k kcal** → predicts **~3.3 kg** fat @ 7,700 kcal/kg.
 - **W5 (8 Nov):** deficit **8,921** → pred **~1.16 kg** · scale **−1.3 kg** · ratio **~0.89** → hold.
 - **W6 (15 Nov):** deficit **8,210** → pred **~1.07 kg** · scale **−0.4 kg** · ratio **~2.7** · rolling W5+W6 ≈ **1.31** → **tighten** ambiguous sauces/pasta.
 - **W7 (22 Nov):** deficit **10,883** → pred **~1.41 kg** · scale **−0.8 kg** · ratio **~1.76** · rolling W6+W7 ≈ **2.07** → **tighten** unweighed salan/gravy (Notes also −1 meal).
 - **W8 (29 Nov):** deficit **9,873** → pred **~1.28 kg** · scale **−1.0 kg** · ratio **~1.28** · rolling W7+W8 ≈ **1.50** → **tighten** one step on unweighed qorma/qeema/salan portions (hold spray).
-- W4/W6 (no walks): burn dropped — Fitbit **direction** trusted; don’t eat burn back.
+- **W9 (6 Dec):** deficit **11,681** → pred **~1.52 kg** · scale **−1.6 kg** · ratio **~0.95** · rolling W8+W9 ≈ **1.08** → **hold** (shopping NEAT kept burn high with no formal walks).
+- W4/W6 (no walks): burn dropped — Fitbit **direction** trusted; don’t eat burn back. W9 no-walk + shopping: burn stayed high — trust direction, still don’t eat burn back.
 
 **Planning rule:** treat Notes deficit × **~0.65–0.75** when forecasting fat loss (still useful on multi-week windows). Judge the cut by **scale + waist**, not deficit cosplay.
 
@@ -62,6 +63,7 @@ When Hassan pastes a weekly Notes row (date · weight · waist · tapes · steps
 | **W6 (15 Nov)** | W6 ≈ **2.7** · W5+W6 rolling ≈ **1.31** | **Tighten** ambiguous sauces | Sabzi/gosht = **spray** · roti ~120 · mayo/fusion/pasta/burger sauce **mid–high** · pot oil only if stated |
 | **W7 (22 Nov)** | W7 ≈ **1.76** · W6+W7 rolling ≈ **2.07** | **Tighten** unweighed salan | Sabzi/gosht = **spray** · roti ~120 · sauces **mid–high** · unweighed salan/gravy **mid–high** · pot oil only if stated |
 | **W8 (29 Nov)** | W8 ≈ **1.28** · W7+W8 rolling ≈ **1.50** | **Tighten** unweighed qorma/qeema/salan portions | Sabzi/gosht = **spray** · roti ~120 · sauces **mid–high** · qorma/qeema/salan portions **mid–high** · pot oil only if stated |
+| **W9 (6 Dec)** | W9 ≈ **0.95** · W8+W9 rolling ≈ **1.08** | **Hold** | Sabzi/gosht = **spray** · roti ~120 · sauces **mid–high** · qorma/qeema/salan portions **mid–high** · pot oil only if stated |
 
 ## Takeout refresh (monthly)
 

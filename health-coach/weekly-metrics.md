@@ -21,6 +21,18 @@ Height: **180.3 cm** · Week 0 weight **115.9 kg** (27 Sep 2026)
 | 6 | 15/Nov/2026 | 109.5 | 45 | 46.5 | 14.5 | 22 | 13457 | 10804 / 7d → **avg 1543** | 19014 / 7d → **avg 2716** | 8210 / 7d → **avg 1173** | 6 (skipped walk weather; chores + grocery NEAT) |
 | 7 | 22/Nov/2026 | 108.7 | 45 | 46.5 | 14.5 | 22 | 29750 | 10654 (−1 meal) / 7d → **avg 1522** | 21507 / 7d → **avg 3072** | 10883 / 7d → **avg 1555** | 7 (felt good overall) |
 | 8 | 29/Nov/2026 | 107.7 | 43.5 | 46 | 14.5 | 22 | 28342 | 11266 / 7d → **avg 1609** | 21139 / 7d → **avg 3020** | 9873 / 7d → **avg 1410** | 7 (good start overall but less motivated during the end of the week) |
+| 9 | 06/Dec/2026 | 106.1 | 43.5 | 46 | 14 | 22 | 26665 | 9569 / 7d → **avg 1367** | 21250 / 7d → **avg 3036** | 11681 / 7d → **avg 1669** | 8 (very good; no walks but 1 intense shopping day) |
+
+### Week 9 derived (6 Dec)
+- Weight vs W8: **−1.6 kg** · vs W0: **−9.8 kg** · vs start 120: **−13.9 kg**
+- Waist: **flat 43.5″** · total from W1: **48 → 43.5″ (−4.5″)**
+- Chest **flat 46″** · Bicep **14.5 → 14″** · Thigh **flat 22″**
+- WHtR: 43.5 ÷ 70.9 ≈ **0.61**
+- Intake avg **~1,367** — under prefer-~1,650 / below food band floor (1,550); don’t crash lower next week — aim back toward ~1,550–1,650 with protein protected
+- Burn avg **~3,036** · deficit avg **~1,669** — burn stayed high despite **no walks**; shopping-spree NEAT carried the week
+- Steps TILSD **26,665** → ~**3,809**/day — still strong from shopping intensity (not formal walks)
+- Calibration: Notes deficit **11,681** → pred **~1.52 kg** · scale **−1.6 kg** · ratio **~0.95** · W8+W9 rolling ≈ **1.08** → **hold** current nudges (spray + mid–high ambiguous sauces/qorma/qeema/salan)
+- Note: motiv **8** / very good · **inside phase band 105–108** at **106.1** · keep deficit priority without under-eating further; waist held after W8’s big drop
 
 ### Week 8 derived (29 Nov)
 - Weight vs W7: **−1.0 kg** · vs W0: **−8.2 kg** · vs start 120: **−12.3 kg**
