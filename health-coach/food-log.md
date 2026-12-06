@@ -3796,3 +3796,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Tortilla = meal starch.
 
 ---
+
+
+## 2026-12-06 — Dinner
+
+**Dish:** Chicken with bones **124 g** (bones left **25 g** → edible **99 g**) + matar chawal **167 g** + alu ke kebab **108 g**.
+
+**Portions:** chicken with bones **124 g** · bones **25 g** · edible **99 g** · matar chawal **167 g** · alu kebab **108 g**.
+
+**Macros:** **618 kcal · P 43 · C 72 · F 18**  
+(Edible chicken **173/31/1/5** @ ~175/31/1/5 per 100 g · matar chawal **267/8/47/5** @ ~160/5/28/3 · alu kebab spray-mid **178/4/24/8** @ ~165/4/22/7.)
+
+**Shortcut line:** `Food Log | Chicken matar chawal alu kebab | 618 | 43 | 72 | 18`  
+**Confidence:** 78–85% sure · chicken/matar weighed with locked densities; alu kebab oil share estimated (spray-mid) — say if deep/shallow fried in pot oil.
+
+**Notes:** Matar chawal = meal starch. Protein solid from chicken + kebab binder.
+
+---
