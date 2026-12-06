@@ -3813,3 +3813,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Matar chawal = meal starch. Protein solid from chicken + kebab binder.
 
 ---
+
+
+## 2026-12-06 — Late snack
+
+**Dish:** Light yogurt cup **125 g** (label **57/4.4/5.5/1.8**) + **1 tsp** Cacau Magro + **2 tsp** sucralose + **1 tbsp** Origens granola.
+
+**Portions:** yogurt **1 × 125 g** · cocoa **~5 g** · sucralose **2 tsp** (~0) · granola **~10 g**.
+
+**Macros:** **115 kcal · P 8 · C 11 · F 3**  
+(Yogurt **57/4/6/2** · cocoa **17/1/1/1** · granola **41/2/5/1** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Yogurt cocoa granola dessert | 115 | 8 | 11 | 3`  
+**Confidence:** 88–92% sure · cup label + locked cocoa/granola; tbsp granola unweighed.
+
+**Notes:** Not Mythos GY — this cup is light stirred-style (~45 kcal/100 g). Not shelved unless you say so.
+
+---
