@@ -175,9 +175,19 @@
     return m ? m[1] : String(w.intake);
   }
 
+  function throughPretty(iso) {
+    return (iso || "").replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${+d} ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m - 1]} ${y}`);
+  }
+
   function renderHero() {
     const lost = (HC.meta.startWeight - HC.meta.weight).toFixed(1);
-    const throughLabel = (HC.meta.through || "").replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${d} ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m - 1]}`);
+    const throughLabel = throughPretty(HC.meta.through);
+    const lede = document.getElementById("hero-lede");
+    if (lede) {
+      lede.textContent = throughLabel
+        ? `Full archive · every Food Log, shelf label, recipe, Fitbit day, weigh-in · Lisbon · through ${throughLabel}`
+        : "Full archive · every Food Log, shelf label, recipe, Fitbit day, weigh-in · Lisbon";
+    }
     document.getElementById("hero-stats").innerHTML = [
       stat(`${HC.meta.weight} kg`, throughLabel ? `Current (${throughLabel})` : "Current", "good"),
       stat(`−${lost} kg`, "Since Fitbit start", "good"),
@@ -193,16 +203,21 @@
     const w = latestWeek();
     const wLab = weekLabel(w);
     const intake = intakeAvg(w);
+    const intakeN = Number(intake);
+    const intakeNote = Number.isFinite(intakeN)
+      ? (intakeN < 1550 ? "under food band — nudge back toward ~1,550–1,650" : intakeN > 1800 ? "above food band" : "in band")
+      : "see Notes";
     const cutEnd = (HC.weightCut && HC.weightCut.labels && HC.weightCut.labels.length)
       ? HC.weightCut.labels[HC.weightCut.labels.length - 1]
       : (HC.meta.through || "");
+    const motiv = w && w.motiv ? String(w.motiv) : "";
     root.innerHTML = `
       <div class="stack">
         <div class="callout">
           <strong>${wLab}: ${HC.meta.weight} kg · waist ${HC.meta.waist}″</strong>
           Full archive loaded — ${HC.totals.meals} meals, ${HC.labels.length} pack labels,
           ${HC.recipes.length} household recipes, Fitbit days, Apple windows, Sunday metrics.
-          Notes intake ${wLab} ~${intake} (still in band). Walks restored W5 — hold plan, don’t crash-cut.
+          Notes intake ${wLab} ~${intake} (${intakeNote}).${motiv ? ` Motiv: ${motiv}.` : ""} Hold spray + mid–high ambiguous sauces; don’t crash-cut.
         </div>
         <div class="grid-4">
           ${stat(`${HC.meta.waist}″`, "Waist (was 48″)", "good")}
