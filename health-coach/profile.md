@@ -1,66 +1,73 @@
-# Health Coach — Hassan Khan profile (context rebuilt 2026-09-24)
+# Health Coach — Hassan Khan profile
 
-Source: prior chat transcript pasted into cloud agent Health Coach.
-Canvas: /cursor/stores/user/canvases/4cbdfcb6-f269-4c98-bace-2090d96967c7/source.canvas.tsx
+See also: Cursor skill `.cursor/skills/food-log/SKILL.md` for meal photo → estimate → shortcuts:// log.  
+**Public dashboard:** https://hk9900.github.io/cursor/ (source `docs/` — keep in sync; see `.cursor/rules/health-coach-site.mdc`).
 
 ## Identity & body
-- Male, born Aug 1991 (~35)
-- 120 kg, 5′11″ (~180 cm), BMI ~36.9
-- Waist 44–46 in · WHtR ~0.63 (aim <0.5)
-- Stable 116–120 kg ~3 years
-- Past low 88–92 kg after ~6 mo non-desi crash; regained to 120 in ~1 year
-- Ideal wish 70–80 kg — not first target
-- Phased: stabilize → 105–108 → re-hit/hold 92–95 → then consider lower
+- Male, born Aug 1991 (~35) · Lisbon
+- Height **180.3 cm** (5′11″)
+- **Current (6 Dec 2026 / W9):** **106.1 kg** · waist **43.5″** · chest 46″ · bicep R 14″ · thigh R 22″ · WHtR ≈ **0.61**
+- Fitbit start **120 kg** (23 Sep) · W0 **115.9** (27 Sep) · W1 **113.5 / 48″** · W2 **112.9 / 46.5″** · W3 **111.5 / 45.5″** · W4 **111.2 / 45″** · W5 **109.9 / 45″** · W6 **109.5 / 45″** · W7 **108.7 / 45″** · W8 **107.7 / 43.5″**
+- Past low ~88–92 kg after crash cut; regained ~1 year
+- Phased targets: **105–108 → hold 92–95 → later 70–80** aspirational · **inside first band** at 106.1
 
 ## Activity & lifestyle
-- ~1,500 steps/day · no workouts currently
-- Sleep 6–8 h
-- Lower back pain history
-- Acidity/reflux (chai does NOT trigger)
-- Smokes · family heart-attack history
-- Coke Zero OK
-- Sweet tooth → fruit (not mithai lately)
+- Fitbit Air (+ **monthly Google Takeout slim**) · Apple Health Food Log Shortcut
+- Takeout ingest: `health-coach/takeout.md` + `scripts/ingest_takeout_slim.py` · last ingest **16 Nov 2026** · Fitbit series through **13 Nov 2026** (`meta.fitbitThrough`)
+- Apple Health export: `health-coach/apple-export.md` + `scripts/ingest_apple_export.py` · last ingest **16 Nov 2026** · dietary through **16 Nov 2026** (`meta.appleThrough`) · avg intake ~**1,771** · avg protein ~**127 g** (Shortcuts Food Log)
+- Sleep aim 6–8 h · lower back history · acidity (chai OK)
+- Smokes · family heart-attack history · Coke Zero · fruit for sweet tooth
+- Walks are the main NEAT lever (don’t eat Fitbit burn back) · W4 skipped · W5 restored · W6 weather skip · **W7–W8 strong walks** (TILSD ~4.05–4.25k/day) · **W9 no formal walks** but intense shopping day kept steps/burn high (~3.8k/day · burn avg ~3,036)
+- Takeout week avgs (Lisbon, max-per-minute burn): **W5** burn ~**3,109** · steps ~**7,200** · **W6** (through 13 Nov) burn ~**2,707** · steps ~**3,200** — W7 Notes burn avg ~**3,072** · W8 Notes burn avg ~**3,020** · W9 Notes burn avg ~**3,036**
 
 ## Labs (Unilabs 28 Apr 2026)
-- Total chol 219 (high)
-- LDL 149 (elevated)
-- HDL 30 (low)
-- TG 198 (high)
-- Glucose 94 (normal)
-- Priority: GP soon — BP, cessation, statin discussion
+- Total 219 · LDL 149 · HDL 30 · TG 198 · Glucose 94
 
-## Energy
-- BMR ~2,160 · TDEE ~2,590 (range ~2,400–2,800)
-- Stable weight = eating maintenance
-- Gentle cut ~2,000–2,100
-- 1h walk alone: +300–550 kcal → ~0.3–0.4 kg/wk if diet unchanged
+## Energy (locked cut)
+- **Priority stack (locked 8 Nov):** **1) calorie deficit** → **2) optimal protein** → **3) fats & carbs under check**
+  - Never blow the deficit to “fix” macros. Prefer fruit / lean volume over more pizza-mayo when kcal is tight.
+  - After kcal is safe, push protein toward **150–170 g** (whey / Light Café / chicken / GY) before adding starch or fat.
+  - Fat **45–65 g** · carbs **120–190 g** are guardrails, not the main scoreboard.
+- Food band **1,550–1,800 kcal/day** (prefer ~**1,650** like W2–W3 Notes avg)
+- Protein **150–170 g** · Fat **45–65 g** · Carbs **120–190 g**
+- BMR Mifflin ~**2,015** at 106.1 kg · Fitbit TDEE trend ~**2,600–3,100** (walks / heavy NEAT swing it)
+- Notes weekly intake: W1 ~1,912 (5d) · W2 **1,648** · W3 **1,647** · W4 **1,714** · W5 **1,716** · W6 **1,543** · W7 **~1,522** (−1 meal) · W8 **~1,609** · W9 **~1,367** (low — nudge back toward ~1,550–1,650)
 
-## Diet (desi household)
-- ~90% Pakistani home food · breakfast/lunch/dinner · rare snacks
-- Roti: 2–2.5 sometimes 3/meal; no rice same meal; often big ~2-ball rotis (~200–260 kcal)
-- Rice meals: up to 2 medium plates or 4 small bowls → plan 1 medium plate
-- Salan: ~2 dish spoons oil + onion/garlic paste, spices, meat/sabzi, tomato, yoghurt
-- Pot: him + wife + 2yo toddler; leftovers cover 50–100% next meal
-- Wife eats equal or more (esp. rice)
-- Protein: beef boti/qeema (low visible fat), skinless chicken
-- Rare fried (1–3×/mo) · no cream · no paratha habit
-- Chai 1×/day with 2–2.5 tbsp sugar — KEEP (user will not cut); ~100–125 kcal
-- Not a fan of raw vegetables — use cooked sabzi/fruit/yoghurt fillers
+## Accuracy calibration (locked 1 Nov 2026)
+- **Accuracy > feel-good** on Food Logs — see `health-coach/calibration.md`
+- Fitbit Air burn: trust **direction**; absolute likely **~10–15% high** on walk weeks · never eat burn back
+- Food logs / Notes intake: trend good; absolute likely **~10–15% low** when oil/starch estimated
+- Notes deficit ≈ **1.4×** over W1→W4; **W5 ≈ 0.89×**; **W6 ≈ 2.7×**; **W7 ≈ 1.76×**; **W8 ≈ 1.28×**; **W9 ≈ 0.95×** (rolling W8+W9 ≈ 1.08×) — forecast fat with deficit × **~0.65–0.75** on multi-week windows
+- On every Sunday weekly paste: reconcile predicted vs actual kg and **nudge** logging defaults in `calibration.md`
+- Active nudge now: sabzi/gosht **spray** · unweighed roti **~120 kcal** · mayo/fusion/pasta/burger sauce **mid–high** · unweighed salan/gravy/qorma portions **mid–high** (**hold** after W9)
 
-## Creep ranking (HIS kitchen)
-1. Starch volume (roti count / big rice)
-2. Oil (moderate if spoon is real tbsp — confirm)
-3. Chai sugar (keep)
+## Diet defaults (locked Oct 2026)
+- ~90% Pakistani household food · Ashirwad chakki atta · Qilla white rice
+- **One starch per meal:** ≤**2 roti** **or** ≤**200 g** cooked rice — not both
+- **Daal / lobia** = good staples (keep)
+- **Tostas** rare OK · **Haleem** 1–2×/month
+- Oil (current cut, **locked 2 Nov**): household cook = **1 spray** by default (in use ~3 weeks / since ~mid-Oct)  
+  Pot oil **1–1.5 tbsp** only if he says pot/tarka/baghaar/oily. Older **2 dish spoons ≈ 5–7 tbsp** — never unless he reverts.
+- Pot often feeds him + wife + toddler; leftovers common
+- Chai 1×/day — **keep** sugar or Canderel as logged; milk = meio-gordo 1.6%
+- Creep order now: **kcal / portions** > oil > chai sugar · protein protected second
+- **Bread (locked 5 Nov):** **Continente Shape / shelf Shape = haram** — do not buy. Default sliced bread = **Bimbo Proteína** (~81 kcal / 7 P / slice). Prefer house roti when possible.
+- **GY mix (locked 20 Nov):** Mythos **150 g** + Philly cottage **50 g** + whey **1 scoop** + Origens granola **20 g** + Cacau Magro **5 g** + sucralose **5 g** + choco ball cereal **10 g** + blueberries **20 g**. Base ~**400 / 43 / 33 / 9**.
 
-## Principles locked
-- Owned desi diet, not rental crash diet
-- No starving — cut density, keep volume + protein
-- Kickstart 4–6 weeks then cruise
-- Near-zero oil kickstart → 1–2 tbsp/pot after
-- Photo calories: ballpark; recipe book improves to ±15–25%
+## Shelf & recipes
+- Labels: `health-coach/labels.md`
+- Recipes: `health-coach/recipes.md`
+- **Shelf rule (locked 5 Nov):** do **not** add new products to `labels.md` / site shelf until Hassan says **shelf / lock / save this label**. Chat recommendations OK without shelving.
+- Meal mirror: `health-coach/food-log.md`
+- Weekly tape: `health-coach/weekly-metrics.md`
+- Calibration: `health-coach/calibration.md`
 
-## Conversation left off
-- Offer: recipe book → calorie cheat sheet for top dishes
-- Optional: Day 1–28 kickstart menu
-- Optional: cigs/day, home BP
-- User asked about photo calorie accuracy and giving recipe book beforehand
+## Food Log (locked)
+Format:
+```
+Food Log | {dish name} | {kcal} | {protein} | {carbs} | {fat}
+{low}–{high}% sure
+```
+Then tappable `shortcuts://run-shortcut?name=Food%20Log&input=text&text=...`  
+SMS backup: +351926194305  
+Learned: Paltay salan = besan (chickpea flour) · chicken skinless by default
