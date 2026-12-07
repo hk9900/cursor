@@ -8,7 +8,7 @@ window.HC = {
     "heightCm": 180.3,
     "dob": "1991-08-08",
     "city": "Lisbon",
-    "siteUpdated": "2026-12-06",
+    "siteUpdated": "2026-12-07",
     "fitbitThrough": "2026-11-13",
     "takeoutIngested": "2026-11-16",
     "appleThrough": "2026-11-16",
@@ -8020,6 +8020,21 @@ window.HC = {
         "c": 53.0,
         "f": 7.4
       }
+    },
+    {
+      "name": "Portuguese bakery \u2014 plain unsweetened p\u00e3o / carca\u00e7a",
+      "bullets": [
+        "Saved: **2026-12-07** \u00b7 weigh photo **51 g** + online NL (Auchan carca\u00e7a / papo seco class) \u00b7 locked",
+        "Per **100 g**: **280 kcal \u00b7 P 8.3 \u00b7 C 51.4 \u00b7 F 3.9** (fiber 3.3, salt 0.70)",
+        "Quick: `1 bakery pao` / `51 g` \u2192 **143 / 4 / 26 / 2** \u00b7 `100 g` \u2192 **280 / 8 / 51 / 4**",
+        "Meal starch \u2014 weigh pieces; not broa/mistura/seed unless stated."
+      ],
+      "macros": {
+        "kcal": 280.0,
+        "p": 8.3,
+        "c": 51.4,
+        "f": 3.9
+      }
     }
   ],
   "weeks": [
@@ -8170,7 +8185,7 @@ window.HC = {
     "days": 49,
     "kcal": 85646,
     "protein": 6033,
-    "labels": 44,
+    "labels": 45,
     "recipes": 15
   },
   "topMeals": [

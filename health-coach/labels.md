@@ -381,6 +381,20 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
   - `100 g` → **316 / 8 / 53 / 7**
 - Cut note: denser than house roti on carbs/fat per 100 g — count as meal starch (don’t stack with rice/paratha). Prefer weigh-per-piece.
 
+## Portuguese bakery — plain unsweetened pão / carcaça (padaria)
+- Saved: **2026-12-07** · source: weigh photo (**51 g** piece) + online NL for plain wheat bakery rolls (Auchan **Carcaça de Trigo** / Pingo Doce **Papo Seco** class) · locked by Hassan
+- Product: unsweetened plain Portuguese bakery pão (scored individual roll / carcaça–papo seco style) · flour + water + yeast + salt (± tiny oil/melhorante) · **no sugar icing**
+- Proxy NL (per **100 g**, Auchan carcaça de trigo — closest form): **280 kcal · P 8.3 · C 51.4 · F 3.9** (sugars 3.0, fiber 3.3, sat 0.6, salt 0.70) · **1184 kJ**
+- Cross-check: Pingo Doce papo seco ~**287 / 9.9 / 56.5 / 1.8**; INSA pão de trigo branco ~**290 / 8.4 / 57.3 / 2.2** — use **280/100 g** as locked mid for this shelf item
+- Household piece locked today: **51 g** → **143 kcal · P 4 · C 26 · F 2**
+- Quick log (scale from 100 g):
+  - `40 g` → **112 / 3 / 21 / 2**
+  - `50 g` → **140 / 4 / 26 / 2**
+  - `51 g` / `1 bakery pao` / `1 carcaça` → **143 / 4 / 26 / 2**
+  - `60 g` → **168 / 5 / 31 / 2**
+  - `100 g` → **280 / 8 / 51 / 4**
+- Cut note: counts as **meal starch** (don’t stack with roti/rice/tortilla/paratha). Bakery pieces vary — **weigh when you can**; say if it’s broa, mistura, or seed bread (different macros).
+
 ## Pending (photo the label next time)
 Add when a clear label photo arrives:
 - ~~Dark chocolate bar~~ — saved **16 Nov** (brand name optional if he photos the front)
@@ -389,6 +403,7 @@ Add when a clear label photo arrives:
 - ~~Nesquik / choco ball cereal~~ — saved **20 Nov**
 - ~~Crown frozen paratha~~ — saved **22 Nov**
 - ~~Wheat flour tortillas~~ — saved **5 Dec**
+- ~~Portuguese bakery plain pão / carcaça~~ — saved **7 Dec** (online NL + 51 g piece weight)
 - ~~FUEL brand granola~~ — default now **Origens Bio Granola Proteica Chocolate** (locked 5 Nov)
 - Other Greek yogurts (Oikos 0% / Mimosa Estilo Grego) if he switches tubs — macros differ · Mimosa Batido Natural already saved (weaker than Mythos)
 - Buondi (or café sachet) + sugar separate
