@@ -214,6 +214,18 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
 - Quick log: `1 Galão pod` / `1 café au lait pod` → **45 / 2 / 4 / 2** (+ Canderel skip)
 - Not the same as Continente Light Café carton (that one is much higher protein)
 
+## Continente Equilíbrio — Skyr Natural · **high-P bowl option**
+- Saved: **2026-12-07** · source: Continente / pack tables (Hassan bought **2**) · confirm with back photo if pack differs
+- Product: skyr / queijo fresco magro batido · **natural** · **0% fat** · no added sugar · cups **150 g** or tub **400 g**
+- Log unit: **per 100 g**
+- Per **100 g**: **58 kcal · P 11 · C 3.7 · F 0** (sugars 3.7, salt ~0.1) · energy **~243 kJ**
+- Quick log:
+  - `100 g Skyr` → **58 / 11 / 4 / 0**
+  - `150 g` / `1 cup` → **87 / 17 / 6 / 0**
+  - `200 g` → **116 / 22 / 7 / 0**
+- Vs Mythos/Pastoret: **~2× protein**, leaner — excellent GY-bowl base; can run **150 g Skyr** instead of 150 g Pastoret (more P, similar kcal)
+- Prefer **Natural** only — skip fruit Skyr for the cut bowl
+
 ## Pastoret — Iogurte Grego Magro Natural (desnatado) · **default GY**
 - Saved: **2026-12-07** · source: tub back nutrition photo · locked by Hassan (Mythos stock gap at Continente)
 - Product: skimmed Greek-style yogurt · **no added sugar** · pack **900 g** · milk origin Spain
