@@ -3847,3 +3847,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Pão = meal starch.
 
 ---
+
+
+## 2026-12-07 — Dinner
+
+**Dish:** Beef qeema **100 g** (spray) + **2** anda salan + **1.75** house roti + **1** tortilla (**59 g**) + dark chocolate **25 g**.
+
+**Portions:** qeema **100 g** · anda **2** (salan gravy) · roti **1.75** · tortilla **1** · chocolate **25 g**.
+
+**Macros:** **974 kcal · P 48 · C 91 · F 47**  
+(Qeema **200/18/3/12** · 2 anda salan mid–high gravy **240/15/8/16** · 1.75 roti **210/7/40/5** · tortilla **186/5/31/4** · choc **138/3/9/10**.)
+
+**Shortcut line:** `Food Log | Qeema 2 anda salan 1.75 roti tortilla choc 25g | 974 | 48 | 91 | 47`  
+**Confidence:** 72–80% sure · qeema/tortilla/choc locked or weighed; anda gravy unweighed mid–high; roti count 1.75.
+
+**Notes:** **Double starch** (roti + tortilla) — logged honest. Prefer one starch next meal.
+
+---
