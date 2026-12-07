@@ -3830,3 +3830,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Not Mythos GY — this cup is light stirred-style (~45 kcal/100 g). Not shelved unless you say so.
 
 ---
+
+
+## 2026-12-07 — Breakfast
+
+**Dish:** Bakery pão **51 g** + beef qeema **94 g** (spray) + **1** light cheese triangle + **1** small coconut cookie + **1** Galão.
+
+**Portions:** pão **51 g** · qeema **94 g** · light cheese triangle **1** · coconut cookie **1** small · Galão **1**.
+
+**Macros:** **456 kcal · P 26 · C 41 · F 19**  
+(Pão **143/4/26/2** · qeema **188/17/3/11** @ ~200/18/3/12 per 100 g spray mid–high · cheese triangle Light **25/2/1/1** · coconut cookie mid **55/1/7/3** · Galão **45/2/4/2**.)
+
+**Shortcut line:** `Food Log | Pao qeema light cheese coconut cookie Galao | 456 | 26 | 41 | 19`  
+**Confidence:** 75–82% sure · pão/qeema/Galão locked or weighed; cheese assumed Vaca que ri Light; cookie size estimated — photo pack/weight to tighten.
+
+**Notes:** Pão = meal starch.
+
+---
