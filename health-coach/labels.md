@@ -214,7 +214,20 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
 - Quick log: `1 Galão pod` / `1 café au lait pod` → **45 / 2 / 4 / 2** (+ Canderel skip)
 - Not the same as Continente Light Café carton (that one is much higher protein)
 
-## Continente Equilíbrio — Mythos Grego Ligeiro Natural 2% (1 kg)
+## Pastoret — Iogurte Grego Magro Natural (desnatado) · **default GY**
+- Saved: **2026-12-07** · source: tub back nutrition photo · locked by Hassan (Mythos stock gap at Continente)
+- Product: skimmed Greek-style yogurt · **no added sugar** · pack **900 g** · milk origin Spain
+- Log unit: **per 100 g**
+- Per **100 g**: **55 kcal · P 6.2 · C 6.9 · F 0.4** (sugars 4.2 natural, sat 0.3, salt 0.2) · energy **235 kJ**
+- Quick log:
+  - `100 g Pastoret / GY` → **55 / 6 / 7 / 0**
+  - `125 g` → **69 / 8 / 9 / 1**
+  - `150 g` → **83 / 9 / 10 / 1**
+  - `200 g` → **110 / 12 / 14 / 1**
+- Vs Mythos 2%: **same kcal** · **+0.9 P** · **−1.6 F** · **+3 C** (still fine for cut) — use 1:1 in GY mix
+- Prefer over fruit Mythos / full-fat grego
+
+## Continente Equilíbrio — Mythos Grego Ligeiro Natural 2% (1 kg) · previous default
 - Saved: 2026-10-14/15 · source: label + Continente product page
 - Product: **Greek-style yogurt** (`iogurte estilo grego`), light/natural, **2% fat**
 - Log unit: **per 100 g**
@@ -226,7 +239,7 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
   - `200 g` → **110 / 11 / 8 / 4**
   - `250 g` → **138 / 13 / 10 / 5**
 - Note: “Greek-style” here is thick/light branding — protein is **moderate** (~5.3 g/100 g), not like 0% high-protein GY (~9–10 g/100 g). Pair with whey when the meal needs more P.
-- **Keep this over Mimosa Batido Natural** (below) — better P/kcal and less fat for the breakfast bowl.
+- Use when back in stock; otherwise **Pastoret Magro** (above).
 
 ## Mimosa — Iogurte Batido Natural (1 kg)
 - Saved: **2026-10-31** · source: tub nutrition photo

@@ -52,7 +52,7 @@ See also: Cursor skill `.cursor/skills/food-log/SKILL.md` for meal photo → est
 - Chai 1×/day — **keep** sugar or Canderel as logged; milk = meio-gordo 1.6%
 - Creep order now: **kcal / portions** > oil > chai sugar · protein protected second
 - **Bread (locked 5 Nov):** **Continente Shape / shelf Shape = haram** — do not buy. Default sliced bread = **Bimbo Proteína** (~81 kcal / 7 P / slice). Prefer house roti when possible.
-- **GY mix (locked 20 Nov):** Mythos **150 g** + Philly cottage **50 g** + whey **1 scoop** + granola **20 g** (**Prozis** default from **7 Dec**; **Origens** when in stock) + Cacau Magro **5 g** + sucralose **5 g** + choco ball cereal **10 g** + blueberries **20 g**. Base ~**400 / 43 / 33 / 9** with Origens; with Prozis 20 g add ~**+8 kcal / +2 F** vs Origens (same ~4 P).
+- **GY mix (locked 20 Nov):** GY **150 g** (**Pastoret Magro** default from **7 Dec**; **Mythos 2%** when in stock) + Philly cottage **50 g** + whey **1 scoop** + granola **20 g** (**Prozis** default from **7 Dec**; **Origens** when in stock) + Cacau Magro **5 g** + sucralose **5 g** + choco ball cereal **10 g** + blueberries **20 g**. Base ~**400 / 43 / 33 / 9** (Mythos + Origens); Pastoret 150 g ≈ same kcal, ~+1 P / −2 F / +5 C vs Mythos; Prozis 20 g ~**+8 kcal / +2 F** vs Origens.
 
 ## Shelf & recipes
 - Labels: `health-coach/labels.md`
