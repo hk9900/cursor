@@ -127,7 +127,20 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
 - Quick log: `1 scoop Biotech` → 115 / 24 / 2 / 0.9  
 - Prefer **Applied Nutrition Critical Whey** numbers while those jars are in use.
 
-## Origens Bio — Granola Proteica Chocolate (organic) · **default granola**
+## Prozis — Protein Granola Chocolate & Hazelnut · **default granola**
+- Saved: **2026-12-07** · source: back-of-pack nutrition photo · locked by Hassan (Origens stock gap)
+- Product: crunchy whole oat mix with chocolate + hazelnuts · sweeteners (maltitol / isomalt / stevia) · pack **275 g**
+- Log unit: **per 100 g** (tbsp varies — prefer weigh)
+- Per **100 g**: **445 kcal · P 22 · C 39 · F 20** (sugars **1.1**, polyols 5.4, sat 4.2, fiber **15**, salt 0.58) · energy **1863 kJ**
+- Quick log (approx volumes if unweighed):
+  - `1 tbsp (~10 g)` → **45 / 2 / 4 / 2**
+  - `2 tbsp (~20 g)` → **89 / 4 / 8 / 4**
+  - `30 g` → **134 / 7 / 12 / 6**
+- Vs Origens: **same protein (22)** · **much lower sugars** · **higher fat/kcal** (hazelnuts + oil) → keep topping **≤10–20 g**
+- Allergens: oats, soya, hazelnuts · may contain milk, egg, peanuts, sulphites
+- Note: polyols can loosen stool if you go heavy
+
+## Origens Bio — Granola Proteica Chocolate (organic) · previous default
 - Saved: **2026-11-05** · source: back-of-pack nutrition photo (Continente) · locked by Hassan
 - Product: organic protein granola / chocolate · pack ~**275 g** · ~6 × **45 g** servings
 - Log unit: **per 100 g** (tbsp varies — prefer weigh)
@@ -137,7 +150,7 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
   - `1 tbsp (~10 g)` → **41 / 2.2 / 5 / 1**
   - `2 tbsp (~20 g)` → **81 / 4 / 10 / 2**
   - `30 g` → **122 / 7 / 15 / 3**
-- Prefer over old FUEL / generic “protein granola” (higher P, less sugar). Still a topping — keep tbsp small.
+- Prefer when in stock (leaner fat than Prozis). Still a topping — keep tbsp small.
 - Allergens: may contain peanuts, milk, nuts, sesame, sulphites (see pack).
 
 ## Protein granola — flocos crocantes aveia/trigo + fruta (0.4 kg) · legacy
@@ -404,7 +417,7 @@ Add when a clear label photo arrives:
 - ~~Crown frozen paratha~~ — saved **22 Nov**
 - ~~Wheat flour tortillas~~ — saved **5 Dec**
 - ~~Portuguese bakery plain pão / carcaça~~ — saved **7 Dec** (online NL + 51 g piece weight)
-- ~~FUEL brand granola~~ — default now **Origens Bio Granola Proteica Chocolate** (locked 5 Nov)
+- ~~FUEL brand granola~~ — superseded; **Prozis Protein Granola Choc + Hazelnut** = default **7 Dec** (Origens when in stock)
 - Other Greek yogurts (Oikos 0% / Mimosa Estilo Grego) if he switches tubs — macros differ · Mimosa Batido Natural already saved (weaker than Mythos)
 - Buondi (or café sachet) + sugar separate
 - Brand name on this milk carton if you want it titled by brand (macros already saved)
