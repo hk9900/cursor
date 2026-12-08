@@ -3881,3 +3881,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Pão = meal starch. Quark+Skyr base is strong protein.
 
 ---
+
+
+## 2026-12-08 — Dinner
+
+**Dish:** Beef qeema **100 g** + **2** anda salan + **1.7** home-made roti + **2** Portuguese pão + quark **100 g** + Origens/Prozis-style granola **20 g** + cocoa **5 g** + **20 g** 85% dark chocolate (+ sucralose **10 g**).
+
+**Portions:** qeema **100 g** · anda **2** · roti **1.7** · pao **2** · quark **100 g** · granola **20 g** · cocoa **5 g** · dark chocolate **20 g** · sucralose **10 g**.
+
+**Macros:** **1192 kcal · P 62 · C 119 · F 49**  
+(qeema **200/18/3/12** · 2 anda salan **240/15/8/16** · roti **204/7/39/5** · pao **286/8/52/4** · quark **48/7/4/0** · granola **89/4/8/4** · cocoa **17/1/1/0** · dark choc **108/2/4/8** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Qeema 2 anda salan roti pao quark granola cocoa dark choc | 1192 | 62 | 119 | 49`  
+**Confidence:** 70–82% sure · anda salan + roti/yield gravy unweighed; pao assumed 51 g carcaça; other items label-locked.
+
+**Notes:** Double starch (roti + pao) + protein base (quark + qeema).
+
+---
