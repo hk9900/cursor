@@ -352,18 +352,28 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
   - `1 tbsp cocoa (~7–8 g)` → **~25 / 2 / 1 / 1**
 - Cut use: **1–2 tsp in GY + whey** for chocolate flavour; prefer over squares of chocolate for daily sweet tooth.
 
-## Dark chocolate / cooking chocolate (household bar · label 16 Nov)
+## 85% dark chocolate (household bar · **default chocolate**)
+- Saved: **2026-12-08** · source: back nutrition photo · locked by Hassan
+- Product: **85%** dark chocolate · pack **200 g** · ~**8 × 25 g** portions · Rainforest Alliance · may contain milk / soya
+- Log unit: **weigh grams** (best) or **25 g** pack portion
+- Per **100 g**: **538 kcal · P 11 · C 22 · F 42** (sugars **16**, sat 26, fiber **14**, salt 0.06) · energy **2229 kJ**
+- Per **25 g** portion: **134 kcal · P 2.8 · C 5.5 · F 10** (sugars 4, sat 6.5, fiber 3.5)
+- Quick log:
+  - `10 g` → **54 / 1 / 2 / 4**
+  - `15 g` → **81 / 2 / 3 / 6**
+  - `20 g` → **108 / 2 / 4 / 8**
+  - `25 g` / `1 portion` → **134 / 3 / 6 / 10**
+- Vs old cooking bar (16 Nov): **−15 kcal · −13 C · −14 sugar /100 g** · slightly higher fat — prefer this for the cut
+- Still dense — weigh squares; daily sweet tooth → **Cacau Magro** first
+
+## Dark chocolate / cooking chocolate (household bar · label 16 Nov) · previous
 - Saved: **2026-11-16** · source: back nutrition photo · locked by Hassan
 - Product: chocolate / cacao cooking bar (pack shows ~**8 × 25 g** portions ≈ **200 g**) · ingredients include cacau + may contain leite / girassol (not 100% sugar-free dark)
 - Log unit: **weigh grams** (best) or **25 g** pack portion
 - Per **100 g**: **553 kcal · P 10 · C 35 · F 39** (sugars 30, sat 24, fiber 11, salt 0.01)
 - Per **25 g** portion: **138 kcal · P 2.5 · C 8.8 · F 9.8** (sugars 7.5, sat 6.0, fiber 2.8)
-- Per **1 g**: **~5.5 / 0.1 / 0.35 / 0.39**
-- Quick log:
-  - `10 g dark chocolate` → **55 / 1 / 4 / 4**
-  - `20 g dark chocolate` → **111 / 2 / 7 / 8**
-  - `25 g` / `1 portion` → **138 / 3 / 9 / 10**
-- Cut note: dense — prefer **Cacau Magro powder** for daily sweet tooth; weigh squares, don’t eyeball.
+- Quick log (only if this older bar): `10 g` → **55 / 1 / 4 / 4** · `25 g` → **138 / 3 / 9 / 10**
+- Superseded for default logging by **85%** bar above (8 Dec) unless he says cooking chocolate
 
 ## Fábricas Lusitana — Self-raising wheat flour (farinha auto-levedante)
 - Saved: **2026-11-16** · source: back nutrition photo · locked by Hassan (said “all purpose” — pack is **self-raising**, not plain AP)
@@ -448,7 +458,7 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
 
 ## Pending (photo the label next time)
 Add when a clear label photo arrives:
-- ~~Dark chocolate bar~~ — saved **16 Nov** (brand name optional if he photos the front)
+- ~~Dark chocolate bar~~ — saved **16 Nov**; **85% dark** locked **8 Dec** (default)
 - ~~Self-raising / “AP” flour~~ — saved **16 Nov** as Lusitana auto-levedante
 - ~~Peanut butter~~ — saved **16 Nov** (100% crunchy; brand optional)
 - ~~Nesquik / choco ball cereal~~ — saved **20 Nov**

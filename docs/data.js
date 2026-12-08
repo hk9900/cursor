@@ -7994,7 +7994,8 @@ window.HC = {
         "Saved: **2026-11-16** \u00b7 source: back nutrition photo \u00b7 locked by Hassan",
         "Pack ~**8 \u00d7 25 g** \u00b7 per **100 g**: **553 kcal \u00b7 P 10 \u00b7 C 35 \u00b7 F 39** (sugars 30)",
         "Per **25 g**: **138 / 2.5 / 8.8 / 9.8** \u00b7 per **10 g**: **55 / 1 / 4 / 4**",
-        "Weigh grams. Daily sweet tooth \u2192 prefer Continente Cacau Magro powder."
+        "Weigh grams. Daily sweet tooth \u2192 prefer Continente Cacau Magro powder.",
+        "Previous default \u2014 use 85% bar when that is what he ate."
       ],
       "macros": {
         "kcal": 553.0,
@@ -8152,6 +8153,21 @@ window.HC = {
         "c": 4.2,
         "f": 0.3
       }
+    },
+    {
+      "name": "85% dark chocolate (household bar)",
+      "bullets": [
+        "Saved: **2026-12-08** \u00b7 back nutrition photo \u00b7 **default chocolate**",
+        "Per **100 g**: **538 kcal \u00b7 P 11 \u00b7 C 22 \u00b7 F 42** (sugars 16, fiber 14, salt 0.06)",
+        "Quick: `10 g` \u2192 **54 / 1 / 2 / 4** \u00b7 `25 g` \u2192 **134 / 3 / 6 / 10**",
+        "Leaner sugar/carbs than old cooking bar \u2014 weigh squares."
+      ],
+      "macros": {
+        "kcal": 538.0,
+        "p": 11.0,
+        "c": 22.0,
+        "f": 42.0
+      }
     }
   ],
   "weeks": [
@@ -8302,7 +8318,7 @@ window.HC = {
     "days": 49,
     "kcal": 85646,
     "protein": 6033,
-    "labels": 49,
+    "labels": 50,
     "recipes": 15
   },
   "topMeals": [
