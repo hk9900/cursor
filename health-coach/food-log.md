@@ -3864,3 +3864,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **Double starch** (roti + tortilla) — logged honest. Prefer one starch next meal.
 
 ---
+
+
+## 2026-12-08 — Lunch
+
+**Dish:** Continente Equilíbrio Quark **100 g** + Skyr Natural **100 g** + sucralose **5 g** + Cacau Magro **5 g** + Origens granola **20 g** + beef qeema **80 g** (spray) + bakery pão **51 g** + **1** light cheese slice.
+
+**Portions:** quark **100 g** · skyr **100 g** · sucralose **5 g** · cocoa **5 g** · granola **20 g** (Origens) · qeema **80 g** · pão **1** · light cheese **1**.
+
+**Macros:** **540 kcal · P 51 · C 48 · F 17**  
+(Quark ~**48/13/4/0** · Skyr **58/11/4/0** · cocoa **17/1/1/1** · Origens 20 g **81/4/10/2** · qeema **160/14/2/10** · pão **143/4/26/2** · light cheese **33/4/1/2** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Quark Skyr cocoa granola qeema pao light cheese | 540 | 51 | 48 | 17`  
+**Confidence:** 80–88% sure · skyr/granola/pão/cocoa locked or labeled; quark P from pack badge (~32 g/tub) — photo back table to lock exact; light cheese household ~33.
+
+**Notes:** Pão = meal starch. Quark+Skyr base is strong protein.
+
+---
