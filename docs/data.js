@@ -6746,13 +6746,13 @@ window.HC = {
       "slot": "Lunch",
       "dish": "Quark 100 g + Skyr 100 g + cocoa 5 g + Origens 20 g + qeema 80 g + bakery pao + light cheese",
       "kcal": 540,
-      "p": 51,
+      "p": 45,
       "c": 48,
       "f": 17,
-      "notes": "Old granola = Origens; quark P approx from pack badge.",
+      "notes": "Quark locked 48/7.2/4.2/0.3 per 100 g from label.",
       "portions": "quark **100 g** \u00b7 skyr **100 g** \u00b7 granola **20 g** \u00b7 qeema **80 g** \u00b7 p\u00e3o **1** \u00b7 cheese **1**.",
-      "confidence": "80\u201388% sure",
-      "line": "Food Log | Quark Skyr cocoa granola qeema pao light cheese | 540 | 51 | 48 | 17"
+      "confidence": "88\u201392% sure",
+      "line": "Food Log | Quark Skyr cocoa granola qeema pao light cheese | 540 | 45 | 48 | 17"
     }
   ],
   "daily": [
@@ -7327,7 +7327,7 @@ window.HC = {
     {
       "date": "2026-12-08",
       "kcal": 540,
-      "p": 51,
+      "p": 45,
       "c": 48,
       "f": 17,
       "n": 1
@@ -8137,6 +8137,21 @@ window.HC = {
         "c": 3.7,
         "f": 0.0
       }
+    },
+    {
+      "name": "Continente Equil\u00edbrio \u2014 Quark Sem Gordura",
+      "bullets": [
+        "Saved: **2026-12-08** \u00b7 tub nutrition photo \u00b7 locked",
+        "Per **100 g**: **48 kcal \u00b7 P 7.2 \u00b7 C 4.2 \u00b7 F 0.3** (sugars 4.2, salt 0.16)",
+        "Quick: `100 g` \u2192 **48 / 7 / 4 / 0** \u00b7 `150 g` \u2192 **72 / 11 / 6 / 1**",
+        "Pack ~450 g \u00b7 **32 g P/tub** \u00b7 leaner than Philly cottage; Skyr still higher P."
+      ],
+      "macros": {
+        "kcal": 48.0,
+        "p": 7.2,
+        "c": 4.2,
+        "f": 0.3
+      }
     }
   ],
   "weeks": [
@@ -8287,7 +8302,7 @@ window.HC = {
     "days": 49,
     "kcal": 85646,
     "protein": 6033,
-    "labels": 48,
+    "labels": 49,
     "recipes": 15
   },
   "topMeals": [

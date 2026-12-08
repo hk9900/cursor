@@ -3872,11 +3872,11 @@ With sandwich → **~895 / 53 / 87 / 38**.
 
 **Portions:** quark **100 g** · skyr **100 g** · sucralose **5 g** · cocoa **5 g** · granola **20 g** (Origens) · qeema **80 g** · pão **1** · light cheese **1**.
 
-**Macros:** **540 kcal · P 51 · C 48 · F 17**  
-(Quark ~**48/13/4/0** · Skyr **58/11/4/0** · cocoa **17/1/1/1** · Origens 20 g **81/4/10/2** · qeema **160/14/2/10** · pão **143/4/26/2** · light cheese **33/4/1/2** · sucralose **0**.)
+**Macros:** **540 kcal · P 45 · C 48 · F 17**  
+(Quark **48/7/4/0** locked · Skyr **58/11/4/0** · cocoa **17/1/1/1** · Origens 20 g **81/4/10/2** · qeema **160/14/2/10** · pão **143/4/26/2** · light cheese **33/4/1/2** · sucralose **0**.)
 
-**Shortcut line:** `Food Log | Quark Skyr cocoa granola qeema pao light cheese | 540 | 51 | 48 | 17`  
-**Confidence:** 80–88% sure · skyr/granola/pão/cocoa locked or labeled; quark P from pack badge (~32 g/tub) — photo back table to lock exact; light cheese household ~33.
+**Shortcut line:** `Food Log | Quark Skyr cocoa granola qeema pao light cheese | 540 | 45 | 48 | 17`  
+**Confidence:** 88–92% sure · quark back label locked 8 Dec (P 7.2/100 g, not badge-guess); skyr/granola/pão/cocoa locked; light cheese household ~33.
 
 **Notes:** Pão = meal starch. Quark+Skyr base is strong protein.
 

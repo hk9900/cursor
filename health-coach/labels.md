@@ -214,6 +214,19 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
 - Quick log: `1 Galão pod` / `1 café au lait pod` → **45 / 2 / 4 / 2** (+ Canderel skip)
 - Not the same as Continente Light Café carton (that one is much higher protein)
 
+## Continente Equilíbrio — Quark Sem Gordura
+- Saved: **2026-12-08** · source: tub nutrition photo · locked by Hassan
+- Product: fat-free quark · smooth fresh cheese · pack **~450 g** (~3 × **150 g**) · badge **32 g protein / pack**
+- Log unit: **per 100 g**
+- Per **100 g**: **48 kcal · P 7.2 · C 4.2 · F 0.3** (sugars 4.2, sat 0.2, salt 0.16) · energy **205 kJ**
+- Per **150 g**: **72 kcal · P 11 · C 6.3 · F 0.5** (sugars 6.3, salt 0.24)
+- Quick log:
+  - `100 g Quark` → **48 / 7 / 4 / 0**
+  - `150 g` → **72 / 11 / 6 / 1**
+  - `200 g` → **96 / 14 / 8 / 1**
+- Vs Philly cottage: **half the kcal**, almost no fat, smoother texture — prefer Quark in sweet bowls; Philly OK for chunky texture
+- Vs Skyr: Skyr still wins on protein (**11 vs 7.2**/100 g); Quark is fine volume/creaminess filler
+
 ## Continente Equilíbrio — Skyr Natural · **high-P bowl option**
 - Saved: **2026-12-07** · source: Continente / pack tables (Hassan bought **2**) · confirm with back photo if pack differs
 - Product: skyr / queijo fresco magro batido · **natural** · **0% fat** · no added sugar · cups **150 g** or tub **400 g**
