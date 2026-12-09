@@ -3898,3 +3898,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Double starch (roti + pao) + protein base (quark + qeema).
 
 ---
+
+
+## 2026-12-09 — Breakfast
+
+**Dish:** Skyr Natural **100 g** + Quark Sem Gordura **100 g** + Origens granola **20 g** + sucralose **10 g** + Cacau Magro **5 g** + Critical Whey Chocolate **1 scoop** + berries **20 g**.
+
+**Portions:** skyr **100 g** · quark **100 g** · granola **20 g** (Origens) · sucralose **10 g** · cocoa **5 g** · whey **1 scoop** · berries **20 g**.
+
+**Macros:** **337 kcal · P 47 · C 26 · F 4**  
+(Skyr **58/11/4/0** · Quark **48/7/4/0** · Origens **81/4/10/2** · cocoa **17/1/1/1** · whey Chocolate **122/24/4/1** · berries **11/0/3/0** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Skyr quark Origens whey cocoa berries | 337 | 47 | 26 | 4`  
+**Confidence:** 88–92% sure · all locked labels; berries assumed blueberries (GY default) — say if strawberries.
+
+**Notes:** Strong protein breakfast · no starch.
+
+---
