@@ -3932,3 +3932,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **Triple starch** (2 tortilla + rice) — logged honest. Prefer one starch next meal.
 
 ---
+
+
+## 2026-12-10 — Breakfast
+
+**Dish:** Skyr Natural **100 g** + Quark Sem Gordura **50 g** + Critical Whey Chocolate **1 scoop** + Prozis granola **20 g** + Cacau Magro **5 g** + sucralose **10 g**.
+
+**Portions:** skyr **100 g** · quark **50 g** · whey **1 scoop** · granola **20 g** (Prozis) · cocoa **5 g** · sucralose **10 g**.
+
+**Macros:** **310 kcal · P 44 · C 19 · F 6**  
+(Skyr **58/11/4/0** · Quark **24/4/2/0** · whey **122/24/4/1** · Prozis **89/4/8/4** · cocoa **17/1/1/1** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Skyr quark whey Prozis cocoa | 310 | 44 | 19 | 6`  
+**Confidence:** 90–94% sure · all locked labels.
+
+**Notes:** Strong protein AM bowl · no starch.
+
+---
