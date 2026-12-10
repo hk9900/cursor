@@ -3915,3 +3915,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Strong protein breakfast · no starch.
 
 ---
+
+
+## 2026-12-09 — Late dinner
+
+**Dish:** **3** anda salan + **2** tortillas (**59 g** each) + white rice **100 g** + **2** alu kebab + **85%** dark chocolate **20 g**.
+
+**Portions:** anda **3** (salan gravy) · tortillas **2** · rice **100 g** · alu kebab **2** (unweighed, ~**90 g** each assumed) · chocolate **20 g**.
+
+**Macros:** **1243 kcal · P 44 · C 146 · F 53**  
+(3 anda salan mid–high **336/22/12/24** · 2 tortillas **372/10/62/8** · rice **130/3/28/0** · 2 alu kebab ~**297/7/40/13** @ ~165/100 g · 85% choc **108/2/4/8**.)
+
+**Shortcut line:** `Food Log | 3 anda salan 2 tortilla rice 2 alu kebab choc 20g | 1243 | 44 | 146 | 53`  
+**Confidence:** 68–78% sure · rice/tortilla/choc locked; anda gravy + alu kebab size unweighed — say grams if weighed.
+
+**Notes:** **Triple starch** (2 tortilla + rice) — logged honest. Prefer one starch next meal.
+
+---
