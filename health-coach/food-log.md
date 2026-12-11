@@ -3966,3 +3966,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Soup = Knorr Gourmet tomato + mozzarella (known pack). Bread = bakery pao.
 
 ---
+
+
+## 2026-12-11 — Breakfast
+
+**Dish:** Quark Sem Gordura **120 g** + Skyr Natural **70 g** + Prozis granola **20 g** + Critical Whey Chocolate **1 scoop** + sucralose **10 g** + Cacau Magro **5 g** + fresh pineapple **60 g**.
+
+**Portions:** quark **120 g** · skyr **70 g** · granola **20 g** (Prozis) · whey **1 scoop** · sucralose **10 g** · cocoa **5 g** · pineapple **60 g**.
+
+**Macros:** **358 kcal · P 46 · C 29 · F 6**  
+(Quark **58/9/5/0** · Skyr **41/8/3/0** · Prozis **89/4/8/4** · whey **122/24/4/1** · cocoa **17/1/1/1** · pineapple **31/0/8/0** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Quark skyr whey Prozis pineapple cocoa | 358 | 46 | 29 | 6`  
+**Confidence:** 90–94% sure · dairy/granola/whey/cocoa locked; pineapple USDA-style density.
+
+**Notes:** High-P AM bowl · pineapple adds ~8 g C.
+
+---
