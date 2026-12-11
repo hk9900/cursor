@@ -3949,3 +3949,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Strong protein AM bowl · no starch.
 
 ---
+
+
+## 2026-12-10 — Late dinner
+
+**Dish:** Homemade vegetable spaghetti **283 g** + Knorr tomato mozzarella soup **2 bowls** + **1** bakery pão.
+
+**Portions:** veg spaghetti **283 g** · Knorr soup **2 × 250 ml** (full pack) · pão **1** (**51 g**).
+
+**Macros:** **811 kcal · P 25 · C 141 · F 18**  
+(Veg spaghetti ~**424/14/79/8** @ ~150/5/28/3 per 100 g pasta+veg spray · Knorr **244/7/36/8** · pão **143/4/26/2**.)
+
+**Shortcut line:** `Food Log | Veg spaghetti Knorr tomato soup 2 bowl pao | 811 | 25 | 141 | 18`  
+**Confidence:** 68–78% sure · soup + pão locked; spaghetti density estimated (pasta + veg, spray) — say if zucchini-only noodles or oily sauce / beef.
+
+**Notes:** Soup = Knorr Gourmet tomato + mozzarella (known pack). Bread = bakery pao.
+
+---
