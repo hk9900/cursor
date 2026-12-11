@@ -3983,3 +3983,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** High-P AM bowl · pineapple adds ~8 g C.
 
 ---
+
+
+## 2026-12-11 — Lunch
+
+**Dish:** Air-fried sweet potato **251 g** + homemade vegetable spaghetti **175 g**.
+
+**Portions:** sweet potato **251 g** (air fry, spray) · veg spaghetti **175 g**.
+
+**Macros:** **500 kcal · P 14 · C 102 · F 6**  
+(Sweet potato ~**238/5/53/1** @ ~95/2/21/0.5 per 100 g · veg spaghetti ~**262/9/49/5** @ ~150/5/28/3 per 100 g.)
+
+**Shortcut line:** `Food Log | Air fry sweet potato veg spaghetti | 500 | 14 | 102 | 6`  
+**Confidence:** 72–80% sure · weighed; sweet potato baked/air-fry density + spray; spaghetti pasta+veg spray estimate (same as 10 Dec).
+
+**Notes:** Starch-heavy lunch · low protein — add whey/GY later if day undershoots P.
+
+---
