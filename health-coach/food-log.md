@@ -4034,3 +4034,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **5** Bimbo is a big starch hit. Canderel assumed in chai.
 
 ---
+
+
+## 2026-12-12 — Late dinner
+
+**Dish:** Beef palak gosht + **3** wheat tortillas.
+
+**Portions:** palak gosht plate unweighed (spray default) · tortillas **3** (**59 g** each locked).
+
+**Macros:** **803 kcal · P 47 · C 105 · F 23**  
+(Beef palak gosht spray mid–high plate ~**245/32/12/11** · 3 tortillas **558/15/93/12**.)
+
+**Shortcut line:** `Food Log | Beef palak gosht 3 tortillas | 803 | 47 | 105 | 23`  
+**Confidence:** 65–74% sure · tortillas locked; gosht volume/meat share + oil unweighed — say grams or if pot oil/tarka.
+
+**Notes:** **3** tortillas is a heavy starch stack with gravy. Soft estimate is the beef palak plate.
+
+---
