@@ -4051,3 +4051,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **3** tortillas is a heavy starch stack with gravy. Soft estimate is the beef palak plate.
 
 ---
+
+
+## 2026-12-12 — Dessert
+
+**Dish:** Gulab jamun **1** medium (soaked).
+
+**Portions:** **1** medium ball (~**40–45 g**).
+
+**Macros:** **165 kcal · P 3 · C 27 · F 6**  
+(Mithai mid–high estimate for 1 medium syrup-soaked jamun.)
+
+**Shortcut line:** `Food Log | Gulab jamun 1 medium | 165 | 3 | 27 | 6`  
+**Confidence:** 70–78% sure · size “medium” stated; brand/weight unknown — say grams if weighed.
+
+**Notes:** Dense syrup sweet — rare OK.
+
+---
