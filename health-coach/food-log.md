@@ -4000,3 +4000,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Starch-heavy lunch · low protein — add whey/GY later if day undershoots P.
 
 ---
+
+
+## 2026-12-11 — Late dinner
+
+**Dish:** Bimbo protein bread **2** + alu patty **1.5** + light cheese **1** + veg spaghetti **150 g** + vegetable egg rice **150 g** + **85%** dark chocolate **40 g**.
+
+**Portions:** Bimbo **2** · alu patty **1.5** (~**135 g** assumed @ ~**90 g**/patty) · light cheese **1** · spaghetti **150 g** · egg rice **150 g** · chocolate **40 g**.
+
+**Macros:** **1106 kcal · P 44 · C 137 · F 44**  
+(2 Bimbo **162/14/17/4** · alu ~**223/5/30/9** · cheese **33/4/1/2** · spaghetti ~**225/8/42/4** · egg rice ~**248/9/38/8** @ ~165/6/25/5 · choc **215/4/9/17**.)
+
+**Shortcut line:** `Food Log | 2 Bimbo 1.5 alu patty cheese veg spaghetti egg rice choc 40g | 1106 | 44 | 137 | 44`  
+**Confidence:** 68–76% sure · Bimbo/cheese/choc locked; alu size unweighed; spaghetti + egg rice densities estimated (spray mid–high).
+
+**Notes:** Triple starch (Bimbo + spaghetti + rice) + **40 g** choc — logged honest. Day total will sit high.
+
+---
