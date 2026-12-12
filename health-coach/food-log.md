@@ -4017,3 +4017,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Triple starch (Bimbo + spaghetti + rice) + **40 g** choc — logged honest. Day total will sit high.
 
 ---
+
+
+## 2026-12-12 — Lunch
+
+**Dish:** Egg sandwich (**2** whole eggs + **100 g** whites + **1** light cheese in **2** Bimbo) + **3** Bimbo with Mimosa light butter + **1** chai (Canderel).
+
+**Portions:** eggs **2** · whites **100 g** · spray **1** (cook) · light cheese **1** · Bimbo **5** total (**2** sandwich + **3** buttered) · butter ~**3 tsp** Mimosa light (~**1 tsp**/slice) · chai **1**.
+
+**Macros:** **812 kcal · P 70 · C 55 · F 34**  
+(Eggs **144/13/1/10** · whites **47/11/1/0** · spray **5/0/0/1** · cheese **33/4/1/2** · 5 Bimbo **405/35/42/9** · butter **84/0/0/9** · chai **94/7/10/3**.)
+
+**Shortcut line:** `Food Log | Egg sandwich 2 Bimbo + 3 Bimbo butter chai | 812 | 70 | 55 | 34`  
+**Confidence:** 80–86% sure · eggs/whites/Bimbo/cheese/chai locked; butter ~1 tsp/slice assumed — say if thinner/thicker or real butter.
+
+**Notes:** **5** Bimbo is a big starch hit. Canderel assumed in chai.
+
+---
