@@ -22,6 +22,18 @@ Height: **180.3 cm** · Week 0 weight **115.9 kg** (27 Sep 2026)
 | 7 | 22/Nov/2026 | 108.7 | 45 | 46.5 | 14.5 | 22 | 29750 | 10654 (−1 meal) / 7d → **avg 1522** | 21507 / 7d → **avg 3072** | 10883 / 7d → **avg 1555** | 7 (felt good overall) |
 | 8 | 29/Nov/2026 | 107.7 | 43.5 | 46 | 14.5 | 22 | 28342 | 11266 / 7d → **avg 1609** | 21139 / 7d → **avg 3020** | 9873 / 7d → **avg 1410** | 7 (good start overall but less motivated during the end of the week) |
 | 9 | 06/Dec/2026 | 106.1 | 43.5 | 46 | 14 | 22 | 26665 | 9569 / 7d → **avg 1367** | 21250 / 7d → **avg 3036** | 11681 / 7d → **avg 1669** | 8 (very good; no walks but 1 intense shopping day) |
+| 10 | 13/Dec/2026 | 105.9 | 43.5 | 45.5 | 14 | 22 | 17246 | 12493 / 7d → **avg 1785** | 18662 / 7d → **avg 2666** | 6169 / 7d → **avg 881** | 5 (no walk; slight loose on diet) |
+
+### Week 10 derived (13 Dec)
+- Weight vs W9: **−0.2 kg** · vs W0: **−10.0 kg** · vs start 120: **−14.1 kg**
+- Waist: **flat 43.5″** · total from W1: **48 → 43.5″ (−4.5″)**
+- Chest **46 → 45.5″** · Bicep **flat 14″** · Thigh **flat 22″**
+- WHtR: 43.5 ÷ 70.9 ≈ **0.61**
+- Intake avg **~1,785** — top of / slightly over food band (1,550–1,800); matches “slight loose” — pull back toward **~1,550–1,650**
+- Burn avg **~2,666** · deficit avg **~881** — soft no-walk week (like W4/W6); don’t crash-cut, restore walks
+- Steps TILSD **17,246** → ~**2,464**/day — soft NEAT week
+- Calibration: Notes deficit **6,169** → pred **~0.80 kg** · scale **−0.2 kg** · ratio **~4.0** · W9+W10 rolling ≈ **1.29** → **tighten** one step on multi-starch stacks / sweets / unweighed extras (hold spray)
+- Note: motiv **5** · still **inside phase band 105–108** at **105.9** · soft scale + water/salt from looser week likely; process fix = walks + portion discipline, not crash under-eating
 
 ### Week 9 derived (6 Dec)
 - Weight vs W8: **−1.6 kg** · vs W0: **−9.8 kg** · vs start 120: **−13.9 kg**
