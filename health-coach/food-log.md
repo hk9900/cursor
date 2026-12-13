@@ -4068,3 +4068,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Dense syrup sweet — rare OK.
 
 ---
+
+
+## 2026-12-13 — Lunch
+
+**Dish:** Egg sandwich (**2** whole eggs + **100 g** whites + **1** light cheese in **2** Bimbo) + **2** Bimbo with Mimosa light butter + **1** chai (Canderel).
+
+**Portions:** eggs **2** · whites **100 g** · spray **1** (cook) · light cheese **1** · Bimbo **4** total (**2** sandwich + **2** buttered) · butter ~**2 tsp** Mimosa light (~**1 tsp**/slice) · chai **1**.
+
+**Macros:** **703 kcal · P 63 · C 47 · F 29**  
+(Eggs **144/13/1/10** · whites **47/11/1/0** · spray **5/0/0/1** · cheese **33/4/1/2** · 4 Bimbo **324/28/34/7** · butter **56/0/0/6** · chai **94/7/10/3**.)
+
+**Shortcut line:** `Food Log | Egg sandwich 2 Bimbo + 2 Bimbo butter chai | 703 | 63 | 47 | 29`  
+**Confidence:** 80–86% sure · eggs/whites/Bimbo/cheese/chai locked; butter ~1 tsp/slice — say if thinner/thicker.
+
+**Notes:** Same pattern as 12 Dec lunch with **−1** buttered Bimbo.
+
+---
