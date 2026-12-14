@@ -4085,3 +4085,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Same pattern as 12 Dec lunch with **−1** buttered Bimbo.
 
 ---
+
+
+## 2026-12-13 — Late dinner
+
+**Dish:** Beef palak gosht + **3.5** wheat tortillas + **1.5** shami kebab (**spray**).
+
+**Portions:** palak gosht plate unweighed · tortillas **3.5** (**59 g** each locked) · shami **1.5** (~**75 g** each assumed) · cook fat **spray** on kebab.
+
+**Macros:** **1127 kcal · P 64 · C 136 · F 37**  
+(Palak gosht spray mid–high ~**245/32/12/11** · 3.5 tortillas **651/18/108/14** · 1.5 shami ~**231/14/16/12** @ ~205/12/14/11 per 100 g.)
+
+**Shortcut line:** `Food Log | Palak gosht 3.5 tortilla 1.5 shami spray | 1127 | 64 | 136 | 37`  
+**Confidence:** 62–72% sure · tortillas locked; gosht + shami size unweighed (W10 mid–high starch/extra nudge).
+
+**Notes:** **3.5** tortillas = heavy starch stack. Soft estimates are gosht plate + shami weight.
+
+---
