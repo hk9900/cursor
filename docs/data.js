@@ -6942,14 +6942,14 @@ window.HC = {
       "date": "2026-12-14",
       "slot": "Dinner",
       "dish": "White rice 100 g + chicken boti 100 g + 2 tortillas bhindi bhujia + 85% choc 20 g",
-      "kcal": 930,
+      "kcal": 880,
       "p": 50,
       "c": 107,
-      "f": 29,
-      "notes": "Bhindi unweighed spray mid-high; double starch rice+tortilla.",
+      "f": 25,
+      "notes": "Bhindi unweighed spray mid-high (~95); double starch rice+tortilla.",
       "portions": "rice **100 g** \u00b7 chicken **100 g** \u00b7 tortillas **2** \u00b7 bhindi plate \u00b7 choc **20 g**.",
       "confidence": "68\u201376% sure",
-      "line": "Food Log | Rice chicken boti 2 tortilla bhindi choc 20g | 930 | 50 | 107 | 29"
+      "line": "Food Log | Rice chicken boti 2 tortilla bhindi choc 20g | 880 | 50 | 107 | 25"
     }
   ],
   "daily": [
@@ -7571,10 +7571,10 @@ window.HC = {
     },
     {
       "date": "2026-12-14",
-      "kcal": 1247,
+      "kcal": 1197,
       "p": 96,
       "c": 127,
-      "f": 34,
+      "f": 30,
       "n": 2
     }
   ],

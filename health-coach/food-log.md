@@ -4127,11 +4127,11 @@ With sandwich → **~895 / 53 / 87 / 38**.
 
 **Portions:** rice **100 g** · chicken boti **100 g** (AF/breast density) · tortillas **2** · bhindi bhujia plate unweighed (**spray**) · chocolate **20 g**.
 
-**Macros:** **930 kcal · P 50 · C 107 · F 29**  
-(Rice **130/3/28/0** · chicken **175/31/1/5** · 2 tortillas **372/10/62/8** · bhindi spray mid–high ~**145/4/12/8** · choc **108/2/4/8**.)
+**Macros:** **880 kcal · P 50 · C 107 · F 25**  
+(Rice **130/3/28/0** · chicken **175/31/1/5** · 2 tortillas **372/10/62/8** · bhindi spray mid–high ~**95/4/12/4** · choc **108/2/4/8**.)
 
-**Shortcut line:** `Food Log | Rice chicken boti 2 tortilla bhindi choc 20g | 930 | 50 | 107 | 29`  
-**Confidence:** 68–76% sure · rice/chicken/tortillas/choc locked; bhindi volume unweighed (W10 mid–high).
+**Shortcut line:** `Food Log | Rice chicken boti 2 tortilla bhindi choc 20g | 880 | 50 | 107 | 25`  
+**Confidence:** 70–78% sure · rice/chicken/tortillas/choc locked; bhindi volume unweighed (spray era — say if oily/pot oil).
 
 **Notes:** **Double starch** (rice + 2 tortillas) — logged honest. Soft estimate is the bhindi plate.
 
