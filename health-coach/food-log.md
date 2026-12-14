@@ -4102,3 +4102,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **3.5** tortillas = heavy starch stack. Soft estimates are gosht plate + shami weight.
 
 ---
+
+
+## 2026-12-14 — Evening
+
+**Dish:** Skyr Natural **100 g** + Quark Sem Gordura **100 g** + Critical Whey Chocolate **1 scoop** + sucralose **10 g** + Prozis granola **20 g**.
+
+**Portions:** skyr **100 g** · quark **100 g** · whey **1 scoop** · sucralose **10 g** · granola **20 g** (Prozis).
+
+**Macros:** **317 kcal · P 46 · C 20 · F 5**  
+(Skyr **58/11/4/0** · Quark **48/7/4/0** · whey **122/24/4/1** · Prozis **89/4/8/4** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Skyr quark whey Prozis | 317 | 46 | 20 | 5`  
+**Confidence:** 92–95% sure · all locked labels.
+
+**Notes:** High-P evening bowl · no cocoa this time.
+
+---
