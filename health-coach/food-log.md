@@ -4170,3 +4170,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **3** roti is above the ≤2 starch rule — logged honest.
 
 ---
+
+
+## 2026-12-15 — Dessert
+
+**Dish:** **85%** dark chocolate **25 g**.
+
+**Portions:** chocolate **25 g** (1 locked pack portion).
+
+**Macros:** **134 kcal · P 3 · C 6 · F 10**  
+(Locked **134/3/6/10** per 25 g.)
+
+**Shortcut line:** `Food Log | 85% dark chocolate 25g | 134 | 3 | 6 | 10`  
+**Confidence:** 94–96% sure · locked label.
+
+**Notes:** Evening sweet close.
+
+---
