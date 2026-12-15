@@ -4153,3 +4153,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Same high-P bowl as 14 Dec evening.
 
 ---
+
+
+## 2026-12-15 — Dinner
+
+**Dish:** Chicken salan (**~180 g** botis with bones) + **3** home-made roti.
+
+**Portions:** bone-in botis **~180 g** → edible ~**144 g** (≈80% yield) · salan gravy unweighed · roti **3** medium (~**120** kcal each).
+
+**Macros:** **752 kcal · P 63 · C 82 · F 21**  
+(Edible chicken ~**252/45/1/7** @ ~175/31/1/5 · gravy mid–high ~**140/6/12/5** · 3 roti **360/12/69/9**.)
+
+**Shortcut line:** `Food Log | Chicken salan 180g bone-in 3 roti | 752 | 63 | 82 | 21`  
+**Confidence:** 68–76% sure · roti count clear; bone yield assumed; gravy oil mid–high (not stated) — say bones-left grams or spray-only gravy.
+
+**Notes:** **3** roti is above the ≤2 starch rule — logged honest.
+
+---
