@@ -4204,3 +4204,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Old granola = Origens. Shami weight corrected from 75 g → **50 g** each.
 
 ---
+
+
+## 2026-12-16 — Dinner
+
+**Dish:** Chicken salan (**~180 g** botis with bones) + **2** home-made roti + **1.5** wheat tortillas.
+
+**Portions:** bone-in botis **~180 g** → edible ~**144 g** · salan gravy unweighed · roti **2** · tortillas **1.5** (**59 g** each locked).
+
+**Macros:** **911 kcal · P 67 · C 105 · F 24**  
+(Edible chicken ~**252/45/1/7** · gravy mid–high ~**140/6/12/5** · 2 roti **240/8/46/6** · 1.5 tortillas **279/8/46/6**.)
+
+**Shortcut line:** `Food Log | Chicken salan 180g bone-in 2 roti 1.5 tortilla | 911 | 67 | 105 | 24`  
+**Confidence:** 68–76% sure · starch counts locked; bone yield assumed; gravy mid–high — say bones-left grams or spray-only.
+
+**Notes:** **Double starch** (roti + tortilla) — logged honest (W10 nudge).
+
+---
