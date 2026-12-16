@@ -4221,3 +4221,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **Double starch** (roti + tortilla) — logged honest (W10 nudge).
 
 ---
+
+
+## 2026-12-16 — Dessert
+
+**Dish:** **85%** dark chocolate **20 g**.
+
+**Portions:** chocolate **20 g**.
+
+**Macros:** **108 kcal · P 2 · C 4 · F 8**  
+(Locked **108/2/4/8**.)
+
+**Shortcut line:** `Food Log | 85% dark chocolate 20g | 108 | 2 | 4 | 8`  
+**Confidence:** 94–96% sure · locked label.
+
+**Notes:** Evening sweet close.
+
+---
