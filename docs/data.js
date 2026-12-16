@@ -6993,15 +6993,15 @@ window.HC = {
     {
       "date": "2026-12-16",
       "slot": "Lunch",
-      "dish": "Skyr quark whey Origens melon + 3 shami spray",
-      "kcal": 804,
-      "p": 74,
-      "c": 62,
-      "f": 28,
-      "notes": "Origens 20 g; shami ~75 g each assumed.",
-      "portions": "skyr/quark **100 g** \u00b7 whey **1** \u00b7 granola **20 g** \u00b7 melon **100 g** \u00b7 shami **3**.",
-      "confidence": "72\u201380% sure",
-      "line": "Food Log | Skyr quark whey Origens melon 3 shami spray | 804 | 74 | 62 | 28"
+      "dish": "Skyr quark whey Origens melon + 3 shami spray (50 g each)",
+      "kcal": 651,
+      "p": 65,
+      "c": 51,
+      "f": 19,
+      "notes": "Origens 20 g; shami 50 g each confirmed.",
+      "portions": "skyr/quark **100 g** \u00b7 whey **1** \u00b7 granola **20 g** \u00b7 melon **100 g** \u00b7 shami **3\u00d750 g**.",
+      "confidence": "82\u201388% sure",
+      "line": "Food Log | Skyr quark whey Origens melon 3 shami spray | 651 | 65 | 51 | 19"
     }
   ],
   "daily": [
@@ -7639,10 +7639,10 @@ window.HC = {
     },
     {
       "date": "2026-12-16",
-      "kcal": 804,
-      "p": 74,
-      "c": 62,
-      "f": 28,
+      "kcal": 651,
+      "p": 65,
+      "c": 51,
+      "f": 19,
       "n": 1
     }
   ],

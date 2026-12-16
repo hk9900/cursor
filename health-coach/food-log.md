@@ -4193,14 +4193,14 @@ With sandwich → **~895 / 53 / 87 / 38**.
 
 **Dish:** Skyr Natural **100 g** + Quark Sem Gordura **100 g** + Critical Whey Chocolate **1 scoop** + sucralose **10 g** + Origens granola **20 g** + melon **100 g** + **3** shami kebab (**spray**).
 
-**Portions:** skyr **100 g** · quark **100 g** · whey **1 scoop** · sucralose **10 g** · granola **20 g** (Origens / old) · melon **100 g** · shami **3** (~**75 g** each assumed) · spray on kebab.
+**Portions:** skyr **100 g** · quark **100 g** · whey **1 scoop** · sucralose **10 g** · granola **20 g** (Origens / old) · melon **100 g** · shami **3** (**50 g** each · **150 g** total) · spray on kebab.
 
-**Macros:** **804 kcal · P 74 · C 62 · F 28**  
-(Skyr **58/11/4/0** · Quark **48/7/4/0** · whey **122/24/4/1** · Origens **81/4/10/2** · melon **34/1/8/0** · 3 shami ~**461/27/32/25** · sucralose **0**.)
+**Macros:** **651 kcal · P 65 · C 51 · F 19**  
+(Skyr **58/11/4/0** · Quark **48/7/4/0** · whey **122/24/4/1** · Origens **81/4/10/2** · melon **34/1/8/0** · 3 shami **308/18/21/16** @ ~205/12/14/11 · sucralose **0**.)
 
-**Shortcut line:** `Food Log | Skyr quark whey Origens melon 3 shami spray | 804 | 74 | 62 | 28`  
-**Confidence:** 72–80% sure · dairy/granola/whey/melon locked; shami size unweighed (~75 g each).
+**Shortcut line:** `Food Log | Skyr quark whey Origens melon 3 shami spray | 651 | 65 | 51 | 19`  
+**Confidence:** 82–88% sure · dairy/granola/whey/melon locked; shami **50 g** each confirmed · density still estimated.
 
-**Notes:** Old granola = Origens. Soft estimate is the 3 shami.
+**Notes:** Old granola = Origens. Shami weight corrected from 75 g → **50 g** each.
 
 ---
