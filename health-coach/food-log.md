@@ -4272,3 +4272,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **4** roti is a heavy starch stack (above ≤2 rule) — logged honest.
 
 ---
+
+
+## 2026-12-17 — Dessert
+
+**Dish:** **70%** dark cooking chocolate **50 g**.
+
+**Portions:** chocolate **50 g**.
+
+**Macros:** **290 kcal · P 4 · C 22 · F 22**  
+(~**580 kcal/100 g** household 70% density · scaled from prior 25 g logs.)
+
+**Shortcut line:** `Food Log | 70pct dark chocolate 50g | 290 | 4 | 22 | 22`  
+**Confidence:** 88–92% sure · weighed; 70% cooking-bar density (not the 85% bar).
+
+**Notes:** Dense sweet close — **50 g** is a big hit.
+
+---
