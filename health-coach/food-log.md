@@ -4255,3 +4255,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Lean high-P AM bowl.
 
 ---
+
+
+## 2026-12-17 — Dinner
+
+**Dish:** Bhindi gosht (**no oil**) + **4** home-made roti.
+
+**Portions:** bhindi gosht plate unweighed (no oil stated) · roti **4** medium (~**120** kcal each).
+
+**Macros:** **640 kcal · P 40 · C 103 · F 16**  
+(Bhindi gosht no-oil mid–high plate ~**160/24/11/4** · 4 roti **480/16/92/12**.)
+
+**Shortcut line:** `Food Log | Bhindi gosht no oil 4 roti | 640 | 40 | 103 | 16`  
+**Confidence:** 62–72% sure · roti count clear; gosht volume/meat share unweighed — say grams if weighed.
+
+**Notes:** **4** roti is a heavy starch stack (above ≤2 rule) — logged honest.
+
+---
