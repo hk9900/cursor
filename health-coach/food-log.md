@@ -4238,3 +4238,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Evening sweet close.
 
 ---
+
+
+## 2026-12-17 — Breakfast
+
+**Dish:** Skyr Natural **60 g** + Quark Sem Gordura **140 g** + Critical Whey Chocolate **1 scoop** + sucralose **10 g**. **No** fruit · **no** granola.
+
+**Portions:** skyr **60 g** · quark **140 g** · whey **1 scoop** · sucralose **10 g**.
+
+**Macros:** **224 kcal · P 41 · C 12 · F 1**  
+(Skyr **35/7/2/0** · Quark **67/10/6/0** · whey **122/24/4/1** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Skyr quark whey no granola | 224 | 41 | 12 | 1`  
+**Confidence:** 92–95% sure · all locked labels.
+
+**Notes:** Lean high-P AM bowl.
+
+---
