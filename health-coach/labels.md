@@ -240,8 +240,9 @@ Homemade pots stay in `recipes.md`. Packaged labels live **here**.
 - Prefer **Natural** only — skip fruit Skyr for the cut bowl
 
 ## Pastoret — Iogurte Grego Magro Natural (desnatado) · **default GY**
-- Saved: **2026-12-07** · source: tub back nutrition photo · locked by Hassan (Mythos stock gap at Continente)
-- Product: skimmed Greek-style yogurt · **no added sugar** · pack **900 g** · milk origin Spain
+- Saved: **2026-12-07** · reconfirmed **2026-12-18** · source: tub back nutrition photo · locked by Hassan
+- Product: El Pastoret de la Segarra · skimmed Greek-style yogurt · **no added sugar** · pack **900 g** · Spain (Sant Guim de Freixenet)
+- Ingredients: pasteurized skimmed cow’s milk · skimmed milk powder · lactic ferments
 - Log unit: **per 100 g**
 - Per **100 g**: **55 kcal · P 6.2 · C 6.9 · F 0.4** (sugars 4.2 natural, sat 0.3, salt 0.2) · energy **235 kJ**
 - Quick log:

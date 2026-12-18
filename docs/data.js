@@ -8,7 +8,7 @@ window.HC = {
     "heightCm": 180.3,
     "dob": "1991-08-08",
     "city": "Lisbon",
-    "siteUpdated": "2026-12-17",
+    "siteUpdated": "2026-12-18",
     "fitbitThrough": "2026-11-13",
     "takeoutIngested": "2026-11-16",
     "appleThrough": "2026-11-16",
@@ -8498,10 +8498,10 @@ window.HC = {
     {
       "name": "Pastoret \u2014 Iogurte Grego Magro Natural",
       "bullets": [
-        "Saved: **2026-12-07** \u00b7 tub back photo \u00b7 **default GY** (Mythos stock gap)",
-        "Per **100 g**: **55 kcal \u00b7 P 6.2 \u00b7 C 6.9 \u00b7 F 0.4** (sugars 4.2, salt 0.2)",
+        "Saved: **2026-12-07** \u00b7 reconfirmed **2026-12-18** \u00b7 tub back photo \u00b7 **default GY**",
+        "Per **100 g**: **55 kcal \u00b7 P 6.2 \u00b7 C 6.9 \u00b7 F 0.4** (sugars 4.2, salt 0.2) \u00b7 **235 kJ**",
         "Quick: `150 g` \u2192 **83 / 9 / 10 / 1** \u00b7 `100 g` \u2192 **55 / 6 / 7 / 0**",
-        "Vs Mythos 2%: same kcal, +P, \u2212F, +C \u2014 use 1:1 in GY mix."
+        "Pack **900 g** \u00b7 skimmed milk + powder + ferments \u00b7 vs Mythos: same kcal, +P, \u2212F, +C."
       ],
       "macros": {
         "kcal": 55.0,
