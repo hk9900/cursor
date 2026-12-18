@@ -4289,3 +4289,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Dense sweet close — **50 g** is a big hit.
 
 ---
+
+
+## 2026-12-18 — Breakfast
+
+**Dish:** Pastoret Magro **105 g** + Philadelphia cottage **50 g** + Prozis granola **20 g** + sucralose **10 g** + berries **30 g** + Critical Whey Chocolate **1 scoop** + Cacau Magro **10 g**.
+
+**Portions:** Pastoret **105 g** · cottage **50 g** · granola **20 g** (Prozis) · sucralose **10 g** · berries **30 g** · whey **1 scoop** · cocoa **10 g**.
+
+**Macros:** **365 kcal · P 42 · C 26 · F 8**  
+(Pastoret **58/7/7/0** · cottage **48/5/2/2** · Prozis **89/4/8/4** · berries ~**15/0/3/0** · whey **122/24/4/1** · cocoa **33/2/2/1** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Pastoret cottage whey Prozis berries cocoa | 365 | 42 | 26 | 8`  
+**Confidence:** 90–94% sure · dairy/granola/whey/cocoa locked; berries generic mid.
+
+**Notes:** Classic GY mix with Pastoret + double cocoa (**10 g**).
+
+---
