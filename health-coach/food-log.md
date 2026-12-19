@@ -4340,3 +4340,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Light bowl · no cottage/whey this time · protein modest.
 
 ---
+
+
+## 2026-12-19 — Lunch (savory)
+
+**Dish:** Bhindi gosht + **2** home-made roti.
+
+**Portions:** bhindi gosht plate unweighed (spray default) · roti **2** medium (~**120** kcal each).
+
+**Macros:** **415 kcal · P 30 · C 57 · F 12**  
+(Bhindi gosht spray mid–high plate ~**175/22/11/6** · 2 roti **240/8/46/6**.)
+
+**Shortcut line:** `Food Log | Bhindi gosht 2 roti | 415 | 30 | 57 | 12`  
+**Confidence:** 68–76% sure · roti count clear; gosht volume/meat share unweighed — say grams or if no oil / pot oil.
+
+**Notes:** Logged with the afternoon Pastoret bowl as the day’s savory meal. Slot = dinner by clock is evening; this paste is **~12:38 PM Lisbon** so treat as **lunch**.
+
+---
