@@ -4306,3 +4306,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Classic GY mix with Pastoret + double cocoa (**10 g**).
 
 ---
+
+
+## 2026-12-18 — Late dinner
+
+**Dish:** Homemade chicken biryani **1.5** plate (**spray** only) + **70%** dark chocolate **60 g**.
+
+**Portions:** biryani **1.5** plate unweighed · cook fat **spray** · chocolate **60 g**.
+
+**Macros:** **1263 kcal · P 106 · C 112 · F 43**  
+(Biryani ~**915/101/86/17** = 1.5 × 6 Nov spray plate **610/67/57/11** · 70% choc **348/5/26/26**.)
+
+**Shortcut line:** `Food Log | 1.5 plate spray chicken biryani 70pct choc 60g | 1263 | 106 | 112 | 43`  
+**Confidence:** 58–68% sure · spray stated; plate size unweighed (assumed 6 Nov spray serving as **1** plate) — say grams of rice + bone-in chicken if weighed.
+
+**Notes:** **60 g** chocolate is a large sweet close. Soft estimate is the biryani plate.
+
+---
