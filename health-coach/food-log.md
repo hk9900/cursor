@@ -4323,3 +4323,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **60 g** chocolate is a large sweet close. Soft estimate is the biryani plate.
 
 ---
+
+
+## 2026-12-19 — Lunch
+
+**Dish:** Pastoret Magro **105 g** + Prozis granola **20 g** + sucralose **10 g** + Cacau Magro **10 g**.
+
+**Portions:** Pastoret **105 g** · granola **20 g** (Prozis) · sucralose **10 g** · cocoa **10 g**.
+
+**Macros:** **180 kcal · P 13 · C 17 · F 5**  
+(Pastoret **58/7/7/0** · Prozis **89/4/8/4** · cocoa **33/2/2/1** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Pastoret Prozis cocoa | 180 | 13 | 17 | 5`  
+**Confidence:** 92–95% sure · all locked labels.
+
+**Notes:** Light bowl · no cottage/whey this time · protein modest.
+
+---
