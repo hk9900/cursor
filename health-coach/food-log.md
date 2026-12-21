@@ -4425,3 +4425,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **2** plates is a large starch + meat stack. Soft estimate is the biryani plates.
 
 ---
+
+
+## 2026-12-21 — Late dinner
+
+**Dish:** Leftover AF chicken breast nuggets **100 g** + **2** home-made roti with aloo palak + bhindi bhujia + **85%** dark chocolate **25 g**.
+
+**Portions:** nuggets **100 g** · roti **2** · aloo palak plate unweighed · bhindi bhujia plate unweighed · spray default · chocolate **25 g**.
+
+**Macros:** **809 kcal · P 45 · C 94 · F 33**  
+(Nuggets **185/25/8/7** · 2 roti **240/8/46/6** · aloo palak mid–high ~**155/5/22/6** · bhindi mid–high ~**95/4/12/4** · 85% choc **134/3/6/10**.)
+
+**Shortcut line:** `Food Log | AF nuggets 100g 2 roti aloo palak bhindi choc 25g | 809 | 45 | 94 | 33`  
+**Confidence:** 68–76% sure · nuggets/roti/choc locked; both sabzi plates unweighed (W11 mid–high) — say grams or if 70% chocolate / pot oil.
+
+**Notes:** Two sabzis on **2** roti — soft estimates are the plates.
+
+---
