@@ -4374,3 +4374,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** **6** Bimbo is a heavy starch stack. Logged after midnight → **20 Dec**.
 
 ---
+
+
+## 2026-12-20 — Dinner
+
+**Dish:** White rice **170 g** + kali masoor daal **225 g** + homemade chicken breast nuggets **170 g** (air fry) + **70%** dark chocolate **50 g**.
+
+**Portions:** rice **170 g** · kali masoor **225 g** (oil/tarka not stated → spray/no-oil density) · AF breast nuggets **170 g** (light coat) · chocolate **50 g**.
+
+**Macros:** **1081 kcal · P 72 · C 124 · F 37**  
+(Rice **221/5/48/0** · kali masoor **255/20/40/3** · nuggets **315/43/14/12** · 70% choc **290/4/22/22**.)
+
+**Shortcut line:** `Food Log | Rice kali masoor AF nuggets 70pct choc 50g | 1081 | 72 | 124 | 37`  
+**Confidence:** 78–85% sure · rice/dal/nuggets/choc weighed; nugget coat estimated; daal oil not stated — say if tarka/pot oil.
+
+**Notes:** Logged after the egg sandwich paste; treated as **20 Dec** dinner. Rice under 200 g cap.
+
+---
