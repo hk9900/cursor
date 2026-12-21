@@ -3,13 +3,13 @@
 Locked **1 Nov 2026 (W4)** after reconciling Notes deficit vs Sunday scale.  
 Hassan asked for **accuracy, not flattering lows**. Update this file on every Sunday weekly log.
 
-## Empirical finding (W1 → W10)
+## Empirical finding (W1 → W11)
 
 | Signal | Rating | Bias |
 |--------|--------|------|
 | Fitbit Air / Google Fit **total burn** | Direction strong · absolute soft | Likely **~10–15% high** on walk weeks |
 | Food Log / Notes **intake** | Trend strong · absolute soft | Likely **~10–15% low** (oil + starch + “light” assumptions) |
-| Notes **deficit** (burn − intake) | Soft as raw fat predictor | W1→W4 ≈ **1.4×**; **W5 ≈ 0.89×**; **W6 ≈ 2.7×**; **W7 ≈ 1.76×**; **W8 ≈ 1.28×**; **W9 ≈ 0.95×**; **W10 ≈ 4.0×** (rolling W9+W10 ≈ **1.29×**) |
+| Notes **deficit** (burn − intake) | Soft as raw fat predictor | W1→W4 ≈ **1.4×**; **W5 ≈ 0.89×**; **W6 ≈ 2.7×**; **W7 ≈ 1.76×**; **W8 ≈ 1.28×**; **W9 ≈ 0.95×**; **W10 ≈ 4.0×**; **W11 ≈ 1.49×** (rolling W10+W11 ≈ **1.91×**) |
 
 - W1→W4 scale: **−2.3 kg**. Notes deficit sum ≈ **25.6k kcal** → predicts **~3.3 kg** fat @ 7,700 kcal/kg.
 - **W5 (8 Nov):** deficit **8,921** → pred **~1.16 kg** · scale **−1.3 kg** · ratio **~0.89** → hold.
@@ -18,7 +18,8 @@ Hassan asked for **accuracy, not flattering lows**. Update this file on every Su
 - **W8 (29 Nov):** deficit **9,873** → pred **~1.28 kg** · scale **−1.0 kg** · ratio **~1.28** · rolling W7+W8 ≈ **1.50** → **tighten** one step on unweighed qorma/qeema/salan portions (hold spray).
 - **W9 (6 Dec):** deficit **11,681** → pred **~1.52 kg** · scale **−1.6 kg** · ratio **~0.95** · rolling W8+W9 ≈ **1.08** → **hold** (shopping NEAT kept burn high with no formal walks).
 - **W10 (13 Dec):** deficit **6,169** → pred **~0.80 kg** · scale **−0.2 kg** · ratio **~4.0** · rolling W9+W10 ≈ **1.29** → **tighten** multi-starch / sweets / unweighed extras (intake ~1,785 + no walks; water noise likely).
-- W4/W6/W10 (no walks): burn dropped — Fitbit **direction** trusted; don’t eat burn back. W9 no-walk + shopping: burn stayed high — trust direction, still don’t eat burn back.
+- **W11 (20 Dec):** deficit **11,475** → pred **~1.49 kg** · scale **−1.0 kg** · ratio **~1.49** · rolling W10+W11 ≈ **1.91** → **tighten** unweighed household mixed plates (Notes matched chat logs 13–19 Dec).
+- W4/W6/W10 (no walks): burn dropped — Fitbit **direction** trusted; don’t eat burn back. W9/W11 no-walk: burn stayed high — trust direction, still don’t eat burn back.
 
 **Planning rule:** treat Notes deficit × **~0.65–0.75** when forecasting fat loss (still useful on multi-week windows). Judge the cut by **scale + waist**, not deficit cosplay.
 
@@ -38,6 +39,7 @@ Bias **up** on ambiguous energy **except** where spray default applies — never
 5. **Labels + weighed AF chicken / egg whites / whey / bread / tostas:** use label math — **no** +10% pad.
 6. **Unweighed chicken/anda salan gravy** (**tightened W7**): mid–high plate share (not light gravy); browned/seared eggs → include cook fat unless he says spray-only.
 7. **Multi-starch stacks / sweets / butter extras** (**tightened W10**): if Bimbo/tortilla/rice/roti stack or mithai/chocolate extras are unweighed → prefer **mid–high** (not shy); call out starch stacking in notes.
+8. **Unweighed household mixed plates** (**tightened W11**): gosht / salan / biryani / bhujia plate with no grams → **mid–high** serving (not a light plate). Spray default still applies unless he says pot oil.
 
 ## Sunday weekly-log procedure (mandatory)
 
@@ -67,6 +69,7 @@ When Hassan pastes a weekly Notes row (date · weight · waist · tapes · steps
 | **W8 (29 Nov)** | W8 ≈ **1.28** · W7+W8 rolling ≈ **1.50** | **Tighten** unweighed qorma/qeema/salan portions | Sabzi/gosht = **spray** · roti ~120 · sauces **mid–high** · qorma/qeema/salan portions **mid–high** · pot oil only if stated |
 | **W9 (6 Dec)** | W9 ≈ **0.95** · W8+W9 rolling ≈ **1.08** | **Hold** | Sabzi/gosht = **spray** · roti ~120 · sauces **mid–high** · qorma/qeema/salan portions **mid–high** · pot oil only if stated |
 | **W10 (13 Dec)** | W10 ≈ **4.0** · W9+W10 rolling ≈ **1.29** | **Tighten** multi-starch / sweets / extras | Sabzi/gosht = **spray** · roti ~120 · sauces **mid–high** · qorma/qeema/salan **mid–high** · multi-starch & sweets **mid–high** · pot oil only if stated |
+| **W11 (20 Dec)** | W11 ≈ **1.49** · W10+W11 rolling ≈ **1.91** | **Tighten** unweighed mixed plates | Sabzi/gosht = **spray** · roti ~120 · sauces **mid–high** · qorma/qeema/salan **mid–high** · multi-starch & sweets **mid–high** · unweighed gosht/salan/biryani/bhujia plates **mid–high** · pot oil only if stated |
 
 ## Takeout refresh (monthly)
 

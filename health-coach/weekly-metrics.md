@@ -23,6 +23,18 @@ Height: **180.3 cm** · Week 0 weight **115.9 kg** (27 Sep 2026)
 | 8 | 29/Nov/2026 | 107.7 | 43.5 | 46 | 14.5 | 22 | 28342 | 11266 / 7d → **avg 1609** | 21139 / 7d → **avg 3020** | 9873 / 7d → **avg 1410** | 7 (good start overall but less motivated during the end of the week) |
 | 9 | 06/Dec/2026 | 106.1 | 43.5 | 46 | 14 | 22 | 26665 | 9569 / 7d → **avg 1367** | 21250 / 7d → **avg 3036** | 11681 / 7d → **avg 1669** | 8 (very good; no walks but 1 intense shopping day) |
 | 10 | 13/Dec/2026 | 105.9 | 43.5 | 45.5 | 14 | 22 | 17246 | 12493 / 7d → **avg 1785** | 18662 / 7d → **avg 2666** | 6169 / 7d → **avg 881** | 5 (no walk; slight loose on diet) |
+| 11 | 20/Dec/2026 | 104.9 | 42.5 | 45.5 | 14 | 22 | 20662 | 9277 / 7d → **avg 1325** | 20752 / 7d → **avg 2965** | 11475 / 7d → **avg 1639** | 7 (no walk; strict on diet) |
+
+### Week 11 derived (20 Dec)
+- Weight vs W10: **−1.0 kg** · vs W0: **−11.0 kg** · vs start 120: **−15.1 kg**
+- Waist: **43.5 → 42.5″ (−1.0″)** · total from W1: **48 → 42.5″ (−5.5″)**
+- Chest **flat 45.5″** · Bicep **flat 14″** · Thigh **flat 22″**
+- WHtR: 42.5 ÷ 70.9 ≈ **0.60**
+- Intake avg **~1,325** — well under food-band floor (1,550); Notes matches chat logs **13–19 Dec** (7,447 + W10 Sunday dinner 1,830). Don’t crash lower — aim back toward **~1,550–1,650** with protein protected
+- Burn avg **~2,965** · deficit avg **~1,639** — burn back near walk weeks despite **no walks**; NEAT or device; don’t eat burn back
+- Steps TILSD **20,662** → ~**2,952**/day — better than W10, still not walk-week volume
+- Calibration: Notes deficit **11,475** → pred **~1.49 kg** · scale **−1.0 kg** · ratio **~1.49** · W10+W11 rolling ≈ **1.91** → **tighten** unweighed household mixed plates (gosht/salan/biryani/bhujia) to mid–high serving (hold spray)
+- Note: motiv **7** / strict · **crossed under first-band floor** (105) at **104.9** · waist moved this week · keep deficit, restore walks, don’t under-eat to chase scale
 
 ### Week 10 derived (13 Dec)
 - Weight vs W9: **−0.2 kg** · vs W0: **−10.0 kg** · vs start 120: **−14.1 kg**
