@@ -4391,3 +4391,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Logged after the egg sandwich paste; treated as **20 Dec** dinner. Rice under 200 g cap.
 
 ---
+
+
+## 2026-12-21 — Lunch
+
+**Dish:** Pastoret Magro **150 g** + Philadelphia cottage **50 g** + Prozis granola **20 g** + Critical Whey Chocolate **1 scoop** + sucralose **10 g** + Cacau Magro **5 g**.
+
+**Portions:** Pastoret **150 g** · cottage **50 g** · granola **20 g** (Prozis) · whey **1 scoop** · sucralose **10 g** · cocoa **5 g**.
+
+**Macros:** **359 kcal · P 43 · C 25 · F 9**  
+(Pastoret **83/9/10/1** · cottage **48/5/2/2** · Prozis **89/4/8/4** · whey **122/24/4/1** · cocoa **17/1/1/1** · sucralose **0**.)
+
+**Shortcut line:** `Food Log | Pastoret cottage whey Prozis cocoa | 359 | 43 | 25 | 9`  
+**Confidence:** 92–95% sure · all locked labels.
+
+**Notes:** Classic GY mix with Pastoret.
+
+---
