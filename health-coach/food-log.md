@@ -4357,3 +4357,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Logged with the afternoon Pastoret bowl as the day’s savory meal. Slot = dinner by clock is evening; this paste is **~12:38 PM Lisbon** so treat as **lunch**.
 
 ---
+
+
+## 2026-12-20 — Late dinner
+
+**Dish:** Egg sandwich (**2** whole eggs + **50 g** whites + **1** light cheese in **2** Bimbo) + **4** Bimbo with Mimosa light butter + **1** chai (Canderel).
+
+**Portions:** eggs **2** · whites **50 g** · spray **1** (cook) · light cheese **1** · Bimbo **6** total (**2** sandwich + **4** buttered) · butter ~**4 tsp** Mimosa light (~**1 tsp**/slice) · chai **1**.
+
+**Macros:** **898 kcal · P 72 · C 64 · F 39**  
+(Eggs **144/13/1/10** · whites **24/6/1/0** · spray **5/0/0/1** · cheese **33/4/1/2** · 6 Bimbo **486/42/51/11** · butter **112/0/0/12** · chai **94/7/10/3**.)
+
+**Shortcut line:** `Food Log | Egg sandwich 2 Bimbo + 4 Bimbo butter chai | 898 | 72 | 64 | 39`  
+**Confidence:** 80–86% sure · eggs/whites/Bimbo/cheese/chai locked; butter ~1 tsp/slice — say if thinner/thicker. Bread assumed Bimbo protein.
+
+**Notes:** **6** Bimbo is a heavy starch stack. Logged after midnight → **20 Dec**.
+
+---
