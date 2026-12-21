@@ -4408,3 +4408,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Classic GY mix with Pastoret.
 
 ---
+
+
+## 2026-12-21 — Dinner
+
+**Dish:** Homemade chicken biryani **2** plate (**no oil**) + **70%** dark chocolate **25 g**.
+
+**Portions:** biryani **2** plate unweighed · cook fat **no oil** · chocolate **25 g**.
+
+**Macros:** **1345 kcal · P 136 · C 125 · F 29**  
+(Biryani ~**1200/134/114/18** = 2 × no-oil plate **~600/67/57/9** from 6 Nov spray serving · 70% choc **145/2/11/11**.)
+
+**Shortcut line:** `Food Log | 2 plate no-oil chicken biryani 70pct choc 25g | 1345 | 136 | 125 | 29`  
+**Confidence:** 55–65% sure · no oil stated; plate size unweighed (assumed 6 Nov serving as **1** plate, W11 mid–high) — say grams of rice + bone-in chicken if weighed.
+
+**Notes:** **2** plates is a large starch + meat stack. Soft estimate is the biryani plates.
+
+---
