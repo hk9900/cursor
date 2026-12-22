@@ -4459,3 +4459,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Chocolate counted as default **85%** bar. Soft estimate is the bhujia plate.
 
 ---
+
+
+## 2026-12-22 — Dinner
+
+**Dish:** **1** plate white rice with Bahu Rani + **2** tortillas with chicken salan + **85%** dark chocolate **25 g**.
+
+**Portions:** rice plate unweighed (~**200 g** mid–high) · Bahu Rani unweighed (~**180 g** spray) · tortillas **2** · chicken salan plate unweighed (W11 mid–high) · chocolate **25 g**.
+
+**Macros:** **1169 kcal · P 64 · C 148 · F 33**  
+(Rice ~**260/6/56/0** · Bahu Rani ~**103/7/12/4** · 2 tortillas **372/10/62/8** · chicken salan ~**300/38/12/11** · 85% choc **134/3/6/10**.)
+
+**Shortcut line:** `Food Log | Rice Bahu Rani 2 tortilla chicken salan choc 25g | 1169 | 64 | 148 | 33`  
+**Confidence:** 58–68% sure · tortillas locked; rice/Bahu Rani/salan plates unweighed — say grams, bone-in chicken, or if 70% chocolate / pot oil.
+
+**Notes:** **Double starch** (rice + 2 tortillas) — logged honest. Soft estimates are the three unweighed plates.
+
+---
