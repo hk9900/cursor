@@ -4442,3 +4442,20 @@ With sandwich → **~895 / 53 / 87 / 38**.
 **Notes:** Two sabzis on **2** roti — soft estimates are the plates.
 
 ---
+
+
+## 2026-12-22 — Lunch
+
+**Dish:** **2** home-made roti with bhujia + **85%** dark chocolate **50 g**.
+
+**Portions:** roti **2** · bhujia plate unweighed (type unspecified · spray default · W11 mid–high) · chocolate **50 g**.
+
+**Macros:** **684 kcal · P 18 · C 83 · F 33**  
+(2 roti **240/8/46/6** · bhujia mid–high ~**175/4/26/6** · 85% choc **269/6/11/21**.)
+
+**Shortcut line:** `Food Log | 2 roti bhujia 85pct choc 50g | 684 | 18 | 83 | 33`  
+**Confidence:** 62–72% sure · roti + choc weighed; bhujia type/volume unweighed — say aloo / bhindi / grams or if 70% chocolate.
+
+**Notes:** Chocolate counted as default **85%** bar. Soft estimate is the bhujia plate.
+
+---
